@@ -9,7 +9,7 @@ if not CSV.exists():
  import subprocess,sys; subprocess.run([sys.executable,str(BASE/'backend'/'generate_data.py')],check=True)
 df=pd.read_csv(CSV)
 app=FastAPI(title='Synthetic India Fire Risk Analysis')
-app.add_middleware(CORSMiddleware,allow_origins=['http://localhost:5173','http://127.0.0.1:5173','http://localhost:4173','http://127.0.0.1:4173'],allow_methods=['*'],allow_headers=['*'])
+app.add_middleware(CORSMiddleware,allow_origins=['http://localhost:5173','http://127.0.0.1:5173','http://localhost:4173','http://127.0.0.1:4173','https://fire-risk-analytics-edyj.vercel.app/'],allow_methods=['*'],allow_headers=['*'])
 def clean(x):
  if isinstance(x,dict): return {str(k):clean(v) for k,v in x.items()}
  if isinstance(x,(list,tuple)): return [clean(v) for v in x]
