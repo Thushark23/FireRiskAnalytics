@@ -1,0 +1,1001 @@
+incident_id,city,state,date,month,year,season,temperature_c,humidity_pct,wind_speed,building_type,building_age_years,fire_cause,fire_severity,response_time_min,fire_station_distance_km,population_density,fire_spread,property_damage_inr,injuries,fatalities,risk_level
+SYN-0001,Bengaluru,Karnataka,2022-09-01,9,2022,monsoon,23.3,97.8,19.6,mixed use,48,cooking,moderate,21.0,10.77,23153.0,0,31242.0,0,0,low
+SYN-0002,Mumbai,Maharashtra,2024-06-22,6,2024,monsoon,23.7,76.2,24.5,industrial,18,electrical fault,moderate,18.8,9.83,24641.0,0,68093.0,0,0,moderate
+SYN-0003,New Delhi,Delhi,2024-11-17,11,2024,post-monsoon,23.3,40.8,9.9,mixed use,23,LPG/gas leak,moderate,12.6,1.95,14111.0,0,80099.0,0,0,moderate
+SYN-0004,Chennai,Tamil Nadu,2024-03-27,3,2024,summer,26.3,29.5,24.6,public,0,waste/other,major,24.9,10.44,16745.0,1,198617.0,0,0,high
+SYN-0005,Hyderabad,Telangana,2022-02-21,2,2022,winter,17.7,68.6,21.4,residential,28,LPG/gas leak,moderate,19.1,8.14,19733.0,0,37974.0,0,0,moderate
+SYN-0006,Kolkata,West Bengal,2024-07-24,7,2024,monsoon,15.1,80.6,10.6,commercial,15,LPG/gas leak,critical,16.2,5.0,10595.0,1,369045.0,0,0,critical
+SYN-0007,Bengaluru,Karnataka,2023-07-05,7,2023,monsoon,31.7,94.5,19.4,mixed use,45,electrical fault,minor,21.9,11.15,24719.0,0,7024.0,0,0,moderate
+SYN-0008,Mumbai,Maharashtra,2022-03-10,3,2022,summer,37.1,69.4,21.2,mixed use,9,fireworks,moderate,24.1,9.49,28354.0,0,3436.0,0,0,low
+SYN-0009,New Delhi,Delhi,2023-06-30,6,2023,monsoon,26.9,74.9,15.6,commercial,17,waste/other,minor,21.8,11.02,9316.0,0,36208.0,0,0,low
+SYN-0010,Chennai,Tamil Nadu,2022-04-02,4,2022,summer,27.4,46.6,6.4,public,49,industrial,moderate,14.1,3.97,6108.0,0,42021.0,0,0,low
+SYN-0011,Hyderabad,Telangana,2024-10-30,10,2024,post-monsoon,26.2,68.1,10.0,residential,16,electrical fault,moderate,22.8,7.16,13207.0,0,34791.0,0,0,moderate
+SYN-0012,Kolkata,West Bengal,2022-05-31,5,2022,summer,32.1,52.4,23.8,public,15,electrical fault,minor,17.2,6.27,19512.0,0,25598.0,0,0,moderate
+SYN-0013,Bengaluru,Karnataka,2022-12-16,12,2022,winter,24.5,42.2,2.1,public,7,electrical fault,minor,23.5,8.24,28101.0,0,35012.0,0,0,moderate
+SYN-0014,Mumbai,Maharashtra,2022-04-09,4,2022,summer,26.4,45.0,4.8,commercial,25,cooking,moderate,7.0,1.81,13224.0,0,135233.0,0,0,low
+SYN-0015,New Delhi,Delhi,2024-05-21,5,2024,summer,26.1,55.3,11.7,public,36,cooking,critical,19.0,5.73,24407.0,0,27260.0,0,0,critical
+SYN-0016,Chennai,Tamil Nadu,2023-07-15,7,2023,monsoon,22.6,97.5,14.7,public,32,fireworks,minor,17.9,7.85,8455.0,0,31846.0,0,0,low
+SYN-0017,Hyderabad,Telangana,2023-07-29,7,2023,monsoon,23.8,66.9,18.3,commercial,14,cooking,minor,20.8,6.8,20263.0,0,6208.0,0,0,low
+SYN-0018,Kolkata,West Bengal,2022-08-06,8,2022,monsoon,32.5,66.9,10.9,residential,19,cooking,minor,17.2,3.35,4076.0,0,8642.0,0,0,low
+SYN-0019,Bengaluru,Karnataka,2023-04-27,4,2023,summer,33.3,25,23.2,industrial,43,electrical fault,moderate,12.6,4.4,19214.0,0,79713.0,0,0,moderate
+SYN-0020,Mumbai,Maharashtra,2024-08-05,8,2024,monsoon,23.2,58.4,18.2,residential,21,cooking,minor,26.4,11.7,10239.0,0,5198.0,0,0,low
+SYN-0021,New Delhi,Delhi,2023-11-08,11,2023,post-monsoon,23.1,69.2,3.7,public,54,electrical fault,major,19.0,4.03,5874.0,1,74840.0,0,0,high
+SYN-0022,Chennai,Tamil Nadu,2022-03-18,3,2022,summer,33.6,50.1,6.3,commercial,10,electrical fault,minor,18.2,7.06,7545.0,0,33273.0,0,0,moderate
+SYN-0023,Hyderabad,Telangana,2022-02-28,2,2022,winter,22.6,43.4,8.6,public,48,LPG/gas leak,minor,14.6,2.03,4960.0,0,19770.0,0,0,moderate
+SYN-0024,Kolkata,West Bengal,2023-01-03,1,2023,winter,16.7,41.1,12.3,commercial,0,cooking,moderate,19.3,7.71,21176.0,0,16210.0,1,0,low
+SYN-0025,Bengaluru,Karnataka,2022-11-05,11,2022,post-monsoon,22.8,86.0,14.2,mixed use,39,waste/other,major,13.2,3.02,27168.0,1,61056.0,0,0,high
+SYN-0026,Mumbai,Maharashtra,2023-10-02,10,2023,post-monsoon,23.3,79.0,18.5,commercial,18,electrical fault,major,17.3,9.82,22155.0,0,207832.0,1,0,high
+SYN-0027,New Delhi,Delhi,2022-07-26,7,2022,monsoon,25.3,80.8,4.8,public,36,waste/other,major,15.5,7.0,5385.0,1,898056.0,0,0,high
+SYN-0028,Chennai,Tamil Nadu,2022-10-18,10,2022,post-monsoon,27.7,70.1,24.3,commercial,18,industrial,minor,22.5,9.51,29343.0,0,18926.0,0,0,low
+SYN-0029,Hyderabad,Telangana,2022-01-20,1,2022,winter,17.4,37.2,17.0,residential,0,fireworks,major,25.4,9.38,25653.0,1,97839.0,1,0,high
+SYN-0030,Kolkata,West Bengal,2022-05-11,5,2022,summer,31.3,46.4,9.3,mixed use,27,cooking,minor,23.0,11.82,5826.0,0,24704.0,0,0,low
+SYN-0031,Bengaluru,Karnataka,2024-11-28,11,2024,post-monsoon,30.7,63.2,5.0,mixed use,5,electrical fault,critical,10.9,1.11,16422.0,0,90576.0,0,0,critical
+SYN-0032,Mumbai,Maharashtra,2023-11-11,11,2023,post-monsoon,21.5,39.9,15.2,commercial,44,cooking,minor,14.0,2.6,6745.0,0,94046.0,0,0,low
+SYN-0033,New Delhi,Delhi,2022-09-19,9,2022,monsoon,26.8,67.1,19.5,industrial,20,cooking,moderate,20.7,3.38,10570.0,0,23048.0,0,0,low
+SYN-0034,Chennai,Tamil Nadu,2024-07-27,7,2024,monsoon,28.0,63.1,21.2,public,7,LPG/gas leak,moderate,15.3,1.41,16709.0,0,42995.0,0,0,moderate
+SYN-0035,Hyderabad,Telangana,2024-05-19,5,2024,summer,36.9,51.7,19.7,mixed use,6,cooking,minor,18.1,6.84,25912.0,0,18384.0,0,0,low
+SYN-0036,Kolkata,West Bengal,2024-09-16,9,2024,monsoon,25.7,89.8,16.1,residential,36,cooking,minor,18.8,3.44,17784.0,0,16143.0,0,0,low
+SYN-0037,Bengaluru,Karnataka,2023-01-20,1,2023,winter,25.1,47.3,18.1,public,32,cooking,moderate,19.1,5.72,17877.0,0,18040.0,0,0,low
+SYN-0038,Mumbai,Maharashtra,2022-08-10,8,2022,monsoon,24.5,54.0,12.5,mixed use,29,electrical fault,major,13.2,3.01,26790.0,1,235326.0,0,0,high
+SYN-0039,New Delhi,Delhi,2023-05-28,5,2023,summer,29.1,55.9,6.2,residential,21,electrical fault,minor,18.9,9.13,24911.0,0,2958.0,0,0,moderate
+SYN-0040,Chennai,Tamil Nadu,2022-05-13,5,2022,summer,25.2,25,9.6,residential,12,industrial,moderate,22.8,11.78,29694.0,0,63200.0,0,0,low
+SYN-0041,Hyderabad,Telangana,2022-12-24,12,2022,winter,22.7,25,6.1,industrial,67,industrial,major,18.4,7.68,23834.0,0,17549.0,0,0,high
+SYN-0042,Kolkata,West Bengal,2024-09-27,9,2024,monsoon,17.9,56.7,4.7,commercial,10,electrical fault,moderate,21.5,6.53,6110.0,0,9974.0,0,0,moderate
+SYN-0043,Bengaluru,Karnataka,2022-05-06,5,2022,summer,26.6,44.1,19.0,commercial,34,fireworks,critical,18.4,1.93,13883.0,0,19071.0,0,0,critical
+SYN-0044,Mumbai,Maharashtra,2024-09-29,9,2024,monsoon,24.1,40.8,13.2,mixed use,38,waste/other,moderate,11.9,1.38,2708.0,0,7622.0,0,0,low
+SYN-0045,New Delhi,Delhi,2022-07-13,7,2022,monsoon,19.9,75.1,6.8,mixed use,39,cooking,moderate,9.2,0.63,8350.0,0,65197.0,0,0,low
+SYN-0046,Chennai,Tamil Nadu,2022-11-21,11,2022,post-monsoon,20.4,39.1,6.1,commercial,43,cooking,minor,14.7,2.75,5686.0,0,54991.0,0,0,low
+SYN-0047,Hyderabad,Telangana,2022-06-11,6,2022,monsoon,19.5,77.1,22.5,industrial,13,cooking,major,18.2,5.37,10396.0,0,32850.0,0,0,high
+SYN-0048,Kolkata,West Bengal,2024-01-18,1,2024,winter,25.7,50.1,10.1,public,6,cooking,minor,26.8,11.82,3826.0,0,18692.0,0,0,low
+SYN-0049,Bengaluru,Karnataka,2023-10-31,10,2023,post-monsoon,24.7,34.7,13.7,mixed use,31,industrial,major,22.3,9.62,18020.0,0,102896.0,1,0,high
+SYN-0050,Mumbai,Maharashtra,2024-03-02,3,2024,summer,19.4,38.8,21.7,residential,38,industrial,minor,10.9,2.09,29226.0,0,10209.0,0,0,low
+SYN-0051,New Delhi,Delhi,2022-05-26,5,2022,summer,28.2,59.8,6.7,industrial,0,industrial,major,11.2,2.09,14019.0,1,318243.0,0,0,high
+SYN-0052,Chennai,Tamil Nadu,2024-09-28,9,2024,monsoon,27.4,82.0,13.7,commercial,29,electrical fault,moderate,18.5,4.76,10603.0,0,44244.0,0,0,moderate
+SYN-0053,Hyderabad,Telangana,2024-12-03,12,2024,winter,17.1,40.6,15.1,public,28,cooking,minor,21.2,10.47,7177.0,0,50569.0,0,0,low
+SYN-0054,Kolkata,West Bengal,2024-04-10,4,2024,summer,22.1,25,10.0,industrial,34,fireworks,minor,18.6,3.16,7110.0,0,78568.0,0,0,low
+SYN-0055,Bengaluru,Karnataka,2022-03-16,3,2022,summer,23.0,25,23.4,commercial,41,electrical fault,minor,15.9,6.73,20387.0,0,442130.0,0,0,moderate
+SYN-0056,Mumbai,Maharashtra,2024-09-13,9,2024,monsoon,28.1,69.7,13.4,public,45,electrical fault,minor,19.6,7.53,9045.0,0,102253.0,0,0,moderate
+SYN-0057,New Delhi,Delhi,2022-04-20,4,2022,summer,33.0,55.0,5.0,commercial,27,cooking,moderate,17.1,5.14,16383.0,0,33048.0,0,0,low
+SYN-0058,Chennai,Tamil Nadu,2023-11-22,11,2023,post-monsoon,24.4,49.3,21.9,commercial,49,cooking,moderate,12.4,1.17,21385.0,0,46256.0,0,0,low
+SYN-0059,Hyderabad,Telangana,2023-10-23,10,2023,post-monsoon,24.3,54.4,3.0,public,16,electrical fault,moderate,19.1,8.47,3078.0,0,72217.0,0,0,moderate
+SYN-0060,Kolkata,West Bengal,2023-06-01,6,2023,monsoon,27.1,63.0,9.2,commercial,15,electrical fault,moderate,24.3,8.26,22147.0,0,20384.0,0,0,moderate
+SYN-0061,Bengaluru,Karnataka,2022-07-18,7,2022,monsoon,26.7,57.1,10.8,industrial,0,electrical fault,minor,17.6,8.05,3058.0,0,7202.0,0,0,moderate
+SYN-0062,Mumbai,Maharashtra,2023-08-29,8,2023,monsoon,28.8,63.3,23.6,industrial,7,waste/other,minor,14.8,2.96,9400.0,0,203634.0,0,0,low
+SYN-0063,New Delhi,Delhi,2024-04-20,4,2024,summer,23.3,66.2,20.2,commercial,45,cooking,critical,16.2,2.69,13092.0,1,27237.0,0,0,critical
+SYN-0064,Chennai,Tamil Nadu,2023-11-18,11,2023,post-monsoon,28.4,46.3,15.9,commercial,6,LPG/gas leak,moderate,27.4,11.66,10758.0,0,16502.0,0,0,moderate
+SYN-0065,Hyderabad,Telangana,2024-05-31,5,2024,summer,37.3,38.1,21.1,commercial,60,LPG/gas leak,moderate,15.8,7.46,29561.0,0,141921.0,0,0,moderate
+SYN-0066,Kolkata,West Bengal,2024-11-12,11,2024,post-monsoon,16.4,25.6,15.9,industrial,3,electrical fault,minor,15.6,4.4,25989.0,0,17833.0,0,0,moderate
+SYN-0067,Bengaluru,Karnataka,2023-05-15,5,2023,summer,34.5,54.3,11.5,commercial,0,cooking,minor,13.8,3.06,12785.0,0,67618.0,0,0,low
+SYN-0068,Mumbai,Maharashtra,2022-06-23,6,2022,monsoon,27.7,57.5,19.3,commercial,37,waste/other,major,18.7,6.34,15176.0,1,71299.0,1,0,high
+SYN-0069,New Delhi,Delhi,2024-04-27,4,2024,summer,33.5,64.5,12.2,residential,49,electrical fault,moderate,14.9,5.98,27749.0,0,15005.0,0,0,moderate
+SYN-0070,Chennai,Tamil Nadu,2024-05-17,5,2024,summer,29.6,25,2.1,commercial,27,industrial,minor,13.5,1.03,14274.0,0,38218.0,0,0,low
+SYN-0071,Hyderabad,Telangana,2022-05-21,5,2022,summer,28.2,78.7,11.4,residential,12,electrical fault,minor,16.1,0.43,21609.0,0,59273.0,0,0,moderate
+SYN-0072,Kolkata,West Bengal,2024-01-18,1,2024,winter,28.7,72.8,20.8,public,55,waste/other,minor,17.3,3.39,7485.0,0,74196.0,0,0,low
+SYN-0073,Bengaluru,Karnataka,2024-05-08,5,2024,summer,28.0,38.0,4.9,public,12,electrical fault,minor,23.1,10.27,10997.0,0,249861.0,0,0,moderate
+SYN-0074,Mumbai,Maharashtra,2023-06-28,6,2023,monsoon,22.8,86.5,10.7,mixed use,33,cooking,minor,13.7,4.25,19337.0,0,398006.0,0,0,low
+SYN-0075,New Delhi,Delhi,2024-02-10,2,2024,winter,23.8,75.5,18.7,industrial,58,LPG/gas leak,minor,16.9,5.6,24014.0,0,35076.0,0,0,moderate
+SYN-0076,Chennai,Tamil Nadu,2022-01-21,1,2022,winter,26.2,59.7,8.2,industrial,2,cooking,moderate,22.0,11.71,2561.0,0,15025.0,0,0,low
+SYN-0077,Hyderabad,Telangana,2023-03-24,3,2023,summer,30.3,33.0,2.3,commercial,25,electrical fault,minor,23.8,7.54,5473.0,0,90764.0,0,0,moderate
+SYN-0078,Kolkata,West Bengal,2024-05-06,5,2024,summer,27.6,71.6,18.7,industrial,22,electrical fault,major,27.4,11.99,13746.0,0,9291.0,0,0,high
+SYN-0079,Bengaluru,Karnataka,2024-01-30,1,2024,winter,21.3,65.1,14.8,mixed use,34,cooking,moderate,11.9,2.05,14630.0,0,36172.0,0,0,low
+SYN-0080,Mumbai,Maharashtra,2022-10-28,10,2022,post-monsoon,31.8,56.3,19.3,industrial,18,industrial,moderate,11.8,3.46,3354.0,0,46771.0,0,0,low
+SYN-0081,New Delhi,Delhi,2022-07-31,7,2022,monsoon,27.5,97.0,7.1,industrial,12,electrical fault,moderate,10.2,0.42,17324.0,0,7964.0,0,0,moderate
+SYN-0082,Chennai,Tamil Nadu,2022-08-16,8,2022,monsoon,26.3,47.0,7.0,mixed use,35,fireworks,minor,20.6,10.47,12487.0,0,20505.0,0,0,low
+SYN-0083,Hyderabad,Telangana,2023-01-20,1,2023,winter,23.3,67.9,18.3,mixed use,42,industrial,minor,17.2,7.59,19966.0,0,181564.0,0,0,low
+SYN-0084,Kolkata,West Bengal,2022-03-11,3,2022,summer,32.6,78.2,17.8,residential,35,waste/other,minor,15.8,8.65,27964.0,0,27051.0,0,0,low
+SYN-0085,Bengaluru,Karnataka,2023-08-20,8,2023,monsoon,26.4,75.1,10.9,industrial,34,industrial,minor,15.3,0.65,17367.0,0,9606.0,0,0,low
+SYN-0086,Mumbai,Maharashtra,2023-03-25,3,2023,summer,24.6,30.7,23.5,public,37,electrical fault,minor,20.4,8.37,19935.0,0,425178.0,0,0,moderate
+SYN-0087,New Delhi,Delhi,2023-12-07,12,2023,winter,23.4,32.9,12.4,residential,0,industrial,minor,16.7,9.51,22129.0,0,63067.0,0,0,low
+SYN-0088,Chennai,Tamil Nadu,2023-12-30,12,2023,winter,28.0,53.5,13.7,industrial,23,waste/other,minor,26.0,11.84,7248.0,0,65987.0,0,0,low
+SYN-0089,Hyderabad,Telangana,2022-09-28,9,2022,monsoon,21.8,64.7,9.8,commercial,20,fireworks,minor,19.7,5.24,19218.0,0,38567.0,0,0,low
+SYN-0090,Kolkata,West Bengal,2024-09-29,9,2024,monsoon,30.8,67.1,2.9,commercial,13,electrical fault,minor,16.9,10.28,8567.0,0,16929.0,0,0,moderate
+SYN-0091,Bengaluru,Karnataka,2023-04-07,4,2023,summer,25.9,25,7.6,mixed use,11,waste/other,moderate,24.4,10.3,11744.0,0,325763.0,0,0,low
+SYN-0092,Mumbai,Maharashtra,2022-05-18,5,2022,summer,25.9,51.5,14.9,industrial,40,industrial,moderate,9.7,1.7,28602.0,0,110911.0,0,0,low
+SYN-0093,New Delhi,Delhi,2023-06-28,6,2023,monsoon,31.0,85.3,18.8,public,21,LPG/gas leak,minor,12.8,3.5,6044.0,0,37900.0,0,0,moderate
+SYN-0094,Chennai,Tamil Nadu,2023-06-30,6,2023,monsoon,34.3,59.5,24.5,residential,43,cooking,minor,16.5,6.84,19723.0,0,50008.0,0,0,low
+SYN-0095,Hyderabad,Telangana,2022-09-26,9,2022,monsoon,25.4,64.4,6.3,industrial,0,electrical fault,minor,20.4,9.28,14957.0,0,87435.0,0,0,moderate
+SYN-0096,Kolkata,West Bengal,2023-02-13,2,2023,winter,24.3,35.7,10.6,industrial,5,electrical fault,major,22.4,9.3,4800.0,0,36134.0,0,0,high
+SYN-0097,Bengaluru,Karnataka,2022-01-11,1,2022,winter,28.0,78.4,19.1,residential,25,electrical fault,minor,12.8,0.37,26584.0,0,151595.0,0,0,moderate
+SYN-0098,Mumbai,Maharashtra,2024-10-05,10,2024,post-monsoon,23.6,26.0,11.8,residential,33,electrical fault,critical,8.8,1.26,26301.0,1,1590740.0,0,0,critical
+SYN-0099,New Delhi,Delhi,2024-10-18,10,2024,post-monsoon,30.6,61.1,4.1,mixed use,37,LPG/gas leak,moderate,21.4,6.25,21318.0,0,112630.0,0,0,moderate
+SYN-0100,Chennai,Tamil Nadu,2022-07-26,7,2022,monsoon,28.6,88.7,1.6,mixed use,40,cooking,moderate,26.2,10.36,15447.0,0,15528.0,0,0,low
+SYN-0101,Hyderabad,Telangana,2023-11-29,11,2023,post-monsoon,24.0,25,4.5,industrial,10,cooking,minor,17.9,2.99,18499.0,0,31580.0,0,0,low
+SYN-0102,Kolkata,West Bengal,2023-02-06,2,2023,winter,22.8,73.8,24.9,mixed use,23,electrical fault,critical,27.1,10.76,24716.0,0,32811.0,0,0,critical
+SYN-0103,Bengaluru,Karnataka,2024-11-24,11,2024,post-monsoon,19.4,67.7,1.6,industrial,0,fireworks,moderate,9.4,2.33,6241.0,0,77536.0,0,0,low
+SYN-0104,Mumbai,Maharashtra,2022-12-01,12,2022,winter,22.9,80.4,16.5,public,49,cooking,moderate,22.6,9.63,29608.0,0,29353.0,0,0,low
+SYN-0105,New Delhi,Delhi,2024-07-10,7,2024,monsoon,26.4,74.0,15.2,mixed use,31,electrical fault,minor,12.1,1.53,22559.0,0,63551.0,0,0,moderate
+SYN-0106,Chennai,Tamil Nadu,2023-02-03,2,2023,winter,26.7,62.4,10.7,residential,0,waste/other,minor,10.1,4.93,7308.0,0,45420.0,0,0,low
+SYN-0107,Hyderabad,Telangana,2023-01-25,1,2023,winter,26.2,60.2,9.0,industrial,21,cooking,minor,14.6,2.8,8590.0,0,143854.0,0,0,low
+SYN-0108,Kolkata,West Bengal,2024-10-01,10,2024,post-monsoon,27.1,49.8,22.0,mixed use,13,electrical fault,moderate,23.5,10.47,4497.0,0,42982.0,0,0,moderate
+SYN-0109,Bengaluru,Karnataka,2022-09-11,9,2022,monsoon,23.3,71.2,5.7,residential,36,electrical fault,moderate,19.6,5.19,6479.0,0,26338.0,0,0,moderate
+SYN-0110,Mumbai,Maharashtra,2023-12-20,12,2023,winter,29.9,90.6,3.8,public,50,electrical fault,minor,12.9,1.68,29609.0,0,289886.0,0,0,moderate
+SYN-0111,New Delhi,Delhi,2023-08-15,8,2023,monsoon,25.5,86.2,3.7,commercial,45,electrical fault,moderate,8.0,5.01,7581.0,0,118734.0,0,0,moderate
+SYN-0112,Chennai,Tamil Nadu,2023-03-19,3,2023,summer,21.1,48.6,9.6,commercial,36,industrial,major,19.6,9.58,10370.0,1,143110.0,0,0,high
+SYN-0113,Hyderabad,Telangana,2024-03-04,3,2024,summer,34.4,51.1,16.1,mixed use,13,cooking,major,21.9,5.34,11037.0,1,401896.0,0,0,high
+SYN-0114,Kolkata,West Bengal,2024-06-29,6,2024,monsoon,26.9,83.8,7.8,mixed use,56,cooking,minor,12.6,2.92,12524.0,0,155019.0,0,0,low
+SYN-0115,Bengaluru,Karnataka,2024-07-17,7,2024,monsoon,26.9,69.1,14.1,mixed use,11,electrical fault,minor,16.1,2.68,15277.0,0,233486.0,0,0,moderate
+SYN-0116,Mumbai,Maharashtra,2022-01-21,1,2022,winter,23.1,51.6,8.5,public,40,LPG/gas leak,moderate,22.0,7.29,9214.0,0,14239.0,0,0,moderate
+SYN-0117,New Delhi,Delhi,2022-09-19,9,2022,monsoon,28.9,82.7,5.2,commercial,5,fireworks,major,17.9,6.19,18248.0,1,115160.0,1,0,high
+SYN-0118,Chennai,Tamil Nadu,2022-12-17,12,2022,winter,26.2,62.8,10.8,residential,48,fireworks,moderate,13.6,4.19,3310.0,0,131814.0,0,0,low
+SYN-0119,Hyderabad,Telangana,2024-11-09,11,2024,post-monsoon,25.5,25,13.0,commercial,26,fireworks,moderate,19.7,7.65,3908.0,0,59920.0,0,0,low
+SYN-0120,Kolkata,West Bengal,2024-02-16,2,2024,winter,22.0,51.5,5.0,commercial,30,industrial,minor,18.4,5.76,5608.0,0,21592.0,0,0,low
+SYN-0121,Bengaluru,Karnataka,2024-08-29,8,2024,monsoon,25.8,65.1,16.8,mixed use,15,waste/other,minor,26.6,10.06,6165.0,0,15397.0,0,0,low
+SYN-0122,Mumbai,Maharashtra,2023-12-20,12,2023,winter,28.5,29.7,23.7,commercial,60,waste/other,minor,11.7,2.83,29372.0,0,192801.0,0,0,low
+SYN-0123,New Delhi,Delhi,2022-12-07,12,2022,winter,27.6,58.8,16.3,public,42,cooking,minor,22.3,10.57,12785.0,0,825369.0,0,0,low
+SYN-0124,Chennai,Tamil Nadu,2023-01-06,1,2023,winter,28.5,67.8,4.6,residential,20,electrical fault,minor,16.8,6.16,21967.0,0,42638.0,0,0,moderate
+SYN-0125,Hyderabad,Telangana,2023-06-14,6,2023,monsoon,25.0,64.9,21.1,public,31,cooking,minor,25.0,9.14,10319.0,0,188921.0,0,0,low
+SYN-0126,Kolkata,West Bengal,2022-04-05,4,2022,summer,24.4,38.5,17.4,public,6,electrical fault,critical,24.2,6.66,22073.0,1,373672.0,0,0,critical
+SYN-0127,Bengaluru,Karnataka,2023-02-10,2,2023,winter,24.4,31.6,21.0,industrial,0,waste/other,major,17.8,9.41,28317.0,1,21035.0,0,0,high
+SYN-0128,Mumbai,Maharashtra,2023-09-25,9,2023,monsoon,34.3,82.0,5.1,industrial,0,cooking,moderate,18.9,8.13,18218.0,0,126817.0,0,0,low
+SYN-0129,New Delhi,Delhi,2022-03-21,3,2022,summer,24.1,77.4,15.5,commercial,0,fireworks,moderate,16.5,6.74,26731.0,0,461336.0,0,0,low
+SYN-0130,Chennai,Tamil Nadu,2023-09-05,9,2023,monsoon,25.3,57.4,7.4,industrial,12,electrical fault,moderate,17.7,9.16,9802.0,0,68631.0,0,0,moderate
+SYN-0131,Hyderabad,Telangana,2024-11-07,11,2024,post-monsoon,19.3,29.3,4.3,industrial,0,electrical fault,moderate,16.0,4.62,7485.0,0,27163.0,0,0,moderate
+SYN-0132,Kolkata,West Bengal,2023-07-12,7,2023,monsoon,23.4,32.2,12.9,industrial,25,cooking,minor,19.3,8.55,3131.0,0,69929.0,0,0,low
+SYN-0133,Bengaluru,Karnataka,2023-08-11,8,2023,monsoon,20.4,63.1,23.1,commercial,10,electrical fault,minor,14.9,3.89,21567.0,0,5598.0,0,0,moderate
+SYN-0134,Mumbai,Maharashtra,2024-10-04,10,2024,post-monsoon,26.2,40.7,20.1,industrial,8,electrical fault,minor,13.4,6.37,4564.0,0,58309.0,0,0,moderate
+SYN-0135,New Delhi,Delhi,2024-06-01,6,2024,monsoon,23.4,80.7,17.5,industrial,35,fireworks,major,23.8,11.76,28659.0,0,15954.0,0,0,high
+SYN-0136,Chennai,Tamil Nadu,2024-04-05,4,2024,summer,29.9,29.6,2.9,commercial,29,waste/other,moderate,17.9,4.77,29821.0,0,144914.0,0,0,low
+SYN-0137,Hyderabad,Telangana,2022-01-27,1,2022,winter,20.7,79.9,19.3,mixed use,35,electrical fault,minor,28.2,9.92,17202.0,0,15955.0,0,0,moderate
+SYN-0138,Kolkata,West Bengal,2024-09-22,9,2024,monsoon,24.6,53.2,16.5,industrial,4,cooking,moderate,14.8,5.01,15982.0,0,42831.0,0,0,low
+SYN-0139,Bengaluru,Karnataka,2024-04-22,4,2024,summer,25.2,53.5,14.0,mixed use,24,cooking,major,9.5,2.53,16311.0,0,155483.0,0,0,high
+SYN-0140,Mumbai,Maharashtra,2023-01-20,1,2023,winter,23.1,46.4,7.7,commercial,35,electrical fault,minor,15.6,1.09,6320.0,0,78418.0,0,0,moderate
+SYN-0141,New Delhi,Delhi,2022-05-27,5,2022,summer,31.7,45.0,12.2,industrial,0,LPG/gas leak,minor,14.2,4.12,21583.0,0,30672.0,0,0,moderate
+SYN-0142,Chennai,Tamil Nadu,2023-12-24,12,2023,winter,26.0,64.8,5.6,mixed use,32,cooking,minor,21.7,10.76,4946.0,0,99391.0,0,0,low
+SYN-0143,Hyderabad,Telangana,2024-09-14,9,2024,monsoon,31.7,81.2,11.9,mixed use,19,waste/other,minor,15.2,4.04,13626.0,0,29181.0,0,0,low
+SYN-0144,Kolkata,West Bengal,2023-09-19,9,2023,monsoon,29.2,74.0,12.5,commercial,18,cooking,minor,24.8,11.63,7274.0,0,136310.0,0,0,low
+SYN-0145,Bengaluru,Karnataka,2024-07-05,7,2024,monsoon,20.0,62.6,22.3,commercial,46,electrical fault,minor,24.0,6.98,25325.0,0,21279.0,0,0,moderate
+SYN-0146,Mumbai,Maharashtra,2023-09-07,9,2023,monsoon,30.0,82.3,12.4,industrial,32,fireworks,major,18.7,9.23,4515.0,1,52383.0,0,0,high
+SYN-0147,New Delhi,Delhi,2023-10-31,10,2023,post-monsoon,26.6,48.8,22.3,residential,17,waste/other,moderate,12.1,1.89,25104.0,0,131043.0,0,0,low
+SYN-0148,Chennai,Tamil Nadu,2024-03-05,3,2024,summer,25.8,69.5,9.7,public,44,electrical fault,major,15.9,4.49,25644.0,0,9171.0,1,0,high
+SYN-0149,Hyderabad,Telangana,2024-03-25,3,2024,summer,27.0,49.2,10.2,industrial,9,cooking,moderate,23.0,9.87,28987.0,0,68962.0,0,0,low
+SYN-0150,Kolkata,West Bengal,2024-07-09,7,2024,monsoon,22.4,68.1,7.1,residential,21,industrial,minor,27.1,11.26,16785.0,0,78098.0,0,0,low
+SYN-0151,Bengaluru,Karnataka,2024-12-05,12,2024,winter,32.2,58.3,4.1,mixed use,27,electrical fault,major,20.9,4.28,12666.0,0,8688.0,0,0,high
+SYN-0152,Mumbai,Maharashtra,2023-04-23,4,2023,summer,36.0,55.1,22.0,public,12,waste/other,moderate,12.4,3.45,19957.0,0,150429.0,0,0,low
+SYN-0153,New Delhi,Delhi,2022-12-06,12,2022,winter,23.3,29.0,1.3,commercial,44,LPG/gas leak,minor,15.0,2.57,14811.0,0,99330.0,0,0,moderate
+SYN-0154,Chennai,Tamil Nadu,2022-10-21,10,2022,post-monsoon,25.2,28.3,6.2,mixed use,23,waste/other,moderate,12.2,0.91,13665.0,0,4463.0,0,0,low
+SYN-0155,Hyderabad,Telangana,2022-10-25,10,2022,post-monsoon,22.5,60.3,14.7,public,6,cooking,minor,15.0,4.31,13062.0,0,77388.0,0,0,low
+SYN-0156,Kolkata,West Bengal,2022-11-17,11,2022,post-monsoon,29.1,57.3,2.1,residential,27,cooking,critical,15.3,6.07,15969.0,1,162477.0,0,0,critical
+SYN-0157,Bengaluru,Karnataka,2024-04-10,4,2024,summer,27.0,31.4,9.6,commercial,21,electrical fault,minor,31.1,11.57,28850.0,0,26712.0,0,0,moderate
+SYN-0158,Mumbai,Maharashtra,2022-02-13,2,2022,winter,19.3,35.5,15.1,residential,13,cooking,moderate,15.2,4.36,29206.0,0,128405.0,0,0,low
+SYN-0159,New Delhi,Delhi,2024-07-04,7,2024,monsoon,23.3,81.0,24.3,industrial,15,cooking,critical,13.1,0.63,27392.0,1,24918.0,0,0,critical
+SYN-0160,Chennai,Tamil Nadu,2024-07-08,7,2024,monsoon,23.9,53.2,5.5,industrial,36,LPG/gas leak,minor,22.9,9.34,26760.0,0,203694.0,0,0,moderate
+SYN-0161,Hyderabad,Telangana,2023-01-27,1,2023,winter,24.5,65.2,12.0,residential,47,cooking,moderate,12.9,2.41,11557.0,0,18975.0,0,0,low
+SYN-0162,Kolkata,West Bengal,2023-08-01,8,2023,monsoon,22.6,74.4,1.3,industrial,18,cooking,minor,22.2,8.11,9566.0,0,180488.0,0,0,low
+SYN-0163,Bengaluru,Karnataka,2022-07-14,7,2022,monsoon,29.1,74.3,16.4,public,51,cooking,moderate,10.6,1.45,5580.0,0,135602.0,1,0,low
+SYN-0164,Mumbai,Maharashtra,2023-03-21,3,2023,summer,31.4,68.4,11.1,mixed use,7,electrical fault,minor,21.5,9.15,12158.0,0,433102.0,0,0,moderate
+SYN-0165,New Delhi,Delhi,2023-01-19,1,2023,winter,23.1,38.2,4.1,mixed use,49,waste/other,moderate,23.7,8.79,25494.0,0,24645.0,0,0,low
+SYN-0166,Chennai,Tamil Nadu,2022-04-17,4,2022,summer,33.5,58.3,22.6,public,40,waste/other,moderate,16.4,2.47,15736.0,0,16397.0,0,0,low
+SYN-0167,Hyderabad,Telangana,2024-02-13,2,2024,winter,25.3,36.1,14.6,mixed use,13,LPG/gas leak,moderate,23.1,9.53,10460.0,0,5204.0,0,0,moderate
+SYN-0168,Kolkata,West Bengal,2024-02-08,2,2024,winter,27.8,50.7,23.4,residential,35,waste/other,minor,14.3,3.27,16168.0,0,95589.0,0,0,low
+SYN-0169,Bengaluru,Karnataka,2022-11-25,11,2022,post-monsoon,24.5,49.6,1.3,commercial,40,cooking,moderate,14.7,2.83,12124.0,0,41062.0,0,0,low
+SYN-0170,Mumbai,Maharashtra,2022-07-24,7,2022,monsoon,26.2,71.0,2.1,mixed use,42,LPG/gas leak,minor,21.9,3.97,29284.0,0,827897.0,0,0,moderate
+SYN-0171,New Delhi,Delhi,2022-06-26,6,2022,monsoon,25.1,88.3,4.2,mixed use,19,industrial,moderate,17.7,7.03,21773.0,0,58961.0,0,0,low
+SYN-0172,Chennai,Tamil Nadu,2023-08-12,8,2023,monsoon,27.9,60.6,21.2,public,38,LPG/gas leak,moderate,20.2,10.72,20676.0,0,10161.0,0,0,moderate
+SYN-0173,Hyderabad,Telangana,2023-06-21,6,2023,monsoon,26.7,50.0,7.9,public,32,industrial,critical,13.8,7.66,4946.0,0,23697.0,0,0,critical
+SYN-0174,Kolkata,West Bengal,2024-06-26,6,2024,monsoon,29.3,76.9,20.6,industrial,56,electrical fault,moderate,19.6,4.26,15658.0,0,44934.0,0,0,moderate
+SYN-0175,Bengaluru,Karnataka,2024-07-11,7,2024,monsoon,25.9,79.0,11.8,public,40,cooking,moderate,21.9,6.04,17146.0,0,133149.0,0,0,low
+SYN-0176,Mumbai,Maharashtra,2022-06-18,6,2022,monsoon,27.1,98,7.4,mixed use,43,electrical fault,moderate,15.3,1.86,26559.0,0,69530.0,0,0,moderate
+SYN-0177,New Delhi,Delhi,2024-10-19,10,2024,post-monsoon,22.0,26.0,20.9,commercial,40,electrical fault,moderate,26.2,11.38,28278.0,0,6066.0,0,0,moderate
+SYN-0178,Chennai,Tamil Nadu,2022-05-19,5,2022,summer,28.7,54.2,3.8,residential,17,cooking,minor,11.3,2.62,20306.0,0,11292.0,0,0,low
+SYN-0179,Hyderabad,Telangana,2023-11-18,11,2023,post-monsoon,19.4,47.2,4.1,mixed use,3,waste/other,major,12.0,4.17,12274.0,1,70414.0,0,0,high
+SYN-0180,Kolkata,West Bengal,2022-10-03,10,2022,post-monsoon,28.2,45.2,6.0,industrial,46,electrical fault,moderate,20.1,8.7,23611.0,0,325206.0,0,0,moderate
+SYN-0181,Bengaluru,Karnataka,2024-11-03,11,2024,post-monsoon,27.2,85.8,1.9,residential,25,industrial,minor,26.0,9.02,7164.0,0,96587.0,0,0,low
+SYN-0182,Mumbai,Maharashtra,2023-08-26,8,2023,monsoon,28.0,73.8,23.8,commercial,30,industrial,minor,16.2,3.55,27125.0,0,74011.0,1,0,low
+SYN-0183,New Delhi,Delhi,2023-11-12,11,2023,post-monsoon,18.3,28.6,9.2,commercial,25,cooking,moderate,9.6,1.72,29643.0,0,70980.0,0,0,low
+SYN-0184,Chennai,Tamil Nadu,2022-07-28,7,2022,monsoon,21.0,62.3,5.4,mixed use,28,industrial,minor,19.6,7.72,26116.0,0,14886.0,0,0,low
+SYN-0185,Hyderabad,Telangana,2022-08-15,8,2022,monsoon,26.7,71.4,23.5,industrial,28,electrical fault,minor,21.7,11.07,19927.0,0,22447.0,0,0,moderate
+SYN-0186,Kolkata,West Bengal,2023-11-08,11,2023,post-monsoon,24.7,60.6,15.2,mixed use,14,cooking,major,10.4,2.87,3177.0,0,215060.0,0,0,high
+SYN-0187,Bengaluru,Karnataka,2023-06-23,6,2023,monsoon,32.1,67.9,9.3,commercial,22,cooking,major,21.8,10.45,11802.0,0,10438.0,1,0,high
+SYN-0188,Mumbai,Maharashtra,2022-03-07,3,2022,summer,32.2,46.0,1.8,mixed use,42,electrical fault,moderate,12.9,0.79,13003.0,0,34180.0,1,0,moderate
+SYN-0189,New Delhi,Delhi,2022-07-23,7,2022,monsoon,29.3,57.9,2.4,residential,19,cooking,minor,15.1,3.0,3039.0,0,5497.0,0,0,low
+SYN-0190,Chennai,Tamil Nadu,2024-06-24,6,2024,monsoon,29.6,91.4,22.3,residential,28,cooking,critical,11.8,0.44,5148.0,1,299840.0,0,0,critical
+SYN-0191,Hyderabad,Telangana,2022-09-30,9,2022,monsoon,28.2,85.5,6.9,residential,38,waste/other,moderate,25.6,10.0,24108.0,0,11639.0,0,0,low
+SYN-0192,Kolkata,West Bengal,2022-07-07,7,2022,monsoon,24.9,65.0,8.9,commercial,26,electrical fault,minor,13.4,3.43,13337.0,0,58687.0,0,0,moderate
+SYN-0193,Bengaluru,Karnataka,2024-02-19,2,2024,winter,23.0,56.9,17.0,mixed use,26,fireworks,moderate,22.8,8.77,18276.0,0,430713.0,0,0,low
+SYN-0194,Mumbai,Maharashtra,2024-01-07,1,2024,winter,25.8,43.2,17.4,public,11,LPG/gas leak,minor,19.3,1.6,4105.0,0,108384.0,0,0,moderate
+SYN-0195,New Delhi,Delhi,2023-05-23,5,2023,summer,32.7,40.8,15.2,industrial,28,electrical fault,critical,18.1,7.53,24416.0,0,8754.0,0,0,critical
+SYN-0196,Chennai,Tamil Nadu,2024-01-08,1,2024,winter,20.2,44.4,14.3,residential,23,electrical fault,moderate,26.1,11.38,17028.0,0,30542.0,0,0,moderate
+SYN-0197,Hyderabad,Telangana,2023-11-28,11,2023,post-monsoon,27.8,58.1,17.1,public,0,waste/other,minor,14.4,4.73,28759.0,0,107346.0,0,0,low
+SYN-0198,Kolkata,West Bengal,2023-11-21,11,2023,post-monsoon,21.3,55.6,20.6,residential,14,industrial,moderate,13.3,1.54,11783.0,0,60667.0,0,0,low
+SYN-0199,Bengaluru,Karnataka,2022-10-24,10,2022,post-monsoon,21.8,61.8,10.5,public,49,cooking,moderate,20.2,7.71,6209.0,0,60550.0,0,0,low
+SYN-0200,Mumbai,Maharashtra,2024-08-30,8,2024,monsoon,24.1,69.4,6.0,industrial,0,waste/other,major,20.1,10.21,18661.0,1,418515.0,0,0,high
+SYN-0201,New Delhi,Delhi,2022-03-17,3,2022,summer,32.9,72.6,2.8,residential,35,waste/other,major,25.4,7.41,26809.0,1,29263.0,0,0,high
+SYN-0202,Chennai,Tamil Nadu,2022-12-11,12,2022,winter,28.2,38.5,5.5,industrial,40,electrical fault,moderate,19.8,7.85,18549.0,0,327344.0,0,0,moderate
+SYN-0203,Hyderabad,Telangana,2024-11-16,11,2024,post-monsoon,31.0,60.6,15.0,residential,33,waste/other,minor,23.2,9.08,22266.0,0,56434.0,0,0,low
+SYN-0204,Kolkata,West Bengal,2024-07-20,7,2024,monsoon,31.5,82.5,20.9,commercial,5,cooking,minor,14.9,2.19,21670.0,0,20490.0,0,0,low
+SYN-0205,Bengaluru,Karnataka,2023-10-13,10,2023,post-monsoon,32.4,54.0,21.6,public,0,industrial,minor,20.1,11.1,13984.0,0,27985.0,0,0,low
+SYN-0206,Mumbai,Maharashtra,2022-10-22,10,2022,post-monsoon,21.2,69.0,15.2,industrial,10,electrical fault,moderate,16.3,2.45,23619.0,0,30754.0,0,0,moderate
+SYN-0207,New Delhi,Delhi,2024-07-23,7,2024,monsoon,22.3,72.4,18.8,public,26,waste/other,minor,27.4,6.88,26201.0,0,113766.0,0,0,low
+SYN-0208,Chennai,Tamil Nadu,2022-04-14,4,2022,summer,31.0,68.9,13.2,residential,34,cooking,minor,13.9,3.94,6278.0,0,21792.0,0,0,low
+SYN-0209,Hyderabad,Telangana,2024-05-26,5,2024,summer,31.1,53.1,12.2,residential,42,LPG/gas leak,moderate,10.1,0.45,9691.0,0,125739.0,0,0,moderate
+SYN-0210,Kolkata,West Bengal,2022-11-15,11,2022,post-monsoon,25.9,56.7,23.4,public,46,LPG/gas leak,minor,17.8,6.88,13129.0,0,11485.0,0,0,moderate
+SYN-0211,Bengaluru,Karnataka,2024-09-21,9,2024,monsoon,27.5,68.1,3.3,industrial,44,waste/other,moderate,24.5,9.29,8751.0,0,16372.0,0,0,low
+SYN-0212,Mumbai,Maharashtra,2022-01-16,1,2022,winter,26.6,61.6,14.9,residential,22,electrical fault,moderate,22.3,5.79,10248.0,0,11479.0,0,0,moderate
+SYN-0213,New Delhi,Delhi,2022-03-22,3,2022,summer,26.9,48.2,13.8,mixed use,0,electrical fault,minor,12.0,1.72,20108.0,0,75711.0,0,0,moderate
+SYN-0214,Chennai,Tamil Nadu,2023-06-13,6,2023,monsoon,23.7,75.4,16.3,public,25,cooking,moderate,15.3,6.81,28870.0,0,31099.0,0,0,low
+SYN-0215,Hyderabad,Telangana,2024-02-05,2,2024,winter,21.8,56.8,2.0,industrial,1,LPG/gas leak,moderate,22.3,3.59,10215.0,0,9596.0,0,0,moderate
+SYN-0216,Kolkata,West Bengal,2023-10-30,10,2023,post-monsoon,23.6,43.1,7.0,residential,8,LPG/gas leak,moderate,26.5,11.12,7938.0,0,13300.0,0,0,moderate
+SYN-0217,Bengaluru,Karnataka,2024-08-03,8,2024,monsoon,29.5,79.9,7.5,residential,14,cooking,minor,19.4,10.88,25010.0,0,27755.0,0,0,low
+SYN-0218,Mumbai,Maharashtra,2023-06-13,6,2023,monsoon,22.9,88.4,13.5,public,40,waste/other,major,17.2,3.5,3371.0,1,366836.0,0,0,high
+SYN-0219,New Delhi,Delhi,2023-01-05,1,2023,winter,25.1,41.0,3.0,commercial,7,fireworks,minor,12.8,1.63,15561.0,0,775821.0,0,0,low
+SYN-0220,Chennai,Tamil Nadu,2023-06-19,6,2023,monsoon,23.0,89.2,12.3,commercial,30,industrial,moderate,17.6,6.38,20507.0,0,237458.0,0,0,low
+SYN-0221,Hyderabad,Telangana,2024-03-04,3,2024,summer,27.9,39.8,20.5,commercial,24,electrical fault,moderate,15.0,3.52,8844.0,0,43467.0,0,0,moderate
+SYN-0222,Kolkata,West Bengal,2022-09-11,9,2022,monsoon,22.2,98,12.6,residential,41,electrical fault,moderate,13.6,0.86,18321.0,0,21696.0,0,0,moderate
+SYN-0223,Bengaluru,Karnataka,2024-05-04,5,2024,summer,32.6,48.3,22.1,industrial,41,cooking,major,16.6,7.45,4310.0,1,67363.0,0,0,high
+SYN-0224,Mumbai,Maharashtra,2024-07-13,7,2024,monsoon,30.5,48.3,5.2,residential,28,LPG/gas leak,minor,15.6,5.23,5051.0,0,83097.0,0,0,moderate
+SYN-0225,New Delhi,Delhi,2024-10-02,10,2024,post-monsoon,15.4,49.6,16.0,public,2,cooking,minor,19.2,4.62,4841.0,0,21850.0,0,0,low
+SYN-0226,Chennai,Tamil Nadu,2023-04-07,4,2023,summer,33.2,68.2,1.6,public,34,fireworks,major,18.1,11.5,3308.0,0,22227.0,0,0,high
+SYN-0227,Hyderabad,Telangana,2022-11-03,11,2022,post-monsoon,18.7,46.4,18.7,industrial,30,industrial,minor,21.7,11.12,6588.0,0,128519.0,1,0,low
+SYN-0228,Kolkata,West Bengal,2023-05-27,5,2023,summer,28.9,73.5,19.4,industrial,27,electrical fault,minor,18.8,7.86,11240.0,0,54468.0,0,0,moderate
+SYN-0229,Bengaluru,Karnataka,2024-03-21,3,2024,summer,26.7,43.0,24.2,industrial,30,cooking,moderate,7.4,2.72,3858.0,0,215232.0,0,0,low
+SYN-0230,Mumbai,Maharashtra,2022-06-18,6,2022,monsoon,25.0,77.6,5.6,public,15,electrical fault,minor,16.6,6.78,2847.0,0,28821.0,0,0,moderate
+SYN-0231,New Delhi,Delhi,2023-11-30,11,2023,post-monsoon,30.3,54.2,13.2,industrial,21,cooking,minor,12.0,3.24,5231.0,0,80240.0,0,0,low
+SYN-0232,Chennai,Tamil Nadu,2024-06-07,6,2024,monsoon,17.1,78.8,2.2,public,38,cooking,minor,14.5,2.39,16758.0,0,32327.0,0,0,low
+SYN-0233,Hyderabad,Telangana,2024-04-25,4,2024,summer,33.1,49.8,9.9,commercial,52,waste/other,minor,20.1,3.41,13966.0,0,197779.0,0,0,low
+SYN-0234,Kolkata,West Bengal,2022-06-23,6,2022,monsoon,27.8,75.6,5.0,commercial,29,industrial,major,16.1,9.09,8317.0,1,62797.0,0,0,high
+SYN-0235,Bengaluru,Karnataka,2022-05-12,5,2022,summer,32.1,63.9,8.0,commercial,24,electrical fault,moderate,16.4,8.8,8573.0,0,63914.0,0,0,moderate
+SYN-0236,Mumbai,Maharashtra,2024-03-23,3,2024,summer,31.4,48.5,24.8,commercial,24,LPG/gas leak,minor,12.2,3.27,18052.0,0,101338.0,0,0,moderate
+SYN-0237,New Delhi,Delhi,2022-08-09,8,2022,monsoon,27.2,52.7,18.0,mixed use,33,cooking,major,7.8,1.13,17825.0,0,63756.0,0,0,high
+SYN-0238,Chennai,Tamil Nadu,2024-07-17,7,2024,monsoon,27.1,41.5,8.4,residential,13,waste/other,moderate,10.5,0.98,16201.0,0,205579.0,0,0,low
+SYN-0239,Hyderabad,Telangana,2024-06-15,6,2024,monsoon,24.9,68.4,22.4,mixed use,72,waste/other,minor,20.3,4.4,20269.0,0,111993.0,0,0,low
+SYN-0240,Kolkata,West Bengal,2024-06-17,6,2024,monsoon,34.6,68.6,18.3,public,29,cooking,moderate,15.5,0.62,20201.0,0,52580.0,0,0,low
+SYN-0241,Bengaluru,Karnataka,2024-05-12,5,2024,summer,31.4,41.9,1.7,residential,14,electrical fault,minor,25.1,11.77,9696.0,0,18543.0,0,0,moderate
+SYN-0242,Mumbai,Maharashtra,2023-09-20,9,2023,monsoon,21.0,83.1,12.7,commercial,35,fireworks,moderate,17.4,5.99,23842.0,0,189484.0,0,0,low
+SYN-0243,New Delhi,Delhi,2023-09-26,9,2023,monsoon,24.9,71.0,21.7,commercial,31,cooking,moderate,12.1,5.28,22968.0,0,13257.0,0,0,low
+SYN-0244,Chennai,Tamil Nadu,2024-04-26,4,2024,summer,26.6,48.8,3.4,commercial,29,industrial,moderate,17.0,3.79,20077.0,0,126227.0,0,0,low
+SYN-0245,Hyderabad,Telangana,2023-09-07,9,2023,monsoon,22.8,76.2,13.9,public,27,cooking,moderate,14.1,1.8,16995.0,0,45996.0,0,0,low
+SYN-0246,Kolkata,West Bengal,2023-12-20,12,2023,winter,24.7,53.0,20.9,industrial,15,electrical fault,critical,28.5,9.51,10580.0,0,108690.0,0,0,critical
+SYN-0247,Bengaluru,Karnataka,2022-08-24,8,2022,monsoon,23.0,79.1,8.3,mixed use,20,electrical fault,minor,14.1,3.24,24148.0,0,38801.0,0,0,moderate
+SYN-0248,Mumbai,Maharashtra,2023-06-01,6,2023,monsoon,23.0,37.9,6.4,mixed use,12,electrical fault,moderate,19.4,8.37,29081.0,0,5157.0,1,0,moderate
+SYN-0249,New Delhi,Delhi,2024-10-05,10,2024,post-monsoon,26.3,45.5,9.9,mixed use,1,electrical fault,major,13.9,4.62,7564.0,0,19556.0,0,0,high
+SYN-0250,Chennai,Tamil Nadu,2024-08-05,8,2024,monsoon,13.6,58.5,9.1,commercial,58,waste/other,major,20.1,7.46,17501.0,1,193722.0,0,0,high
+SYN-0251,Hyderabad,Telangana,2023-11-12,11,2023,post-monsoon,22.8,67.4,18.4,public,32,electrical fault,minor,15.1,6.29,28167.0,0,14543.0,0,0,moderate
+SYN-0252,Kolkata,West Bengal,2023-01-11,1,2023,winter,21.6,45.8,22.0,commercial,58,LPG/gas leak,moderate,19.4,10.51,6425.0,0,38086.0,0,0,moderate
+SYN-0253,Bengaluru,Karnataka,2022-12-12,12,2022,winter,26.3,39.6,5.0,residential,50,waste/other,minor,21.2,11.25,25341.0,0,41762.0,0,0,low
+SYN-0254,Mumbai,Maharashtra,2023-01-25,1,2023,winter,25.0,33.6,4.0,industrial,2,cooking,major,13.9,1.98,26909.0,1,1111821.0,0,0,high
+SYN-0255,New Delhi,Delhi,2023-08-21,8,2023,monsoon,21.2,63.0,4.5,commercial,31,LPG/gas leak,major,13.5,8.03,9616.0,1,209447.0,0,0,high
+SYN-0256,Chennai,Tamil Nadu,2024-05-06,5,2024,summer,32.0,53.4,19.7,commercial,1,industrial,minor,20.9,6.7,10386.0,0,49209.0,0,0,low
+SYN-0257,Hyderabad,Telangana,2024-10-04,10,2024,post-monsoon,23.0,56.9,14.4,industrial,33,electrical fault,critical,17.8,7.4,14629.0,1,404812.0,0,0,critical
+SYN-0258,Kolkata,West Bengal,2023-03-30,3,2023,summer,31.2,61.6,18.8,commercial,0,electrical fault,minor,15.7,7.07,6609.0,0,56384.0,0,0,moderate
+SYN-0259,Bengaluru,Karnataka,2023-07-08,7,2023,monsoon,18.3,68.6,7.6,public,38,cooking,major,18.2,5.73,26711.0,1,343557.0,0,0,high
+SYN-0260,Mumbai,Maharashtra,2024-06-23,6,2024,monsoon,28.4,79.9,1.8,public,31,cooking,major,14.5,2.71,27690.0,0,11332.0,0,0,high
+SYN-0261,New Delhi,Delhi,2023-08-23,8,2023,monsoon,21.0,62.6,11.9,industrial,45,LPG/gas leak,moderate,10.7,1.37,29431.0,0,44271.0,0,0,moderate
+SYN-0262,Chennai,Tamil Nadu,2022-03-17,3,2022,summer,34.2,58.8,14.0,commercial,23,fireworks,moderate,22.3,8.05,23069.0,0,19109.0,0,0,low
+SYN-0263,Hyderabad,Telangana,2022-04-28,4,2022,summer,27.8,66.9,17.9,mixed use,3,industrial,major,18.3,6.78,29267.0,1,343209.0,0,0,high
+SYN-0264,Kolkata,West Bengal,2023-12-12,12,2023,winter,33.2,47.2,9.0,residential,15,waste/other,moderate,13.4,2.14,12693.0,0,29142.0,0,0,low
+SYN-0265,Bengaluru,Karnataka,2024-10-01,10,2024,post-monsoon,28.3,43.4,2.7,mixed use,60,waste/other,moderate,21.7,11.0,21620.0,0,476278.0,0,0,low
+SYN-0266,Mumbai,Maharashtra,2024-08-23,8,2024,monsoon,25.9,59.2,9.4,public,4,waste/other,minor,18.3,11.25,23580.0,0,3546.0,0,0,low
+SYN-0267,New Delhi,Delhi,2023-12-16,12,2023,winter,31.6,56.8,6.2,commercial,14,electrical fault,moderate,19.1,5.66,22030.0,0,124264.0,0,0,moderate
+SYN-0268,Chennai,Tamil Nadu,2024-01-01,1,2024,winter,17.7,55.3,9.2,industrial,46,cooking,minor,20.1,6.99,22122.0,0,78505.0,0,0,low
+SYN-0269,Hyderabad,Telangana,2023-08-26,8,2023,monsoon,30.3,56.5,2.6,commercial,37,cooking,moderate,16.8,1.86,25635.0,0,56231.0,0,0,low
+SYN-0270,Kolkata,West Bengal,2022-05-02,5,2022,summer,24.6,59.6,9.7,mixed use,37,waste/other,minor,19.7,11.99,11564.0,0,37140.0,0,0,low
+SYN-0271,Bengaluru,Karnataka,2022-02-23,2,2022,winter,24.5,33.0,2.5,commercial,14,electrical fault,minor,19.7,7.4,15310.0,0,121961.0,0,0,moderate
+SYN-0272,Mumbai,Maharashtra,2023-02-24,2,2023,winter,26.5,54.9,10.5,residential,20,electrical fault,minor,22.8,10.14,3926.0,0,49057.0,0,0,moderate
+SYN-0273,New Delhi,Delhi,2024-03-02,3,2024,summer,27.6,58.4,22.2,commercial,34,cooking,minor,10.1,1.22,6248.0,0,39892.0,0,0,low
+SYN-0274,Chennai,Tamil Nadu,2024-09-01,9,2024,monsoon,17.9,71.0,22.0,industrial,48,electrical fault,minor,14.1,3.24,25764.0,0,95141.0,0,0,moderate
+SYN-0275,Hyderabad,Telangana,2022-10-20,10,2022,post-monsoon,25.2,63.1,12.7,industrial,12,electrical fault,minor,26.6,11.22,14394.0,0,24307.0,0,0,moderate
+SYN-0276,Kolkata,West Bengal,2024-11-06,11,2024,post-monsoon,29.7,41.5,2.1,residential,22,waste/other,minor,15.3,6.32,7942.0,0,17218.0,0,0,low
+SYN-0277,Bengaluru,Karnataka,2024-07-26,7,2024,monsoon,22.9,57.1,10.3,commercial,25,waste/other,major,26.8,11.39,27129.0,1,134732.0,0,0,high
+SYN-0278,Mumbai,Maharashtra,2023-02-20,2,2023,winter,23.4,51.8,12.6,public,40,industrial,moderate,13.8,0.68,4254.0,0,41015.0,0,0,low
+SYN-0279,New Delhi,Delhi,2024-10-11,10,2024,post-monsoon,25.4,53.9,19.2,industrial,47,cooking,minor,13.3,6.05,8429.0,0,8221.0,0,0,low
+SYN-0280,Chennai,Tamil Nadu,2023-06-15,6,2023,monsoon,25.3,25.5,3.2,residential,15,waste/other,moderate,8.2,2.43,10948.0,0,72090.0,1,0,low
+SYN-0281,Hyderabad,Telangana,2023-12-23,12,2023,winter,24.9,54.1,14.5,public,4,cooking,moderate,11.2,0.45,2708.0,0,81950.0,0,0,low
+SYN-0282,Kolkata,West Bengal,2024-10-25,10,2024,post-monsoon,26.4,28.6,22.8,residential,30,cooking,moderate,29.1,11.37,23632.0,0,81006.0,0,0,low
+SYN-0283,Bengaluru,Karnataka,2022-05-04,5,2022,summer,27.7,61.5,9.9,industrial,37,cooking,minor,15.6,3.51,17990.0,0,11856.0,0,0,low
+SYN-0284,Mumbai,Maharashtra,2024-05-17,5,2024,summer,26.4,73.9,9.7,residential,17,electrical fault,major,19.7,5.85,6580.0,0,66133.0,0,0,high
+SYN-0285,New Delhi,Delhi,2024-02-13,2,2024,winter,21.9,47.2,22.4,mixed use,22,electrical fault,minor,20.2,6.63,14716.0,0,31674.0,0,0,moderate
+SYN-0286,Chennai,Tamil Nadu,2024-08-23,8,2024,monsoon,23.9,78.0,3.9,residential,12,waste/other,minor,16.3,4.24,7189.0,0,152219.0,0,0,low
+SYN-0287,Hyderabad,Telangana,2024-06-27,6,2024,monsoon,28.1,77.6,24.1,commercial,11,electrical fault,major,29.2,11.94,4219.0,1,336133.0,0,0,high
+SYN-0288,Kolkata,West Bengal,2024-02-15,2,2024,winter,26.3,62.9,1.5,commercial,48,industrial,minor,11.8,0.8,25323.0,0,11334.0,0,0,low
+SYN-0289,Bengaluru,Karnataka,2023-07-22,7,2023,monsoon,22.3,80.9,11.4,mixed use,16,electrical fault,minor,17.2,8.51,8815.0,0,96859.0,0,0,moderate
+SYN-0290,Mumbai,Maharashtra,2022-05-03,5,2022,summer,28.8,46.9,4.4,industrial,31,cooking,moderate,26.2,8.05,14380.0,0,47060.0,1,0,low
+SYN-0291,New Delhi,Delhi,2024-07-11,7,2024,monsoon,28.9,74.6,11.9,residential,9,electrical fault,moderate,18.4,8.83,26904.0,0,78792.0,0,0,moderate
+SYN-0292,Chennai,Tamil Nadu,2023-05-14,5,2023,summer,26.1,61.7,11.4,industrial,71,cooking,minor,18.9,3.06,20052.0,0,43447.0,0,0,low
+SYN-0293,Hyderabad,Telangana,2024-08-02,8,2024,monsoon,28.9,51.4,8.7,public,0,electrical fault,moderate,13.3,4.75,4979.0,0,115395.0,0,0,moderate
+SYN-0294,Kolkata,West Bengal,2023-06-01,6,2023,monsoon,22.8,92.5,10.2,industrial,33,cooking,moderate,11.8,3.75,19414.0,0,128183.0,0,0,low
+SYN-0295,Bengaluru,Karnataka,2023-12-03,12,2023,winter,21.9,65.1,19.9,residential,16,electrical fault,major,24.7,11.4,11580.0,1,241411.0,0,0,high
+SYN-0296,Mumbai,Maharashtra,2024-01-18,1,2024,winter,25.7,56.5,20.7,industrial,35,industrial,minor,20.8,7.71,9588.0,0,24300.0,0,0,low
+SYN-0297,New Delhi,Delhi,2023-11-08,11,2023,post-monsoon,21.6,50.7,24.2,commercial,25,electrical fault,critical,15.5,4.24,27346.0,0,139652.0,0,0,critical
+SYN-0298,Chennai,Tamil Nadu,2023-03-01,3,2023,summer,25.0,27.5,4.3,industrial,21,electrical fault,minor,12.7,5.75,6756.0,0,12982.0,0,0,moderate
+SYN-0299,Hyderabad,Telangana,2024-09-23,9,2024,monsoon,20.3,61.6,13.2,mixed use,49,electrical fault,moderate,17.0,3.31,19231.0,0,26274.0,0,0,moderate
+SYN-0300,Kolkata,West Bengal,2023-10-13,10,2023,post-monsoon,23.1,60.4,1.7,residential,16,waste/other,moderate,15.7,6.7,16475.0,0,16908.0,0,0,low
+SYN-0301,Bengaluru,Karnataka,2022-06-30,6,2022,monsoon,27.5,70.6,17.8,mixed use,52,electrical fault,moderate,16.5,3.62,5937.0,0,6658.0,0,0,moderate
+SYN-0302,Mumbai,Maharashtra,2024-03-14,3,2024,summer,35.8,65.0,12.4,industrial,14,industrial,minor,8.8,1.26,11304.0,0,24586.0,0,0,low
+SYN-0303,New Delhi,Delhi,2024-10-25,10,2024,post-monsoon,19.6,51.2,6.2,public,16,waste/other,moderate,19.6,2.21,29315.0,0,11691.0,0,0,low
+SYN-0304,Chennai,Tamil Nadu,2022-05-25,5,2022,summer,24.9,45.4,12.1,public,27,cooking,minor,20.2,7.9,7637.0,0,84256.0,0,0,low
+SYN-0305,Hyderabad,Telangana,2022-08-22,8,2022,monsoon,19.7,55.1,13.2,industrial,24,fireworks,major,14.9,7.53,25657.0,0,20294.0,1,0,high
+SYN-0306,Kolkata,West Bengal,2022-11-27,11,2022,post-monsoon,28.7,88.4,18.3,commercial,13,LPG/gas leak,moderate,20.2,8.72,22348.0,0,43613.0,0,0,moderate
+SYN-0307,Bengaluru,Karnataka,2023-10-11,10,2023,post-monsoon,28.4,56.6,13.2,public,8,cooking,minor,9.6,0.87,6120.0,0,123909.0,0,0,low
+SYN-0308,Mumbai,Maharashtra,2024-01-21,1,2024,winter,27.3,73.2,22.5,public,17,electrical fault,moderate,26.7,10.86,18438.0,0,32054.0,0,0,moderate
+SYN-0309,New Delhi,Delhi,2024-06-03,6,2024,monsoon,29.4,65.3,23.8,residential,54,electrical fault,minor,21.9,10.92,7898.0,0,62354.0,0,0,moderate
+SYN-0310,Chennai,Tamil Nadu,2024-04-22,4,2024,summer,27.5,56.1,1.0,public,52,LPG/gas leak,minor,23.5,9.3,21740.0,0,58796.0,0,0,moderate
+SYN-0311,Hyderabad,Telangana,2022-01-08,1,2022,winter,24.1,32.4,17.6,commercial,16,electrical fault,minor,26.8,11.26,9077.0,0,12370.0,0,0,moderate
+SYN-0312,Kolkata,West Bengal,2023-12-25,12,2023,winter,20.7,57.9,20.0,commercial,43,cooking,minor,25.6,7.8,21758.0,0,154016.0,0,0,low
+SYN-0313,Bengaluru,Karnataka,2022-09-24,9,2022,monsoon,26.1,69.6,7.3,commercial,0,cooking,minor,20.7,7.3,16812.0,0,22449.0,0,0,low
+SYN-0314,Mumbai,Maharashtra,2024-12-15,12,2024,winter,19.3,43.1,16.1,mixed use,19,cooking,major,19.0,4.7,12126.0,1,25171.0,1,0,high
+SYN-0315,New Delhi,Delhi,2024-05-06,5,2024,summer,29.1,59.3,8.9,residential,34,cooking,minor,20.6,8.19,15386.0,0,14951.0,0,0,low
+SYN-0316,Chennai,Tamil Nadu,2023-06-03,6,2023,monsoon,29.2,84.4,4.2,residential,37,electrical fault,major,17.7,7.74,4033.0,1,16551.0,0,0,high
+SYN-0317,Hyderabad,Telangana,2024-07-13,7,2024,monsoon,23.5,57.0,23.4,residential,46,industrial,major,14.0,3.19,25483.0,1,881178.0,0,0,high
+SYN-0318,Kolkata,West Bengal,2022-03-13,3,2022,summer,29.4,71.2,11.6,commercial,23,cooking,minor,10.7,1.39,5393.0,0,9355.0,0,0,low
+SYN-0319,Bengaluru,Karnataka,2023-09-12,9,2023,monsoon,24.4,57.5,17.9,residential,49,electrical fault,minor,24.1,11.49,23988.0,0,15197.0,0,0,moderate
+SYN-0320,Mumbai,Maharashtra,2022-04-23,4,2022,summer,23.5,48.7,13.7,residential,1,electrical fault,minor,24.9,10.22,17157.0,0,35147.0,0,0,moderate
+SYN-0321,New Delhi,Delhi,2024-09-30,9,2024,monsoon,28.1,62.9,23.1,mixed use,35,electrical fault,minor,23.7,7.78,12476.0,0,27801.0,0,0,moderate
+SYN-0322,Chennai,Tamil Nadu,2022-09-11,9,2022,monsoon,34.6,55.6,1.4,public,15,electrical fault,major,12.7,7.37,5898.0,0,31745.0,0,0,high
+SYN-0323,Hyderabad,Telangana,2023-01-05,1,2023,winter,32.1,37.7,2.3,mixed use,71,LPG/gas leak,moderate,22.1,11.13,2863.0,0,15750.0,0,0,moderate
+SYN-0324,Kolkata,West Bengal,2023-08-27,8,2023,monsoon,21.6,62.0,5.3,mixed use,25,cooking,moderate,8.2,0.47,26107.0,0,31286.0,0,0,low
+SYN-0325,Bengaluru,Karnataka,2023-03-19,3,2023,summer,31.5,69.6,21.5,industrial,17,cooking,moderate,15.8,1.06,20447.0,0,31783.0,0,0,low
+SYN-0326,Mumbai,Maharashtra,2023-11-08,11,2023,post-monsoon,23.7,97.8,12.2,industrial,27,industrial,moderate,17.2,6.96,21899.0,0,99686.0,0,0,low
+SYN-0327,New Delhi,Delhi,2023-01-08,1,2023,winter,21.5,44.2,19.6,residential,39,LPG/gas leak,critical,26.6,9.9,24057.0,0,18164.0,0,0,critical
+SYN-0328,Chennai,Tamil Nadu,2024-06-16,6,2024,monsoon,19.4,88.4,3.1,residential,36,industrial,major,20.1,10.79,2948.0,0,67687.0,0,0,high
+SYN-0329,Hyderabad,Telangana,2022-08-11,8,2022,monsoon,18.8,68.4,10.3,mixed use,31,cooking,minor,16.6,6.58,12438.0,0,80333.0,0,0,low
+SYN-0330,Kolkata,West Bengal,2022-08-31,8,2022,monsoon,24.9,73.0,17.0,public,29,cooking,minor,18.3,10.12,3053.0,0,14402.0,0,0,low
+SYN-0331,Bengaluru,Karnataka,2022-11-27,11,2022,post-monsoon,25.7,66.4,14.6,commercial,45,electrical fault,critical,17.3,1.92,3816.0,1,60707.0,0,0,critical
+SYN-0332,Mumbai,Maharashtra,2022-06-10,6,2022,monsoon,22.1,52.5,12.4,mixed use,38,electrical fault,moderate,17.2,7.63,4879.0,0,7242.0,0,0,moderate
+SYN-0333,New Delhi,Delhi,2024-06-28,6,2024,monsoon,23.7,79.4,22.9,industrial,27,waste/other,moderate,18.4,7.18,3355.0,0,4785.0,0,0,low
+SYN-0334,Chennai,Tamil Nadu,2023-04-20,4,2023,summer,27.9,70.6,22.5,public,27,electrical fault,moderate,22.7,8.34,24754.0,0,9496.0,0,0,moderate
+SYN-0335,Hyderabad,Telangana,2024-07-17,7,2024,monsoon,20.6,58.5,4.1,commercial,13,electrical fault,minor,24.1,9.81,26143.0,0,68488.0,0,0,moderate
+SYN-0336,Kolkata,West Bengal,2023-10-13,10,2023,post-monsoon,24.7,63.8,21.0,industrial,26,electrical fault,minor,25.3,10.58,18160.0,0,18186.0,0,0,moderate
+SYN-0337,Bengaluru,Karnataka,2023-12-29,12,2023,winter,26.9,37.6,15.5,mixed use,31,industrial,minor,15.1,6.29,3025.0,0,81053.0,0,0,low
+SYN-0338,Mumbai,Maharashtra,2023-05-18,5,2023,summer,25.0,52.9,22.4,commercial,0,industrial,minor,23.9,10.09,24588.0,0,167534.0,0,0,low
+SYN-0339,New Delhi,Delhi,2022-06-23,6,2022,monsoon,20.3,82.3,9.6,residential,35,waste/other,moderate,23.7,7.89,27453.0,0,38240.0,0,0,low
+SYN-0340,Chennai,Tamil Nadu,2022-04-18,4,2022,summer,25.0,77.3,8.6,mixed use,34,industrial,minor,14.1,0.76,14179.0,0,21712.0,0,0,low
+SYN-0341,Hyderabad,Telangana,2024-11-17,11,2024,post-monsoon,29.6,63.2,11.6,residential,21,cooking,minor,13.0,0.96,3511.0,0,41263.0,0,0,low
+SYN-0342,Kolkata,West Bengal,2024-04-07,4,2024,summer,28.1,73.5,24.7,residential,12,electrical fault,minor,11.7,2.28,19485.0,0,46502.0,0,0,moderate
+SYN-0343,Bengaluru,Karnataka,2023-02-16,2,2023,winter,30.8,63.5,7.4,commercial,44,industrial,minor,12.7,1.12,3721.0,0,185398.0,0,0,low
+SYN-0344,Mumbai,Maharashtra,2024-04-28,4,2024,summer,34.0,75.7,5.7,residential,28,fireworks,minor,11.3,3.34,5992.0,0,694198.0,0,0,low
+SYN-0345,New Delhi,Delhi,2024-04-23,4,2024,summer,29.8,50.7,13.1,residential,47,cooking,minor,21.1,5.91,26521.0,0,56078.0,0,0,low
+SYN-0346,Chennai,Tamil Nadu,2023-10-28,10,2023,post-monsoon,28.2,53.1,9.5,residential,31,cooking,minor,13.9,1.33,16359.0,0,38203.0,1,0,low
+SYN-0347,Hyderabad,Telangana,2022-04-10,4,2022,summer,36.6,55.0,1.5,public,50,waste/other,critical,27.3,9.77,24704.0,1,113033.0,0,0,critical
+SYN-0348,Kolkata,West Bengal,2022-05-16,5,2022,summer,30.4,60.0,14.5,commercial,22,electrical fault,minor,21.9,10.28,14496.0,0,218930.0,0,0,moderate
+SYN-0349,Bengaluru,Karnataka,2022-03-08,3,2022,summer,27.1,60.8,8.9,mixed use,28,waste/other,minor,10.9,0.96,29596.0,0,60561.0,0,0,low
+SYN-0350,Mumbai,Maharashtra,2023-03-24,3,2023,summer,27.3,65.5,17.9,residential,42,cooking,minor,19.7,8.03,12349.0,0,69274.0,0,0,low
+SYN-0351,New Delhi,Delhi,2023-01-05,1,2023,winter,18.1,75.5,20.3,residential,28,waste/other,minor,14.4,4.84,15769.0,0,178964.0,0,0,low
+SYN-0352,Chennai,Tamil Nadu,2023-09-10,9,2023,monsoon,31.8,82.7,16.3,residential,17,cooking,moderate,18.5,4.6,25142.0,0,181849.0,0,0,low
+SYN-0353,Hyderabad,Telangana,2024-04-28,4,2024,summer,24.8,69.1,24.9,public,44,electrical fault,minor,13.5,5.51,11980.0,0,5385.0,0,0,moderate
+SYN-0354,Kolkata,West Bengal,2024-02-05,2,2024,winter,22.1,40.2,8.3,commercial,70,electrical fault,moderate,14.8,0.47,8501.0,0,29417.0,0,0,moderate
+SYN-0355,Bengaluru,Karnataka,2023-11-05,11,2023,post-monsoon,27.3,54.4,5.3,commercial,6,electrical fault,moderate,13.3,0.64,3075.0,0,58513.0,0,0,moderate
+SYN-0356,Mumbai,Maharashtra,2023-08-30,8,2023,monsoon,29.8,68.4,20.1,mixed use,8,industrial,major,14.2,2.62,15478.0,0,13321.0,1,0,high
+SYN-0357,New Delhi,Delhi,2022-09-02,9,2022,monsoon,30.1,80.4,4.9,residential,3,industrial,major,26.7,10.81,16263.0,0,270901.0,0,0,high
+SYN-0358,Chennai,Tamil Nadu,2023-06-17,6,2023,monsoon,24.3,72.5,15.7,residential,31,waste/other,minor,11.3,5.65,14751.0,0,181756.0,0,0,low
+SYN-0359,Hyderabad,Telangana,2023-10-15,10,2023,post-monsoon,24.6,75.4,5.3,residential,23,cooking,minor,14.0,11.85,28614.0,0,31729.0,0,0,low
+SYN-0360,Kolkata,West Bengal,2022-01-26,1,2022,winter,31.3,60.3,18.7,commercial,22,LPG/gas leak,critical,31.2,11.86,12689.0,1,317461.0,0,0,critical
+SYN-0361,Bengaluru,Karnataka,2022-06-27,6,2022,monsoon,26.5,82.1,3.3,public,10,waste/other,minor,25.5,10.09,27848.0,0,38078.0,0,0,low
+SYN-0362,Mumbai,Maharashtra,2023-12-24,12,2023,winter,29.2,49.7,4.9,commercial,13,LPG/gas leak,minor,23.0,9.27,11493.0,0,207815.0,0,0,moderate
+SYN-0363,New Delhi,Delhi,2024-01-03,1,2024,winter,27.1,71.9,1.9,industrial,0,electrical fault,minor,4.7,0.71,9289.0,0,139044.0,0,0,moderate
+SYN-0364,Chennai,Tamil Nadu,2023-12-25,12,2023,winter,19.1,48.3,5.0,industrial,31,electrical fault,major,29.0,10.16,3334.0,0,63958.0,0,0,high
+SYN-0365,Hyderabad,Telangana,2023-04-20,4,2023,summer,22.0,41.1,23.4,commercial,22,cooking,moderate,16.2,8.47,16647.0,0,29395.0,0,0,low
+SYN-0366,Kolkata,West Bengal,2023-07-30,7,2023,monsoon,25.0,98,1.0,mixed use,62,fireworks,major,25.6,11.51,11038.0,1,302212.0,0,0,high
+SYN-0367,Bengaluru,Karnataka,2024-09-06,9,2024,monsoon,22.9,69.2,2.3,industrial,25,cooking,moderate,15.7,4.22,8571.0,0,16275.0,0,0,low
+SYN-0368,Mumbai,Maharashtra,2022-05-14,5,2022,summer,27.9,71.4,8.1,public,29,waste/other,minor,19.6,8.87,8105.0,0,30037.0,0,0,low
+SYN-0369,New Delhi,Delhi,2022-07-09,7,2022,monsoon,17.7,63.5,11.2,commercial,1,cooking,minor,20.5,11.37,16570.0,0,91698.0,0,0,low
+SYN-0370,Chennai,Tamil Nadu,2022-07-27,7,2022,monsoon,34.0,59.6,6.6,public,36,electrical fault,moderate,19.7,5.58,22349.0,0,308396.0,0,0,moderate
+SYN-0371,Hyderabad,Telangana,2022-12-15,12,2022,winter,23.7,29.2,15.7,commercial,26,LPG/gas leak,major,10.3,1.12,6638.0,0,14306.0,0,0,high
+SYN-0372,Kolkata,West Bengal,2023-11-25,11,2023,post-monsoon,23.4,53.2,12.6,commercial,15,fireworks,minor,16.4,3.49,28541.0,0,22842.0,0,0,low
+SYN-0373,Bengaluru,Karnataka,2022-05-02,5,2022,summer,24.6,61.6,8.4,industrial,0,industrial,minor,31.8,10.06,13411.0,0,162911.0,0,0,low
+SYN-0374,Mumbai,Maharashtra,2024-05-19,5,2024,summer,31.6,69.1,22.0,residential,21,cooking,minor,8.0,0.66,18965.0,0,76530.0,0,0,low
+SYN-0375,New Delhi,Delhi,2024-11-13,11,2024,post-monsoon,24.3,49.3,21.1,public,18,cooking,minor,19.8,7.33,23761.0,0,273885.0,0,0,low
+SYN-0376,Chennai,Tamil Nadu,2022-01-01,1,2022,winter,21.0,62.3,1.5,industrial,17,waste/other,minor,25.9,10.66,17590.0,0,61636.0,0,0,low
+SYN-0377,Hyderabad,Telangana,2023-12-08,12,2023,winter,21.7,56.2,22.7,industrial,45,industrial,moderate,19.1,4.64,12103.0,0,17178.0,0,0,low
+SYN-0378,Kolkata,West Bengal,2023-09-10,9,2023,monsoon,18.7,68.6,6.0,commercial,4,cooking,critical,15.5,9.33,15812.0,0,105687.0,0,0,critical
+SYN-0379,Bengaluru,Karnataka,2023-10-22,10,2023,post-monsoon,28.5,25,18.1,commercial,51,electrical fault,minor,12.9,1.32,9797.0,0,20163.0,0,0,moderate
+SYN-0380,Mumbai,Maharashtra,2023-05-09,5,2023,summer,35.3,73.3,19.1,industrial,6,industrial,minor,17.9,8.55,21546.0,0,31548.0,0,0,low
+SYN-0381,New Delhi,Delhi,2022-03-19,3,2022,summer,28.5,58.3,10.0,residential,38,electrical fault,minor,16.8,4.28,8170.0,0,40363.0,0,0,moderate
+SYN-0382,Chennai,Tamil Nadu,2022-03-14,3,2022,summer,28.6,45.8,17.3,commercial,18,cooking,minor,14.3,4.53,4309.0,0,36771.0,0,0,low
+SYN-0383,Hyderabad,Telangana,2022-08-11,8,2022,monsoon,22.6,93.0,14.1,public,27,electrical fault,moderate,12.6,0.59,4073.0,0,16381.0,0,0,moderate
+SYN-0384,Kolkata,West Bengal,2023-07-02,7,2023,monsoon,24.9,50.4,23.6,residential,36,electrical fault,major,25.7,11.94,10251.0,0,6785.0,0,0,high
+SYN-0385,Bengaluru,Karnataka,2022-11-27,11,2022,post-monsoon,26.1,63.8,6.0,mixed use,38,waste/other,minor,20.6,5.15,24959.0,0,15568.0,0,0,low
+SYN-0386,Mumbai,Maharashtra,2022-07-15,7,2022,monsoon,16.2,52.0,21.7,residential,23,fireworks,moderate,20.3,4.21,5211.0,0,83918.0,0,0,low
+SYN-0387,New Delhi,Delhi,2024-04-28,4,2024,summer,25.5,51.5,9.1,residential,47,waste/other,major,19.8,9.15,5502.0,1,158831.0,1,0,high
+SYN-0388,Chennai,Tamil Nadu,2023-08-21,8,2023,monsoon,28.2,64.1,3.4,public,32,LPG/gas leak,minor,17.4,9.27,28389.0,0,75274.0,0,0,moderate
+SYN-0389,Hyderabad,Telangana,2024-07-03,7,2024,monsoon,26.8,55.1,17.7,industrial,25,industrial,minor,12.7,1.28,25558.0,0,6881.0,0,0,low
+SYN-0390,Kolkata,West Bengal,2023-04-04,4,2023,summer,34.7,55.4,10.3,commercial,22,industrial,minor,26.8,8.25,4952.0,0,29387.0,0,0,low
+SYN-0391,Bengaluru,Karnataka,2023-01-17,1,2023,winter,24.8,48.6,4.1,industrial,31,waste/other,minor,24.2,4.73,19279.0,0,3946.0,0,0,low
+SYN-0392,Mumbai,Maharashtra,2024-11-17,11,2024,post-monsoon,20.0,26.9,1.0,public,0,fireworks,minor,26.7,10.7,3369.0,0,189059.0,0,0,low
+SYN-0393,New Delhi,Delhi,2024-04-06,4,2024,summer,32.8,45.1,17.4,industrial,61,industrial,minor,15.2,4.89,18092.0,0,11762.0,0,0,low
+SYN-0394,Chennai,Tamil Nadu,2023-02-18,2,2023,winter,18.8,35.0,14.9,commercial,13,electrical fault,moderate,18.9,1.09,14917.0,0,72398.0,0,0,moderate
+SYN-0395,Hyderabad,Telangana,2023-04-04,4,2023,summer,22.5,37.8,15.8,mixed use,12,electrical fault,moderate,19.8,11.7,9214.0,0,11258.0,0,0,moderate
+SYN-0396,Kolkata,West Bengal,2024-06-27,6,2024,monsoon,32.3,59.8,6.9,public,12,cooking,minor,10.2,1.3,17409.0,0,12801.0,0,0,low
+SYN-0397,Bengaluru,Karnataka,2023-08-30,8,2023,monsoon,22.8,83.1,13.7,public,19,fireworks,minor,18.8,7.06,4679.0,0,67698.0,0,0,low
+SYN-0398,Mumbai,Maharashtra,2022-03-17,3,2022,summer,29.7,45.2,9.3,mixed use,34,electrical fault,minor,19.9,5.92,10751.0,0,44216.0,0,0,moderate
+SYN-0399,New Delhi,Delhi,2022-05-16,5,2022,summer,31.5,40.6,2.3,commercial,0,waste/other,minor,13.1,2.37,29190.0,0,25337.0,0,0,low
+SYN-0400,Chennai,Tamil Nadu,2024-03-07,3,2024,summer,31.7,58.7,7.0,industrial,42,electrical fault,moderate,16.0,6.76,26643.0,0,24045.0,0,0,moderate
+SYN-0401,Hyderabad,Telangana,2024-10-10,10,2024,post-monsoon,19.7,40.5,14.9,commercial,2,cooking,minor,13.2,4.59,28318.0,0,13525.0,0,0,low
+SYN-0402,Kolkata,West Bengal,2023-03-01,3,2023,summer,29.4,52.8,23.7,residential,0,electrical fault,minor,16.9,5.05,25770.0,0,97452.0,0,0,moderate
+SYN-0403,Bengaluru,Karnataka,2023-08-16,8,2023,monsoon,25.2,74.0,19.2,mixed use,18,electrical fault,moderate,17.9,5.26,22787.0,0,24924.0,0,0,moderate
+SYN-0404,Mumbai,Maharashtra,2022-10-19,10,2022,post-monsoon,18.8,63.2,23.7,industrial,23,fireworks,minor,15.0,3.96,19757.0,0,192904.0,0,0,low
+SYN-0405,New Delhi,Delhi,2022-10-11,10,2022,post-monsoon,27.0,76.4,4.5,residential,45,electrical fault,minor,18.2,8.2,6449.0,0,128286.0,0,0,moderate
+SYN-0406,Chennai,Tamil Nadu,2023-10-15,10,2023,post-monsoon,22.0,81.8,4.2,mixed use,43,cooking,minor,18.8,8.86,8303.0,0,18974.0,0,0,low
+SYN-0407,Hyderabad,Telangana,2023-06-12,6,2023,monsoon,36.2,82.0,17.3,public,33,waste/other,minor,12.1,0.65,15136.0,0,238126.0,0,0,low
+SYN-0408,Kolkata,West Bengal,2022-11-22,11,2022,post-monsoon,26.4,66.0,12.1,industrial,17,electrical fault,moderate,11.9,3.04,25972.0,0,17257.0,0,0,moderate
+SYN-0409,Bengaluru,Karnataka,2022-10-12,10,2022,post-monsoon,26.3,38.8,20.5,public,33,electrical fault,moderate,22.9,11.65,6178.0,0,76279.0,0,0,moderate
+SYN-0410,Mumbai,Maharashtra,2022-06-29,6,2022,monsoon,26.1,80.7,1.1,mixed use,18,cooking,major,25.9,5.86,7267.0,0,59802.0,0,0,high
+SYN-0411,New Delhi,Delhi,2022-01-01,1,2022,winter,24.9,72.4,16.6,mixed use,23,electrical fault,minor,25.3,10.16,27904.0,0,249346.0,0,0,moderate
+SYN-0412,Chennai,Tamil Nadu,2022-12-04,12,2022,winter,34.0,64.1,18.7,commercial,4,waste/other,major,23.5,7.99,22227.0,1,113006.0,0,0,high
+SYN-0413,Hyderabad,Telangana,2022-08-09,8,2022,monsoon,31.2,85.6,10.2,public,31,waste/other,minor,15.8,10.5,24398.0,0,44702.0,0,0,low
+SYN-0414,Kolkata,West Bengal,2022-10-11,10,2022,post-monsoon,26.0,60.6,19.0,commercial,15,electrical fault,moderate,18.6,6.53,20079.0,0,13141.0,0,0,moderate
+SYN-0415,Bengaluru,Karnataka,2022-05-17,5,2022,summer,28.2,64.2,24.9,industrial,11,electrical fault,moderate,15.7,3.46,23937.0,0,8178.0,0,0,moderate
+SYN-0416,Mumbai,Maharashtra,2024-06-16,6,2024,monsoon,23.4,86.6,8.5,commercial,37,electrical fault,minor,25.3,11.65,10610.0,0,55595.0,0,0,moderate
+SYN-0417,New Delhi,Delhi,2024-07-19,7,2024,monsoon,26.0,49.7,13.3,industrial,16,LPG/gas leak,minor,15.5,2.7,5096.0,0,4952.0,0,0,moderate
+SYN-0418,Chennai,Tamil Nadu,2022-08-01,8,2022,monsoon,23.8,81.3,20.7,industrial,16,cooking,major,17.9,8.51,19586.0,0,19683.0,0,0,high
+SYN-0419,Hyderabad,Telangana,2023-07-02,7,2023,monsoon,26.3,98,7.3,industrial,20,cooking,minor,26.4,9.06,11880.0,0,113619.0,0,0,low
+SYN-0420,Kolkata,West Bengal,2022-03-12,3,2022,summer,33.5,56.6,18.7,commercial,33,electrical fault,minor,19.2,11.04,21481.0,0,18083.0,0,0,moderate
+SYN-0421,Bengaluru,Karnataka,2022-10-25,10,2022,post-monsoon,20.7,59.5,22.3,commercial,18,LPG/gas leak,minor,12.7,4.22,10655.0,0,26965.0,0,0,moderate
+SYN-0422,Mumbai,Maharashtra,2022-01-08,1,2022,winter,20.6,25,6.8,industrial,11,electrical fault,major,18.6,10.92,5455.0,1,118972.0,0,0,high
+SYN-0423,New Delhi,Delhi,2022-10-25,10,2022,post-monsoon,18.5,25,9.6,public,39,electrical fault,minor,11.8,2.85,16335.0,0,16360.0,0,0,moderate
+SYN-0424,Chennai,Tamil Nadu,2024-07-05,7,2024,monsoon,23.7,49.1,5.3,residential,35,electrical fault,minor,19.2,11.01,10922.0,0,64163.0,0,0,moderate
+SYN-0425,Hyderabad,Telangana,2024-08-09,8,2024,monsoon,22.4,83.4,23.9,industrial,29,waste/other,minor,16.6,4.85,28573.0,0,27659.0,0,0,low
+SYN-0426,Kolkata,West Bengal,2024-08-28,8,2024,monsoon,24.7,54.4,22.4,mixed use,15,fireworks,minor,25.1,11.27,18358.0,0,131105.0,0,0,low
+SYN-0427,Bengaluru,Karnataka,2022-01-17,1,2022,winter,25.6,62.7,3.2,public,46,fireworks,moderate,16.3,4.3,28592.0,0,12635.0,0,0,low
+SYN-0428,Mumbai,Maharashtra,2022-02-21,2,2022,winter,31.4,77.7,10.2,industrial,18,industrial,moderate,21.0,7.22,10341.0,0,26688.0,0,0,low
+SYN-0429,New Delhi,Delhi,2024-07-24,7,2024,monsoon,21.5,82.0,1.0,commercial,22,cooking,minor,11.3,3.34,10593.0,0,363730.0,0,0,low
+SYN-0430,Chennai,Tamil Nadu,2023-12-11,12,2023,winter,26.6,42.1,5.6,industrial,48,cooking,minor,16.6,3.41,25595.0,0,16150.0,0,0,low
+SYN-0431,Hyderabad,Telangana,2022-12-30,12,2022,winter,23.7,79.7,1.0,residential,37,electrical fault,critical,16.2,2.07,7301.0,1,658651.0,1,0,critical
+SYN-0432,Kolkata,West Bengal,2024-04-01,4,2024,summer,31.4,32.3,12.6,industrial,15,waste/other,minor,15.3,0.37,3975.0,0,65679.0,0,0,low
+SYN-0433,Bengaluru,Karnataka,2024-06-05,6,2024,monsoon,29.7,45.1,12.2,commercial,29,electrical fault,moderate,22.7,7.87,3039.0,0,81374.0,0,0,moderate
+SYN-0434,Mumbai,Maharashtra,2022-05-14,5,2022,summer,31.0,37.5,16.4,mixed use,5,electrical fault,minor,9.7,3.05,21303.0,0,40981.0,0,0,moderate
+SYN-0435,New Delhi,Delhi,2022-05-07,5,2022,summer,25.3,71.5,9.5,mixed use,26,cooking,minor,13.4,3.72,14934.0,0,15841.0,0,0,low
+SYN-0436,Chennai,Tamil Nadu,2022-05-24,5,2022,summer,27.5,40.5,6.8,public,33,cooking,moderate,21.3,9.47,4606.0,0,19668.0,0,0,low
+SYN-0437,Hyderabad,Telangana,2022-08-08,8,2022,monsoon,20.9,73.7,17.0,mixed use,8,cooking,minor,23.1,8.79,7153.0,0,46804.0,0,0,low
+SYN-0438,Kolkata,West Bengal,2022-08-02,8,2022,monsoon,31.9,54.8,6.9,mixed use,1,LPG/gas leak,moderate,12.0,1.49,25691.0,0,51960.0,0,0,moderate
+SYN-0439,Bengaluru,Karnataka,2024-04-25,4,2024,summer,28.5,55.2,6.9,public,17,cooking,moderate,12.6,3.55,25543.0,0,93406.0,0,0,low
+SYN-0440,Mumbai,Maharashtra,2023-02-12,2,2023,winter,32.3,45.1,2.5,industrial,11,cooking,minor,19.2,10.01,28359.0,0,50403.0,0,0,low
+SYN-0441,New Delhi,Delhi,2024-08-28,8,2024,monsoon,21.3,78.8,13.4,commercial,0,industrial,major,8.9,1.09,4942.0,1,193101.0,0,0,high
+SYN-0442,Chennai,Tamil Nadu,2023-06-06,6,2023,monsoon,24.4,82.8,11.3,mixed use,20,waste/other,minor,20.0,11.64,22105.0,0,14023.0,0,0,low
+SYN-0443,Hyderabad,Telangana,2024-03-23,3,2024,summer,24.2,53.1,1.5,mixed use,31,electrical fault,minor,13.0,1.62,29327.0,0,20355.0,1,0,moderate
+SYN-0444,Kolkata,West Bengal,2024-09-19,9,2024,monsoon,31.3,69.9,21.1,mixed use,29,fireworks,moderate,22.2,7.66,16125.0,0,1000,0,0,low
+SYN-0445,Bengaluru,Karnataka,2022-04-05,4,2022,summer,29.1,43.1,12.4,residential,0,LPG/gas leak,moderate,15.2,4.94,20353.0,0,39573.0,0,0,moderate
+SYN-0446,Mumbai,Maharashtra,2023-02-12,2,2023,winter,21.9,39.3,15.6,public,3,cooking,minor,13.3,6.09,13067.0,0,5849.0,0,0,low
+SYN-0447,New Delhi,Delhi,2022-03-20,3,2022,summer,27.6,27.8,21.9,industrial,46,waste/other,minor,24.5,11.57,23523.0,0,7566.0,0,0,low
+SYN-0448,Chennai,Tamil Nadu,2023-03-24,3,2023,summer,28.0,64.3,3.4,public,32,waste/other,minor,9.4,1.23,25476.0,0,103780.0,0,0,low
+SYN-0449,Hyderabad,Telangana,2024-01-12,1,2024,winter,23.9,53.9,19.9,mixed use,29,industrial,major,18.1,7.08,19323.0,1,467500.0,0,0,high
+SYN-0450,Kolkata,West Bengal,2024-02-14,2,2024,winter,30.3,70.2,2.7,commercial,28,industrial,major,23.0,7.8,29288.0,0,27627.0,0,0,high
+SYN-0451,Bengaluru,Karnataka,2022-04-07,4,2022,summer,26.9,90.9,22.5,commercial,14,electrical fault,minor,13.5,2.32,5216.0,0,425164.0,0,0,moderate
+SYN-0452,Mumbai,Maharashtra,2022-01-25,1,2022,winter,23.8,45.1,14.9,public,49,industrial,major,21.9,10.02,4341.0,1,429510.0,0,0,high
+SYN-0453,New Delhi,Delhi,2024-04-10,4,2024,summer,32.2,74.9,1.3,industrial,17,industrial,minor,21.4,7.21,25724.0,0,36655.0,0,0,low
+SYN-0454,Chennai,Tamil Nadu,2024-11-17,11,2024,post-monsoon,22.2,50.0,14.1,residential,36,industrial,minor,18.3,7.96,11656.0,0,28181.0,0,0,low
+SYN-0455,Hyderabad,Telangana,2024-12-22,12,2024,winter,24.9,34.7,7.6,mixed use,15,fireworks,minor,13.1,1.06,17072.0,0,14493.0,0,0,low
+SYN-0456,Kolkata,West Bengal,2024-04-27,4,2024,summer,26.2,45.3,16.8,industrial,25,fireworks,major,19.4,10.01,8297.0,1,292262.0,0,0,high
+SYN-0457,Bengaluru,Karnataka,2024-04-02,4,2024,summer,21.9,39.3,16.2,industrial,0,electrical fault,moderate,10.0,3.96,23722.0,0,220869.0,0,0,moderate
+SYN-0458,Mumbai,Maharashtra,2022-05-28,5,2022,summer,27.2,25,23.0,residential,20,waste/other,minor,16.3,4.01,5096.0,0,40821.0,0,0,low
+SYN-0459,New Delhi,Delhi,2023-12-05,12,2023,winter,23.2,37.3,11.9,mixed use,16,electrical fault,moderate,15.2,6.17,12285.0,0,72444.0,0,0,moderate
+SYN-0460,Chennai,Tamil Nadu,2023-08-13,8,2023,monsoon,29.8,85.1,23.4,commercial,43,industrial,minor,13.7,6.34,14562.0,0,17285.0,0,0,low
+SYN-0461,Hyderabad,Telangana,2023-07-10,7,2023,monsoon,29.5,92.5,5.5,commercial,3,cooking,moderate,15.9,0.96,21770.0,0,82892.0,0,0,low
+SYN-0462,Kolkata,West Bengal,2022-11-29,11,2022,post-monsoon,28.0,45.3,8.9,public,12,electrical fault,minor,10.6,0.4,14074.0,0,6829.0,0,0,moderate
+SYN-0463,Bengaluru,Karnataka,2022-10-14,10,2022,post-monsoon,15.6,59.1,6.4,commercial,14,LPG/gas leak,minor,18.8,9.28,17741.0,0,27231.0,0,0,moderate
+SYN-0464,Mumbai,Maharashtra,2023-08-22,8,2023,monsoon,19.0,55.0,7.7,residential,36,cooking,minor,15.7,1.91,18767.0,0,70810.0,0,0,low
+SYN-0465,New Delhi,Delhi,2022-08-17,8,2022,monsoon,24.3,76.2,24.5,mixed use,12,industrial,moderate,14.6,6.64,25469.0,0,39421.0,0,0,low
+SYN-0466,Chennai,Tamil Nadu,2024-04-23,4,2024,summer,37.2,50.7,7.5,mixed use,33,industrial,moderate,10.9,2.29,4098.0,0,5482.0,0,0,low
+SYN-0467,Hyderabad,Telangana,2022-04-02,4,2022,summer,29.7,45.0,23.5,commercial,14,cooking,minor,24.0,11.44,9802.0,0,100932.0,0,0,low
+SYN-0468,Kolkata,West Bengal,2022-11-02,11,2022,post-monsoon,20.4,43.2,17.3,public,0,waste/other,critical,20.4,7.91,19594.0,1,7407.0,0,0,critical
+SYN-0469,Bengaluru,Karnataka,2022-04-27,4,2022,summer,33.1,65.2,21.5,mixed use,19,electrical fault,moderate,13.3,5.45,5819.0,0,137889.0,0,0,moderate
+SYN-0470,Mumbai,Maharashtra,2024-06-21,6,2024,monsoon,26.7,58.3,6.7,commercial,14,cooking,minor,23.0,7.71,22588.0,0,55265.0,0,0,low
+SYN-0471,New Delhi,Delhi,2024-09-15,9,2024,monsoon,20.7,69.0,7.2,commercial,7,electrical fault,minor,16.7,6.05,26631.0,0,48274.0,0,0,moderate
+SYN-0472,Chennai,Tamil Nadu,2022-05-20,5,2022,summer,25.0,31.4,4.4,mixed use,48,cooking,minor,19.6,4.49,6459.0,0,34809.0,0,0,low
+SYN-0473,Hyderabad,Telangana,2024-09-26,9,2024,monsoon,20.9,60.2,4.4,mixed use,16,cooking,minor,18.8,5.94,13438.0,0,112052.0,0,0,low
+SYN-0474,Kolkata,West Bengal,2024-08-05,8,2024,monsoon,29.8,80.2,15.0,industrial,34,electrical fault,moderate,16.3,7.69,14672.0,0,157746.0,0,0,moderate
+SYN-0475,Bengaluru,Karnataka,2024-04-14,4,2024,summer,37.0,53.8,11.2,industrial,19,cooking,major,10.9,1.76,29395.0,1,96211.0,0,0,high
+SYN-0476,Mumbai,Maharashtra,2022-04-14,4,2022,summer,21.7,78.7,11.6,mixed use,21,waste/other,minor,7.1,1.74,8549.0,0,80377.0,0,0,low
+SYN-0477,New Delhi,Delhi,2024-01-31,1,2024,winter,26.6,38.1,14.2,public,18,electrical fault,major,8.0,1.82,21057.0,1,401873.0,0,0,high
+SYN-0478,Chennai,Tamil Nadu,2024-03-13,3,2024,summer,35.2,63.4,21.9,commercial,22,waste/other,moderate,20.3,7.82,25836.0,0,35130.0,0,0,low
+SYN-0479,Hyderabad,Telangana,2023-04-04,4,2023,summer,23.6,42.0,3.2,commercial,43,waste/other,moderate,15.5,8.64,17973.0,0,190620.0,0,0,low
+SYN-0480,Kolkata,West Bengal,2024-06-11,6,2024,monsoon,18.1,44.6,7.8,public,18,cooking,minor,22.8,11.92,27138.0,0,145343.0,0,0,low
+SYN-0481,Bengaluru,Karnataka,2024-08-21,8,2024,monsoon,27.2,86.1,3.9,public,12,electrical fault,major,14.1,7.65,17327.0,1,337286.0,0,0,high
+SYN-0482,Mumbai,Maharashtra,2022-12-16,12,2022,winter,26.7,49.5,22.6,industrial,13,waste/other,minor,22.2,4.5,19437.0,0,21471.0,0,0,low
+SYN-0483,New Delhi,Delhi,2022-09-01,9,2022,monsoon,22.6,66.6,9.8,residential,12,electrical fault,major,17.3,4.96,18640.0,1,124919.0,0,0,high
+SYN-0484,Chennai,Tamil Nadu,2024-06-29,6,2024,monsoon,32.3,63.7,24.1,mixed use,14,fireworks,major,23.7,9.55,17065.0,1,376337.0,0,0,high
+SYN-0485,Hyderabad,Telangana,2023-07-19,7,2023,monsoon,32.2,46.8,24.3,public,25,cooking,minor,19.4,9.13,9869.0,0,128857.0,0,0,low
+SYN-0486,Kolkata,West Bengal,2023-10-13,10,2023,post-monsoon,14.1,54.2,23.8,mixed use,30,waste/other,minor,18.1,3.77,9317.0,0,55985.0,0,0,low
+SYN-0487,Bengaluru,Karnataka,2022-09-09,9,2022,monsoon,26.4,85.4,13.6,commercial,32,cooking,moderate,21.3,10.92,19502.0,0,25427.0,0,0,low
+SYN-0488,Mumbai,Maharashtra,2022-12-16,12,2022,winter,25.5,29.0,4.2,commercial,10,electrical fault,minor,26.0,8.35,13407.0,0,13662.0,0,0,moderate
+SYN-0489,New Delhi,Delhi,2023-11-06,11,2023,post-monsoon,23.1,59.8,5.2,residential,51,electrical fault,moderate,9.6,0.63,10064.0,0,11527.0,0,0,moderate
+SYN-0490,Chennai,Tamil Nadu,2022-09-29,9,2022,monsoon,22.2,55.1,11.4,mixed use,21,electrical fault,minor,16.8,8.95,11225.0,0,27699.0,0,0,moderate
+SYN-0491,Hyderabad,Telangana,2023-08-04,8,2023,monsoon,30.1,69.2,2.0,public,20,waste/other,moderate,20.1,5.69,27483.0,0,24685.0,0,0,low
+SYN-0492,Kolkata,West Bengal,2024-05-04,5,2024,summer,29.4,92.8,4.8,industrial,30,LPG/gas leak,major,25.2,11.51,15480.0,1,196954.0,0,0,high
+SYN-0493,Bengaluru,Karnataka,2024-07-18,7,2024,monsoon,21.2,83.7,6.5,industrial,16,electrical fault,minor,23.1,8.26,7196.0,0,58988.0,0,0,moderate
+SYN-0494,Mumbai,Maharashtra,2024-08-26,8,2024,monsoon,26.4,70.5,2.4,industrial,49,waste/other,moderate,18.8,4.07,22297.0,0,32006.0,0,0,low
+SYN-0495,New Delhi,Delhi,2023-01-18,1,2023,winter,25.5,78.9,12.1,residential,5,electrical fault,minor,20.6,4.69,11988.0,0,187394.0,0,0,moderate
+SYN-0496,Chennai,Tamil Nadu,2024-01-19,1,2024,winter,25.5,72.6,19.6,residential,17,electrical fault,minor,24.7,6.11,28275.0,0,24700.0,0,0,moderate
+SYN-0497,Hyderabad,Telangana,2024-11-09,11,2024,post-monsoon,29.1,35.7,4.2,residential,32,cooking,minor,19.6,6.02,4140.0,0,69264.0,0,0,low
+SYN-0498,Kolkata,West Bengal,2022-02-15,2,2022,winter,26.9,46.8,16.4,commercial,22,electrical fault,moderate,18.2,9.67,24244.0,0,37896.0,0,0,moderate
+SYN-0499,Bengaluru,Karnataka,2023-11-25,11,2023,post-monsoon,25.6,55.3,5.7,residential,0,cooking,minor,15.3,2.44,20830.0,0,24982.0,0,0,low
+SYN-0500,Mumbai,Maharashtra,2023-07-01,7,2023,monsoon,26.5,65.9,3.1,mixed use,7,electrical fault,major,14.2,3.5,15938.0,1,40391.0,0,0,high
+SYN-0501,New Delhi,Delhi,2023-07-28,7,2023,monsoon,21.2,77.9,9.9,public,29,electrical fault,minor,22.5,8.12,25670.0,0,41412.0,0,0,moderate
+SYN-0502,Chennai,Tamil Nadu,2023-06-21,6,2023,monsoon,23.3,67.2,17.1,public,21,waste/other,major,19.5,11.42,16893.0,1,79495.0,1,0,high
+SYN-0503,Hyderabad,Telangana,2024-11-28,11,2024,post-monsoon,22.4,35.3,21.8,industrial,39,waste/other,minor,14.2,0.95,20476.0,0,83176.0,0,0,low
+SYN-0504,Kolkata,West Bengal,2023-08-11,8,2023,monsoon,27.8,66.5,19.5,mixed use,29,LPG/gas leak,major,17.8,4.93,13519.0,1,90075.0,0,0,high
+SYN-0505,Bengaluru,Karnataka,2024-11-19,11,2024,post-monsoon,23.7,25,17.7,commercial,5,fireworks,minor,14.3,3.11,12180.0,0,7743.0,0,0,low
+SYN-0506,Mumbai,Maharashtra,2022-10-16,10,2022,post-monsoon,24.2,59.4,9.8,residential,15,fireworks,minor,25.3,11.89,29095.0,0,8440.0,0,0,low
+SYN-0507,New Delhi,Delhi,2024-09-24,9,2024,monsoon,21.4,85.8,6.7,public,13,electrical fault,minor,24.2,7.41,5625.0,0,31066.0,0,0,moderate
+SYN-0508,Chennai,Tamil Nadu,2024-06-02,6,2024,monsoon,22.9,80.7,6.3,mixed use,2,electrical fault,minor,15.1,9.35,27928.0,0,19247.0,0,0,moderate
+SYN-0509,Hyderabad,Telangana,2022-12-07,12,2022,winter,25.3,44.1,22.2,residential,16,electrical fault,minor,14.8,4.86,24643.0,0,112758.0,0,0,moderate
+SYN-0510,Kolkata,West Bengal,2024-12-24,12,2024,winter,32.3,53.2,23.9,commercial,49,fireworks,moderate,24.0,11.02,23028.0,0,9482.0,0,0,low
+SYN-0511,Bengaluru,Karnataka,2023-04-29,4,2023,summer,37.6,42.8,9.0,residential,33,electrical fault,minor,11.8,0.69,27161.0,0,21284.0,0,0,moderate
+SYN-0512,Mumbai,Maharashtra,2024-07-01,7,2024,monsoon,26.6,79.4,15.5,industrial,43,industrial,minor,10.7,2.81,10209.0,0,31174.0,0,0,low
+SYN-0513,New Delhi,Delhi,2022-02-18,2,2022,winter,25.4,57.9,20.1,industrial,18,industrial,moderate,21.2,9.62,24960.0,0,238892.0,0,0,low
+SYN-0514,Chennai,Tamil Nadu,2022-12-27,12,2022,winter,20.6,47.2,25.0,industrial,46,industrial,moderate,16.4,8.48,29182.0,0,46970.0,0,0,low
+SYN-0515,Hyderabad,Telangana,2023-08-08,8,2023,monsoon,26.5,64.1,24.3,residential,7,cooking,major,16.1,7.44,22100.0,1,363833.0,0,0,high
+SYN-0516,Kolkata,West Bengal,2024-08-17,8,2024,monsoon,32.7,71.7,13.0,public,3,cooking,moderate,13.4,4.24,28329.0,0,20329.0,0,0,low
+SYN-0517,Bengaluru,Karnataka,2023-10-09,10,2023,post-monsoon,24.0,45.1,16.1,mixed use,32,waste/other,minor,16.1,5.14,6128.0,0,50748.0,0,0,low
+SYN-0518,Mumbai,Maharashtra,2024-08-19,8,2024,monsoon,20.8,63.8,23.6,residential,0,cooking,critical,15.9,1.84,29494.0,0,9519.0,0,0,critical
+SYN-0519,New Delhi,Delhi,2022-08-30,8,2022,monsoon,27.6,73.7,14.2,residential,28,industrial,minor,16.8,9.21,27444.0,0,253860.0,0,0,low
+SYN-0520,Chennai,Tamil Nadu,2022-04-28,4,2022,summer,29.8,56.0,5.2,commercial,18,electrical fault,major,18.3,11.44,17493.0,1,111779.0,0,0,high
+SYN-0521,Hyderabad,Telangana,2024-10-07,10,2024,post-monsoon,20.0,39.5,14.7,public,28,electrical fault,major,16.5,7.07,8881.0,1,316929.0,0,0,high
+SYN-0522,Kolkata,West Bengal,2022-02-05,2,2022,winter,35.1,36.3,2.9,residential,10,cooking,critical,17.1,1.8,9466.0,0,95333.0,0,0,critical
+SYN-0523,Bengaluru,Karnataka,2024-03-28,3,2024,summer,27.4,41.4,24.8,commercial,27,cooking,moderate,15.3,4.86,8902.0,0,7811.0,1,0,low
+SYN-0524,Mumbai,Maharashtra,2022-05-27,5,2022,summer,28.2,95.6,3.2,commercial,35,cooking,minor,8.5,0.4,21018.0,0,168991.0,0,0,low
+SYN-0525,New Delhi,Delhi,2024-12-25,12,2024,winter,28.0,36.7,15.4,public,22,industrial,major,15.0,6.7,29012.0,1,51002.0,0,0,high
+SYN-0526,Chennai,Tamil Nadu,2023-07-16,7,2023,monsoon,26.4,84.0,18.4,public,5,electrical fault,minor,14.5,4.7,2933.0,0,212306.0,0,0,moderate
+SYN-0527,Hyderabad,Telangana,2024-06-08,6,2024,monsoon,25.2,72.5,1.1,industrial,18,fireworks,critical,22.9,11.26,13576.0,0,49719.0,0,0,critical
+SYN-0528,Kolkata,West Bengal,2023-01-01,1,2023,winter,23.7,44.5,20.1,industrial,26,electrical fault,major,14.7,1.88,2526.0,0,52538.0,0,0,high
+SYN-0529,Bengaluru,Karnataka,2022-09-08,9,2022,monsoon,25.7,65.5,20.2,residential,10,electrical fault,minor,23.4,6.65,29794.0,0,35704.0,0,0,moderate
+SYN-0530,Mumbai,Maharashtra,2022-12-04,12,2022,winter,27.3,35.3,21.3,public,42,LPG/gas leak,moderate,21.2,7.41,28992.0,0,179963.0,0,0,moderate
+SYN-0531,New Delhi,Delhi,2024-09-16,9,2024,monsoon,29.7,74.7,5.2,residential,0,LPG/gas leak,moderate,19.2,2.09,21771.0,0,12097.0,0,0,moderate
+SYN-0532,Chennai,Tamil Nadu,2022-09-06,9,2022,monsoon,33.8,74.7,16.2,industrial,25,electrical fault,major,16.3,5.06,17609.0,0,106827.0,1,0,high
+SYN-0533,Hyderabad,Telangana,2022-07-25,7,2022,monsoon,24.2,67.6,4.1,mixed use,13,waste/other,minor,16.4,8.02,10842.0,0,42229.0,0,0,low
+SYN-0534,Kolkata,West Bengal,2023-07-17,7,2023,monsoon,14.2,79.5,16.3,industrial,53,electrical fault,minor,10.7,0.7,5374.0,0,28790.0,0,0,moderate
+SYN-0535,Bengaluru,Karnataka,2024-10-20,10,2024,post-monsoon,23.7,46.6,6.7,commercial,0,cooking,minor,11.6,6.05,8218.0,0,29040.0,0,0,low
+SYN-0536,Mumbai,Maharashtra,2023-11-14,11,2023,post-monsoon,24.9,52.9,4.1,public,42,cooking,moderate,21.1,5.6,3967.0,0,9022.0,0,0,low
+SYN-0537,New Delhi,Delhi,2022-09-11,9,2022,monsoon,32.2,52.0,6.6,mixed use,34,cooking,major,20.1,3.34,9473.0,1,163197.0,0,0,high
+SYN-0538,Chennai,Tamil Nadu,2022-07-31,7,2022,monsoon,11.4,67.4,14.7,mixed use,23,cooking,moderate,22.2,9.5,7935.0,0,37197.0,0,0,low
+SYN-0539,Hyderabad,Telangana,2024-08-03,8,2024,monsoon,20.5,52.2,10.1,public,11,industrial,minor,13.0,1.62,11601.0,0,47995.0,0,0,low
+SYN-0540,Kolkata,West Bengal,2022-02-24,2,2022,winter,19.1,43.3,18.3,residential,33,industrial,major,16.1,4.35,12704.0,1,72977.0,0,0,high
+SYN-0541,Bengaluru,Karnataka,2023-08-17,8,2023,monsoon,25.5,77.7,16.5,public,24,LPG/gas leak,minor,21.5,9.3,7184.0,0,46030.0,0,0,moderate
+SYN-0542,Mumbai,Maharashtra,2022-10-24,10,2022,post-monsoon,26.4,63.7,21.1,commercial,0,electrical fault,minor,20.9,11.6,9159.0,0,37143.0,0,0,moderate
+SYN-0543,New Delhi,Delhi,2024-07-24,7,2024,monsoon,22.6,30.7,24.9,public,50,waste/other,moderate,17.9,2.62,23499.0,0,86654.0,0,0,low
+SYN-0544,Chennai,Tamil Nadu,2022-11-18,11,2022,post-monsoon,34.7,73.9,7.2,residential,27,LPG/gas leak,minor,25.3,11.41,28507.0,0,19571.0,0,0,moderate
+SYN-0545,Hyderabad,Telangana,2024-09-06,9,2024,monsoon,25.6,63.8,24.8,public,21,electrical fault,moderate,15.0,4.17,8116.0,0,18020.0,0,0,moderate
+SYN-0546,Kolkata,West Bengal,2023-06-02,6,2023,monsoon,26.2,64.2,20.4,industrial,26,waste/other,moderate,13.6,6.1,28931.0,0,68984.0,0,0,low
+SYN-0547,Bengaluru,Karnataka,2024-04-20,4,2024,summer,32.4,49.7,21.5,public,15,industrial,minor,8.1,2.69,17844.0,0,38554.0,0,0,low
+SYN-0548,Mumbai,Maharashtra,2023-05-26,5,2023,summer,26.7,65.9,8.2,commercial,31,electrical fault,minor,18.4,2.99,6626.0,0,1355.0,0,0,moderate
+SYN-0549,New Delhi,Delhi,2022-08-04,8,2022,monsoon,25.6,91.7,1.7,mixed use,53,electrical fault,major,17.6,11.1,29585.0,0,98029.0,0,0,high
+SYN-0550,Chennai,Tamil Nadu,2022-06-24,6,2022,monsoon,17.8,58.6,6.1,commercial,20,electrical fault,moderate,11.4,8.34,2683.0,0,87389.0,0,0,moderate
+SYN-0551,Hyderabad,Telangana,2023-02-12,2,2023,winter,23.5,56.2,18.1,public,26,industrial,moderate,8.2,2.22,26330.0,0,143521.0,1,0,low
+SYN-0552,Kolkata,West Bengal,2024-02-18,2,2024,winter,29.8,40.5,20.3,residential,26,electrical fault,minor,14.2,4.56,15297.0,0,129979.0,0,0,moderate
+SYN-0553,Bengaluru,Karnataka,2023-04-17,4,2023,summer,31.7,47.5,11.8,commercial,18,waste/other,moderate,13.9,10.73,24021.0,0,111462.0,0,0,low
+SYN-0554,Mumbai,Maharashtra,2024-08-11,8,2024,monsoon,24.5,68.4,17.8,commercial,38,LPG/gas leak,minor,20.6,8.5,3662.0,0,12585.0,0,0,moderate
+SYN-0555,New Delhi,Delhi,2022-02-17,2,2022,winter,22.6,44.9,3.5,mixed use,36,cooking,moderate,17.7,8.24,19318.0,0,26431.0,0,0,low
+SYN-0556,Chennai,Tamil Nadu,2023-05-31,5,2023,summer,27.0,59.9,18.1,public,10,electrical fault,moderate,20.9,7.7,26090.0,0,15844.0,0,0,moderate
+SYN-0557,Hyderabad,Telangana,2022-06-21,6,2022,monsoon,24.9,67.2,15.7,mixed use,35,electrical fault,minor,14.3,2.7,22278.0,0,80799.0,0,0,moderate
+SYN-0558,Kolkata,West Bengal,2023-01-30,1,2023,winter,18.8,61.7,20.8,public,15,electrical fault,minor,13.7,2.11,23594.0,0,52392.0,0,0,moderate
+SYN-0559,Bengaluru,Karnataka,2024-09-13,9,2024,monsoon,23.8,70.9,22.6,mixed use,43,cooking,minor,18.3,8.73,12794.0,0,45786.0,0,0,low
+SYN-0560,Mumbai,Maharashtra,2024-05-04,5,2024,summer,25.2,45.2,3.4,industrial,34,industrial,minor,14.9,2.67,9888.0,0,36553.0,1,0,low
+SYN-0561,New Delhi,Delhi,2022-05-31,5,2022,summer,33.0,71.1,22.0,public,31,waste/other,critical,19.9,9.69,28688.0,1,164206.0,1,0,critical
+SYN-0562,Chennai,Tamil Nadu,2023-03-21,3,2023,summer,25.7,43.4,12.0,public,21,electrical fault,major,18.2,10.21,11742.0,1,36010.0,0,0,high
+SYN-0563,Hyderabad,Telangana,2023-10-20,10,2023,post-monsoon,24.1,48.5,4.3,public,15,LPG/gas leak,critical,17.6,5.7,15368.0,0,61089.0,0,0,critical
+SYN-0564,Kolkata,West Bengal,2024-03-25,3,2024,summer,26.9,60.1,19.2,residential,47,electrical fault,moderate,19.7,8.23,14822.0,0,45503.0,0,0,moderate
+SYN-0565,Bengaluru,Karnataka,2024-10-09,10,2024,post-monsoon,26.2,61.3,24.9,public,17,LPG/gas leak,major,15.4,2.4,15103.0,0,17893.0,0,0,high
+SYN-0566,Mumbai,Maharashtra,2022-01-29,1,2022,winter,20.2,43.3,25.0,public,26,electrical fault,minor,12.9,0.38,3130.0,0,30936.0,0,0,moderate
+SYN-0567,New Delhi,Delhi,2023-05-07,5,2023,summer,24.1,35.5,14.7,public,42,electrical fault,minor,22.3,9.15,25465.0,0,84297.0,0,0,moderate
+SYN-0568,Chennai,Tamil Nadu,2022-09-13,9,2022,monsoon,31.8,63.8,10.4,mixed use,32,industrial,major,19.5,5.83,25170.0,1,124768.0,0,0,high
+SYN-0569,Hyderabad,Telangana,2022-11-28,11,2022,post-monsoon,29.5,31.4,15.9,mixed use,0,cooking,moderate,25.4,10.77,12127.0,0,283719.0,0,0,low
+SYN-0570,Kolkata,West Bengal,2023-07-08,7,2023,monsoon,25.6,44.1,17.8,public,18,LPG/gas leak,minor,22.7,4.49,6156.0,0,67556.0,0,0,moderate
+SYN-0571,Bengaluru,Karnataka,2022-01-08,1,2022,winter,27.9,41.1,9.9,residential,30,electrical fault,moderate,17.9,3.26,29566.0,0,268496.0,0,0,moderate
+SYN-0572,Mumbai,Maharashtra,2023-12-14,12,2023,winter,25.1,43.7,20.4,commercial,9,waste/other,minor,21.5,11.4,12512.0,0,29442.0,0,0,low
+SYN-0573,New Delhi,Delhi,2023-04-22,4,2023,summer,23.8,42.9,23.8,mixed use,5,electrical fault,minor,18.0,11.15,17801.0,0,33284.0,0,0,moderate
+SYN-0574,Chennai,Tamil Nadu,2023-07-29,7,2023,monsoon,25.1,80.4,4.7,mixed use,33,electrical fault,moderate,22.4,8.92,8976.0,0,269321.0,0,0,moderate
+SYN-0575,Hyderabad,Telangana,2023-02-25,2,2023,winter,22.0,51.2,20.8,commercial,10,LPG/gas leak,minor,17.8,6.46,29127.0,0,110151.0,0,0,moderate
+SYN-0576,Kolkata,West Bengal,2024-08-08,8,2024,monsoon,29.2,98,4.4,residential,1,cooking,moderate,10.2,2.74,6995.0,0,25884.0,0,0,low
+SYN-0577,Bengaluru,Karnataka,2023-06-09,6,2023,monsoon,27.0,89.1,2.9,residential,19,LPG/gas leak,minor,15.6,6.96,7893.0,0,53143.0,0,0,moderate
+SYN-0578,Mumbai,Maharashtra,2024-10-22,10,2024,post-monsoon,22.1,51.4,21.9,residential,17,electrical fault,minor,24.8,9.26,29328.0,0,13505.0,0,0,moderate
+SYN-0579,New Delhi,Delhi,2022-05-08,5,2022,summer,31.1,60.8,16.9,residential,0,LPG/gas leak,moderate,16.0,1.23,16435.0,0,49686.0,0,0,moderate
+SYN-0580,Chennai,Tamil Nadu,2024-09-27,9,2024,monsoon,21.8,77.7,8.0,industrial,28,cooking,moderate,13.1,3.51,17837.0,0,112872.0,0,0,low
+SYN-0581,Hyderabad,Telangana,2022-02-07,2,2022,winter,27.4,64.7,17.6,mixed use,32,industrial,minor,21.6,7.57,14106.0,0,137632.0,0,0,low
+SYN-0582,Kolkata,West Bengal,2024-04-12,4,2024,summer,31.4,31.7,17.7,residential,21,waste/other,minor,10.3,2.72,22495.0,0,8196.0,0,0,low
+SYN-0583,Bengaluru,Karnataka,2023-06-02,6,2023,monsoon,31.6,84.2,22.6,commercial,28,cooking,minor,22.2,10.71,8236.0,0,17026.0,0,0,low
+SYN-0584,Mumbai,Maharashtra,2022-09-11,9,2022,monsoon,29.2,63.6,20.9,industrial,34,cooking,minor,16.9,6.52,14786.0,0,181133.0,0,0,low
+SYN-0585,New Delhi,Delhi,2022-08-06,8,2022,monsoon,16.6,54.1,20.4,commercial,37,waste/other,critical,18.5,9.61,22083.0,0,260593.0,0,0,critical
+SYN-0586,Chennai,Tamil Nadu,2022-02-14,2,2022,winter,22.8,56.9,6.6,mixed use,44,electrical fault,minor,13.2,4.76,7064.0,0,11516.0,0,0,moderate
+SYN-0587,Hyderabad,Telangana,2024-04-28,4,2024,summer,28.7,43.2,19.8,public,5,fireworks,minor,22.9,9.86,4200.0,0,43053.0,0,0,low
+SYN-0588,Kolkata,West Bengal,2024-12-28,12,2024,winter,31.7,52.9,24.2,commercial,11,industrial,minor,5.7,3.5,28325.0,0,45177.0,0,0,low
+SYN-0589,Bengaluru,Karnataka,2022-08-23,8,2022,monsoon,23.1,61.8,18.8,mixed use,26,cooking,moderate,13.8,4.42,20440.0,0,17806.0,0,0,low
+SYN-0590,Mumbai,Maharashtra,2024-08-01,8,2024,monsoon,24.6,75.2,5.0,industrial,18,electrical fault,minor,24.5,9.48,6715.0,0,54474.0,0,0,moderate
+SYN-0591,New Delhi,Delhi,2024-12-25,12,2024,winter,26.2,58.1,1.8,mixed use,24,electrical fault,minor,14.3,3.95,26022.0,0,16022.0,0,0,moderate
+SYN-0592,Chennai,Tamil Nadu,2022-12-13,12,2022,winter,18.6,49.1,12.7,public,28,electrical fault,moderate,17.1,5.14,28795.0,0,131317.0,0,0,moderate
+SYN-0593,Hyderabad,Telangana,2023-01-11,1,2023,winter,27.4,36.5,11.5,residential,14,cooking,minor,20.1,9.7,11624.0,0,135541.0,0,0,low
+SYN-0594,Kolkata,West Bengal,2024-09-02,9,2024,monsoon,30.4,77.3,1.5,mixed use,30,cooking,moderate,23.9,7.46,23813.0,0,63795.0,0,0,low
+SYN-0595,Bengaluru,Karnataka,2023-11-22,11,2023,post-monsoon,33.2,54.4,2.7,residential,9,waste/other,moderate,20.8,11.46,13414.0,0,34658.0,0,0,low
+SYN-0596,Mumbai,Maharashtra,2022-04-21,4,2022,summer,30.7,44.1,11.4,commercial,23,industrial,minor,12.8,4.29,22550.0,0,25752.0,0,0,low
+SYN-0597,New Delhi,Delhi,2023-06-24,6,2023,monsoon,28.7,71.0,24.0,public,5,industrial,minor,22.4,10.46,16238.0,0,76404.0,0,0,low
+SYN-0598,Chennai,Tamil Nadu,2022-11-28,11,2022,post-monsoon,23.1,50.7,10.8,mixed use,7,electrical fault,moderate,12.0,4.98,18505.0,0,201781.0,0,0,moderate
+SYN-0599,Hyderabad,Telangana,2022-08-18,8,2022,monsoon,26.8,64.8,2.3,residential,37,electrical fault,minor,15.6,2.24,14089.0,0,36350.0,0,0,moderate
+SYN-0600,Kolkata,West Bengal,2023-01-04,1,2023,winter,24.2,32.8,1.2,industrial,7,LPG/gas leak,minor,21.1,5.84,22498.0,0,47445.0,0,0,moderate
+SYN-0601,Bengaluru,Karnataka,2022-05-23,5,2022,summer,27.8,60.7,8.5,industrial,21,industrial,minor,12.3,1.18,8166.0,0,25583.0,0,0,low
+SYN-0602,Mumbai,Maharashtra,2023-05-27,5,2023,summer,25.8,36.9,9.1,industrial,5,industrial,moderate,11.0,1.72,29375.0,0,45377.0,0,0,low
+SYN-0603,New Delhi,Delhi,2024-03-07,3,2024,summer,27.8,70.0,5.9,commercial,12,electrical fault,major,18.9,6.11,23160.0,1,163722.0,0,0,high
+SYN-0604,Chennai,Tamil Nadu,2022-10-18,10,2022,post-monsoon,30.3,52.6,14.9,mixed use,20,electrical fault,minor,25.3,10.36,29710.0,0,22810.0,0,0,moderate
+SYN-0605,Hyderabad,Telangana,2022-12-24,12,2022,winter,28.5,49.8,1.7,residential,36,waste/other,critical,11.6,2.34,8126.0,0,176949.0,0,0,critical
+SYN-0606,Kolkata,West Bengal,2024-08-30,8,2024,monsoon,28.9,44.4,12.0,residential,42,industrial,moderate,3.7,1.68,4795.0,0,108179.0,0,0,low
+SYN-0607,Bengaluru,Karnataka,2024-09-25,9,2024,monsoon,19.5,84.0,9.6,commercial,52,industrial,minor,20.8,6.52,9148.0,0,71142.0,0,0,low
+SYN-0608,Mumbai,Maharashtra,2022-07-07,7,2022,monsoon,32.2,77.9,20.4,industrial,26,electrical fault,minor,25.3,11.88,5342.0,0,16115.0,0,0,moderate
+SYN-0609,New Delhi,Delhi,2024-01-01,1,2024,winter,21.8,72.1,7.0,residential,54,cooking,minor,24.2,11.33,29169.0,0,40399.0,0,0,low
+SYN-0610,Chennai,Tamil Nadu,2023-03-12,3,2023,summer,37.1,38.2,8.8,industrial,46,electrical fault,minor,13.9,6.11,7166.0,0,405313.0,0,0,moderate
+SYN-0611,Hyderabad,Telangana,2023-02-23,2,2023,winter,25.3,63.1,14.3,mixed use,0,LPG/gas leak,moderate,12.9,6.9,9057.0,0,26065.0,0,0,moderate
+SYN-0612,Kolkata,West Bengal,2024-03-09,3,2024,summer,24.7,54.7,18.8,mixed use,27,cooking,minor,21.3,9.02,7970.0,0,43185.0,0,0,low
+SYN-0613,Bengaluru,Karnataka,2024-03-07,3,2024,summer,24.4,55.7,21.8,mixed use,30,LPG/gas leak,critical,18.0,6.69,28135.0,1,13539.0,0,0,critical
+SYN-0614,Mumbai,Maharashtra,2024-11-08,11,2024,post-monsoon,22.4,62.1,17.3,industrial,22,LPG/gas leak,minor,23.9,9.8,24449.0,0,16760.0,0,0,moderate
+SYN-0615,New Delhi,Delhi,2022-05-05,5,2022,summer,32.0,57.5,19.8,mixed use,18,fireworks,minor,13.1,11.71,5177.0,0,47888.0,0,0,low
+SYN-0616,Chennai,Tamil Nadu,2023-01-31,1,2023,winter,22.8,31.5,9.2,commercial,23,LPG/gas leak,major,17.3,2.84,26147.0,0,12073.0,0,0,high
+SYN-0617,Hyderabad,Telangana,2024-10-17,10,2024,post-monsoon,20.7,62.4,18.2,industrial,43,cooking,moderate,20.3,8.56,28702.0,0,13393.0,0,0,low
+SYN-0618,Kolkata,West Bengal,2023-07-18,7,2023,monsoon,25.0,80.3,12.3,industrial,49,waste/other,moderate,15.3,5.24,23124.0,0,181462.0,0,0,low
+SYN-0619,Bengaluru,Karnataka,2022-10-24,10,2022,post-monsoon,21.7,33.7,8.7,commercial,28,electrical fault,minor,16.6,6.28,9359.0,0,163015.0,0,0,moderate
+SYN-0620,Mumbai,Maharashtra,2022-09-27,9,2022,monsoon,28.3,79.9,9.7,mixed use,35,cooking,minor,23.6,11.4,6678.0,0,8713.0,0,0,low
+SYN-0621,New Delhi,Delhi,2023-05-23,5,2023,summer,27.0,67.8,17.4,residential,0,electrical fault,moderate,14.2,0.69,4475.0,0,79591.0,0,0,moderate
+SYN-0622,Chennai,Tamil Nadu,2023-01-09,1,2023,winter,30.0,32.6,17.5,public,42,fireworks,minor,19.2,4.73,8336.0,0,8272.0,0,0,low
+SYN-0623,Hyderabad,Telangana,2024-02-02,2,2024,winter,20.1,41.5,16.4,public,14,industrial,minor,22.6,9.93,22333.0,0,22306.0,0,0,low
+SYN-0624,Kolkata,West Bengal,2022-12-20,12,2022,winter,22.6,33.5,11.4,public,0,electrical fault,minor,14.1,6.05,23170.0,0,46349.0,0,0,moderate
+SYN-0625,Bengaluru,Karnataka,2024-10-07,10,2024,post-monsoon,30.2,41.4,3.9,commercial,8,cooking,moderate,15.3,6.86,21025.0,0,34068.0,0,0,low
+SYN-0626,Mumbai,Maharashtra,2023-07-08,7,2023,monsoon,25.9,57.0,21.6,industrial,0,electrical fault,major,11.6,0.7,28038.0,1,233745.0,0,0,high
+SYN-0627,New Delhi,Delhi,2024-07-22,7,2024,monsoon,27.1,62.7,19.5,public,18,cooking,moderate,16.3,7.19,12571.0,0,399962.0,0,0,low
+SYN-0628,Chennai,Tamil Nadu,2024-05-04,5,2024,summer,24.9,32.1,8.5,industrial,41,cooking,major,15.9,10.56,22420.0,0,81037.0,0,0,high
+SYN-0629,Hyderabad,Telangana,2024-03-25,3,2024,summer,28.2,49.5,4.4,industrial,30,LPG/gas leak,moderate,14.5,0.63,8120.0,0,166624.0,0,0,moderate
+SYN-0630,Kolkata,West Bengal,2024-05-02,5,2024,summer,33.7,31.3,2.5,residential,11,cooking,major,24.8,11.12,22541.0,1,832817.0,1,0,high
+SYN-0631,Bengaluru,Karnataka,2024-06-25,6,2024,monsoon,25.2,74.2,6.0,public,11,waste/other,major,20.9,6.3,24533.0,1,71687.0,0,0,high
+SYN-0632,Mumbai,Maharashtra,2022-12-29,12,2022,winter,26.1,25,10.9,industrial,12,electrical fault,major,20.1,3.41,23557.0,0,44139.0,0,0,high
+SYN-0633,New Delhi,Delhi,2023-06-23,6,2023,monsoon,22.5,51.7,24.1,industrial,12,LPG/gas leak,minor,16.4,3.85,22077.0,0,81898.0,0,0,moderate
+SYN-0634,Chennai,Tamil Nadu,2023-06-27,6,2023,monsoon,23.1,52.6,8.8,public,9,fireworks,moderate,23.9,10.98,23199.0,0,21973.0,0,0,low
+SYN-0635,Hyderabad,Telangana,2022-05-01,5,2022,summer,35.5,40.6,23.3,commercial,12,industrial,minor,11.0,2.01,12724.0,0,24699.0,0,0,low
+SYN-0636,Kolkata,West Bengal,2024-05-28,5,2024,summer,28.3,41.2,18.0,commercial,22,industrial,minor,12.7,1.25,13469.0,0,108314.0,0,0,low
+SYN-0637,Bengaluru,Karnataka,2022-10-29,10,2022,post-monsoon,29.4,53.1,7.8,public,27,cooking,minor,15.7,4.6,14790.0,0,108193.0,0,0,low
+SYN-0638,Mumbai,Maharashtra,2023-04-04,4,2023,summer,23.7,56.1,7.0,industrial,23,electrical fault,major,17.6,3.79,4546.0,0,123216.0,0,0,high
+SYN-0639,New Delhi,Delhi,2024-07-25,7,2024,monsoon,27.5,54.8,7.6,mixed use,33,cooking,moderate,14.4,4.34,9152.0,0,84661.0,0,0,low
+SYN-0640,Chennai,Tamil Nadu,2022-09-04,9,2022,monsoon,22.9,83.4,22.5,public,30,fireworks,moderate,13.7,7.66,21970.0,0,102157.0,0,0,low
+SYN-0641,Hyderabad,Telangana,2024-06-21,6,2024,monsoon,27.6,60.1,1.4,industrial,28,waste/other,moderate,26.0,8.9,13984.0,0,195615.0,0,0,low
+SYN-0642,Kolkata,West Bengal,2024-04-12,4,2024,summer,28.8,41.0,9.7,industrial,29,LPG/gas leak,minor,6.8,3.2,6419.0,0,54845.0,0,0,moderate
+SYN-0643,Bengaluru,Karnataka,2023-10-05,10,2023,post-monsoon,14.9,63.0,12.1,public,0,industrial,critical,18.8,10.1,22185.0,0,44340.0,0,0,critical
+SYN-0644,Mumbai,Maharashtra,2024-03-16,3,2024,summer,29.2,29.1,5.5,mixed use,22,cooking,moderate,21.1,10.25,20478.0,0,49905.0,0,0,low
+SYN-0645,New Delhi,Delhi,2022-03-23,3,2022,summer,24.4,66.4,21.2,residential,13,electrical fault,minor,19.3,9.55,2564.0,0,78359.0,0,0,moderate
+SYN-0646,Chennai,Tamil Nadu,2022-05-06,5,2022,summer,32.3,55.7,2.3,public,28,fireworks,minor,21.7,7.54,24579.0,0,50652.0,0,0,low
+SYN-0647,Hyderabad,Telangana,2024-11-05,11,2024,post-monsoon,26.1,47.3,8.4,commercial,19,electrical fault,minor,27.5,9.07,23590.0,0,43055.0,0,0,moderate
+SYN-0648,Kolkata,West Bengal,2024-09-08,9,2024,monsoon,20.5,81.9,12.4,mixed use,26,cooking,minor,9.1,3.74,8124.0,0,14990.0,0,0,low
+SYN-0649,Bengaluru,Karnataka,2022-04-03,4,2022,summer,32.5,60.2,11.3,commercial,29,electrical fault,minor,10.6,4.09,5196.0,0,134481.0,0,0,moderate
+SYN-0650,Mumbai,Maharashtra,2023-11-12,11,2023,post-monsoon,28.6,45.1,10.9,residential,17,cooking,moderate,13.3,3.31,25782.0,0,61858.0,0,0,low
+SYN-0651,New Delhi,Delhi,2024-10-07,10,2024,post-monsoon,19.2,59.7,13.2,public,47,electrical fault,major,8.9,3.43,29376.0,1,1194999.0,0,0,high
+SYN-0652,Chennai,Tamil Nadu,2022-06-11,6,2022,monsoon,26.9,63.8,22.8,residential,21,cooking,minor,14.8,3.06,24228.0,0,124420.0,0,0,low
+SYN-0653,Hyderabad,Telangana,2022-06-13,6,2022,monsoon,20.2,82.9,20.9,public,16,electrical fault,moderate,16.3,2.06,3674.0,0,14358.0,0,0,moderate
+SYN-0654,Kolkata,West Bengal,2022-10-07,10,2022,post-monsoon,23.6,36.4,17.9,commercial,37,electrical fault,major,18.6,2.72,4981.0,0,275544.0,0,0,high
+SYN-0655,Bengaluru,Karnataka,2023-12-16,12,2023,winter,23.6,63.5,19.4,residential,11,LPG/gas leak,minor,14.0,1.72,26231.0,0,28950.0,0,0,moderate
+SYN-0656,Mumbai,Maharashtra,2024-04-15,4,2024,summer,27.4,64.6,10.9,public,41,LPG/gas leak,major,16.5,8.22,23374.0,0,62027.0,0,0,high
+SYN-0657,New Delhi,Delhi,2023-01-02,1,2023,winter,27.0,58.5,11.6,residential,25,electrical fault,minor,8.7,1.05,5972.0,0,17660.0,0,0,moderate
+SYN-0658,Chennai,Tamil Nadu,2022-05-15,5,2022,summer,26.8,26.7,22.3,residential,15,waste/other,minor,20.5,7.81,6700.0,0,10195.0,0,0,low
+SYN-0659,Hyderabad,Telangana,2024-07-30,7,2024,monsoon,23.8,60.6,10.6,commercial,31,cooking,minor,19.6,8.88,8538.0,0,94219.0,0,0,low
+SYN-0660,Kolkata,West Bengal,2023-10-05,10,2023,post-monsoon,23.1,28.2,3.9,industrial,43,waste/other,moderate,18.3,1.76,21018.0,0,40939.0,0,0,low
+SYN-0661,Bengaluru,Karnataka,2024-05-04,5,2024,summer,27.6,34.5,7.2,residential,12,electrical fault,major,14.9,7.0,26917.0,0,81585.0,0,0,high
+SYN-0662,Mumbai,Maharashtra,2023-09-17,9,2023,monsoon,23.6,62.6,24.2,mixed use,20,electrical fault,minor,15.2,6.94,7982.0,0,99569.0,0,0,moderate
+SYN-0663,New Delhi,Delhi,2024-07-07,7,2024,monsoon,29.5,48.3,23.4,industrial,1,LPG/gas leak,moderate,13.2,2.47,21108.0,0,10058.0,0,0,moderate
+SYN-0664,Chennai,Tamil Nadu,2022-05-19,5,2022,summer,32.6,42.1,13.6,mixed use,33,cooking,moderate,21.6,6.57,9297.0,0,11052.0,0,0,low
+SYN-0665,Hyderabad,Telangana,2024-03-12,3,2024,summer,31.0,62.6,11.4,public,0,waste/other,major,11.6,0.83,13922.0,1,98579.0,0,0,high
+SYN-0666,Kolkata,West Bengal,2024-10-12,10,2024,post-monsoon,30.2,44.8,21.1,industrial,69,industrial,minor,23.5,9.2,21900.0,0,32294.0,0,0,low
+SYN-0667,Bengaluru,Karnataka,2024-06-02,6,2024,monsoon,30.2,43.4,14.4,residential,16,waste/other,minor,17.1,5.57,5131.0,0,8756.0,0,0,low
+SYN-0668,Mumbai,Maharashtra,2023-03-27,3,2023,summer,30.1,50.6,22.3,commercial,38,industrial,minor,15.6,5.38,25388.0,0,11892.0,0,0,low
+SYN-0669,New Delhi,Delhi,2022-06-30,6,2022,monsoon,26.6,98,22.2,industrial,29,industrial,minor,17.8,1.72,18774.0,0,56987.0,0,0,low
+SYN-0670,Chennai,Tamil Nadu,2024-09-18,9,2024,monsoon,25.4,57.5,14.8,residential,8,LPG/gas leak,minor,11.6,0.56,17416.0,0,512053.0,0,0,moderate
+SYN-0671,Hyderabad,Telangana,2022-01-15,1,2022,winter,30.6,56.8,5.8,public,28,industrial,minor,16.2,4.72,9077.0,0,14944.0,0,0,low
+SYN-0672,Kolkata,West Bengal,2024-11-15,11,2024,post-monsoon,26.5,45.4,7.0,mixed use,35,LPG/gas leak,moderate,24.1,10.47,12275.0,0,30876.0,0,0,moderate
+SYN-0673,Bengaluru,Karnataka,2023-06-28,6,2023,monsoon,29.2,69.9,4.6,mixed use,27,cooking,minor,21.9,8.05,8283.0,0,40052.0,0,0,low
+SYN-0674,Mumbai,Maharashtra,2024-12-25,12,2024,winter,17.6,31.1,20.2,residential,35,industrial,minor,12.1,0.85,7803.0,0,82760.0,0,0,low
+SYN-0675,New Delhi,Delhi,2023-07-18,7,2023,monsoon,19.9,56.8,6.8,industrial,30,cooking,moderate,11.6,0.44,10624.0,0,19241.0,0,0,low
+SYN-0676,Chennai,Tamil Nadu,2023-06-09,6,2023,monsoon,25.0,82.0,1.0,mixed use,6,cooking,minor,17.2,6.69,15613.0,0,15584.0,0,0,low
+SYN-0677,Hyderabad,Telangana,2022-08-21,8,2022,monsoon,26.7,58.1,11.8,commercial,13,industrial,minor,14.2,1.27,24426.0,0,221100.0,0,0,low
+SYN-0678,Kolkata,West Bengal,2022-02-27,2,2022,winter,27.7,49.9,21.9,residential,24,cooking,minor,14.5,0.43,21622.0,0,154157.0,0,0,low
+SYN-0679,Bengaluru,Karnataka,2024-01-16,1,2024,winter,22.2,60.4,12.5,commercial,33,cooking,minor,10.9,1.62,16648.0,0,154213.0,0,0,low
+SYN-0680,Mumbai,Maharashtra,2023-06-07,6,2023,monsoon,27.6,74.1,13.0,residential,30,LPG/gas leak,moderate,24.4,7.87,12658.0,0,122724.0,0,0,moderate
+SYN-0681,New Delhi,Delhi,2023-06-20,6,2023,monsoon,31.7,66.6,20.6,mixed use,40,LPG/gas leak,minor,14.1,3.62,21616.0,0,34204.0,0,0,moderate
+SYN-0682,Chennai,Tamil Nadu,2022-10-26,10,2022,post-monsoon,24.6,49.2,6.2,industrial,12,electrical fault,major,10.3,1.25,14619.0,0,126789.0,0,0,high
+SYN-0683,Hyderabad,Telangana,2022-06-10,6,2022,monsoon,22.2,80.2,18.8,commercial,14,electrical fault,moderate,17.7,1.74,14044.0,0,38278.0,0,0,moderate
+SYN-0684,Kolkata,West Bengal,2024-11-01,11,2024,post-monsoon,32.5,49.5,5.9,industrial,0,LPG/gas leak,minor,10.4,0.77,15895.0,0,34465.0,0,0,moderate
+SYN-0685,Bengaluru,Karnataka,2023-07-12,7,2023,monsoon,26.6,65.5,16.9,commercial,44,electrical fault,moderate,14.5,3.72,14660.0,0,38964.0,0,0,moderate
+SYN-0686,Mumbai,Maharashtra,2023-07-10,7,2023,monsoon,27.7,55.7,17.9,industrial,3,electrical fault,major,19.0,11.97,11510.0,0,170514.0,0,0,high
+SYN-0687,New Delhi,Delhi,2023-02-21,2,2023,winter,18.9,46.4,18.5,residential,27,LPG/gas leak,minor,21.3,8.11,14681.0,0,23598.0,0,0,moderate
+SYN-0688,Chennai,Tamil Nadu,2024-03-29,3,2024,summer,24.6,38.1,13.5,residential,30,waste/other,minor,17.5,5.0,21747.0,0,15051.0,0,0,low
+SYN-0689,Hyderabad,Telangana,2022-09-28,9,2022,monsoon,29.1,51.5,24.9,commercial,37,industrial,moderate,12.1,1.27,27813.0,0,7589.0,0,0,low
+SYN-0690,Kolkata,West Bengal,2022-04-19,4,2022,summer,29.3,40.3,12.7,industrial,20,waste/other,moderate,13.7,3.76,15750.0,0,21728.0,0,0,low
+SYN-0691,Bengaluru,Karnataka,2023-01-07,1,2023,winter,24.5,42.6,10.2,residential,40,industrial,moderate,20.5,9.43,26071.0,0,77496.0,0,0,low
+SYN-0692,Mumbai,Maharashtra,2023-03-25,3,2023,summer,27.3,65.9,10.8,commercial,36,cooking,minor,23.7,11.46,18226.0,0,38249.0,0,0,low
+SYN-0693,New Delhi,Delhi,2024-07-27,7,2024,monsoon,30.5,74.5,14.0,commercial,39,cooking,moderate,22.3,9.17,19620.0,0,6231.0,0,0,low
+SYN-0694,Chennai,Tamil Nadu,2024-02-14,2,2024,winter,25.1,59.5,23.6,industrial,41,waste/other,moderate,21.4,5.94,5605.0,0,212745.0,0,0,low
+SYN-0695,Hyderabad,Telangana,2023-06-25,6,2023,monsoon,27.8,53.0,2.0,mixed use,27,waste/other,major,15.9,3.32,14878.0,1,599390.0,0,0,high
+SYN-0696,Kolkata,West Bengal,2022-03-08,3,2022,summer,25.8,68.7,12.4,mixed use,25,electrical fault,major,9.3,1.16,10496.0,1,82695.0,0,0,high
+SYN-0697,Bengaluru,Karnataka,2024-11-07,11,2024,post-monsoon,18.3,36.9,3.7,industrial,19,cooking,minor,19.6,3.68,23269.0,0,53429.0,0,0,low
+SYN-0698,Mumbai,Maharashtra,2022-05-06,5,2022,summer,29.5,47.6,20.6,public,20,electrical fault,moderate,22.6,8.65,5883.0,0,30562.0,0,0,moderate
+SYN-0699,New Delhi,Delhi,2022-05-25,5,2022,summer,28.9,46.8,9.7,residential,13,electrical fault,moderate,14.5,5.61,16057.0,0,12329.0,0,0,moderate
+SYN-0700,Chennai,Tamil Nadu,2024-09-02,9,2024,monsoon,29.8,98,4.4,commercial,12,electrical fault,moderate,13.6,1.91,6996.0,0,11844.0,0,0,moderate
+SYN-0701,Hyderabad,Telangana,2024-10-03,10,2024,post-monsoon,14.8,60.6,15.2,commercial,67,electrical fault,major,12.0,4.38,21964.0,1,347741.0,1,0,high
+SYN-0702,Kolkata,West Bengal,2024-04-22,4,2024,summer,29.9,51.1,11.6,residential,16,cooking,minor,17.4,3.78,29223.0,0,27891.0,0,0,low
+SYN-0703,Bengaluru,Karnataka,2023-06-26,6,2023,monsoon,30.6,51.4,23.4,residential,12,LPG/gas leak,minor,16.0,1.4,24610.0,0,62444.0,0,0,moderate
+SYN-0704,Mumbai,Maharashtra,2024-03-03,3,2024,summer,33.1,61.4,5.4,residential,5,cooking,moderate,15.0,6.52,22561.0,0,136771.0,0,0,low
+SYN-0705,New Delhi,Delhi,2022-10-30,10,2022,post-monsoon,22.0,44.8,14.0,industrial,7,waste/other,minor,10.9,0.84,28398.0,0,8460.0,0,0,low
+SYN-0706,Chennai,Tamil Nadu,2023-05-20,5,2023,summer,29.7,53.1,21.8,public,35,LPG/gas leak,moderate,16.3,3.32,24181.0,0,20129.0,0,0,moderate
+SYN-0707,Hyderabad,Telangana,2023-08-28,8,2023,monsoon,24.1,73.7,8.0,residential,9,waste/other,moderate,14.2,0.51,28762.0,0,156589.0,0,0,low
+SYN-0708,Kolkata,West Bengal,2024-08-02,8,2024,monsoon,22.6,68.6,10.6,residential,14,electrical fault,major,19.2,9.15,6705.0,0,31814.0,0,0,high
+SYN-0709,Bengaluru,Karnataka,2022-10-09,10,2022,post-monsoon,21.0,64.3,7.9,residential,36,cooking,moderate,19.3,6.0,17028.0,0,131181.0,0,0,low
+SYN-0710,Mumbai,Maharashtra,2022-11-26,11,2022,post-monsoon,26.0,58.9,21.5,industrial,25,electrical fault,minor,23.1,7.64,14138.0,0,37887.0,0,0,moderate
+SYN-0711,New Delhi,Delhi,2023-12-07,12,2023,winter,31.2,54.4,23.4,public,14,industrial,moderate,5.2,0.42,27833.0,0,43958.0,0,0,low
+SYN-0712,Chennai,Tamil Nadu,2024-09-27,9,2024,monsoon,32.4,51.8,16.6,residential,34,electrical fault,moderate,23.5,7.25,26885.0,0,66818.0,0,0,moderate
+SYN-0713,Hyderabad,Telangana,2022-07-05,7,2022,monsoon,30.2,65.9,12.2,mixed use,46,waste/other,minor,11.8,2.19,6264.0,0,11815.0,0,0,low
+SYN-0714,Kolkata,West Bengal,2022-07-09,7,2022,monsoon,26.0,82.7,7.0,mixed use,29,cooking,minor,22.7,9.39,16008.0,0,25987.0,0,0,low
+SYN-0715,Bengaluru,Karnataka,2024-04-03,4,2024,summer,28.2,84.4,14.9,public,45,cooking,minor,17.3,4.37,26137.0,0,18338.0,0,0,low
+SYN-0716,Mumbai,Maharashtra,2023-12-06,12,2023,winter,22.3,35.6,16.9,mixed use,22,cooking,major,8.8,5.48,19255.0,1,643544.0,0,0,high
+SYN-0717,New Delhi,Delhi,2024-09-30,9,2024,monsoon,24.1,78.9,10.4,industrial,8,electrical fault,minor,20.9,10.09,29491.0,0,18018.0,0,0,moderate
+SYN-0718,Chennai,Tamil Nadu,2022-02-28,2,2022,winter,33.9,56.8,24.4,industrial,36,electrical fault,minor,21.6,6.75,8128.0,0,38882.0,0,0,moderate
+SYN-0719,Hyderabad,Telangana,2022-03-11,3,2022,summer,31.9,35.8,15.9,mixed use,25,waste/other,minor,26.4,10.76,6963.0,0,364409.0,0,0,low
+SYN-0720,Kolkata,West Bengal,2024-12-03,12,2024,winter,25.5,66.8,16.6,public,56,electrical fault,major,15.8,4.17,8419.0,0,14847.0,0,0,high
+SYN-0721,Bengaluru,Karnataka,2023-02-15,2,2023,winter,31.4,39.2,11.2,residential,14,cooking,minor,23.0,10.01,14678.0,0,4518.0,0,0,low
+SYN-0722,Mumbai,Maharashtra,2024-03-08,3,2024,summer,31.2,56.0,7.7,commercial,26,electrical fault,minor,20.9,7.38,10208.0,0,150773.0,0,0,moderate
+SYN-0723,New Delhi,Delhi,2024-10-12,10,2024,post-monsoon,22.3,36.8,5.9,public,25,cooking,minor,18.6,5.26,20221.0,0,14173.0,0,0,low
+SYN-0724,Chennai,Tamil Nadu,2022-09-26,9,2022,monsoon,22.4,79.3,12.8,commercial,62,LPG/gas leak,moderate,11.7,3.37,17220.0,0,87730.0,0,0,moderate
+SYN-0725,Hyderabad,Telangana,2024-07-22,7,2024,monsoon,16.1,62.1,5.5,industrial,17,industrial,moderate,18.8,10.97,12859.0,0,21756.0,0,0,low
+SYN-0726,Kolkata,West Bengal,2023-01-18,1,2023,winter,27.0,66.9,2.5,commercial,4,industrial,moderate,23.8,10.44,16782.0,0,43397.0,0,0,low
+SYN-0727,Bengaluru,Karnataka,2024-10-31,10,2024,post-monsoon,24.3,65.4,8.6,residential,59,electrical fault,moderate,17.3,5.24,13708.0,0,20394.0,0,0,moderate
+SYN-0728,Mumbai,Maharashtra,2022-01-19,1,2022,winter,25.9,36.7,14.3,mixed use,15,LPG/gas leak,moderate,17.1,1.97,6109.0,0,59621.0,0,0,moderate
+SYN-0729,New Delhi,Delhi,2022-11-26,11,2022,post-monsoon,23.0,64.3,16.8,residential,24,electrical fault,major,13.9,1.57,17402.0,1,231364.0,0,0,high
+SYN-0730,Chennai,Tamil Nadu,2022-06-11,6,2022,monsoon,25.9,79.9,1.9,mixed use,21,LPG/gas leak,minor,14.9,4.04,14411.0,0,361600.0,0,0,moderate
+SYN-0731,Hyderabad,Telangana,2024-05-13,5,2024,summer,33.1,69.2,13.4,mixed use,26,electrical fault,moderate,28.9,11.44,3276.0,0,8766.0,0,0,moderate
+SYN-0732,Kolkata,West Bengal,2022-01-11,1,2022,winter,28.3,45.5,1.8,residential,39,electrical fault,moderate,17.3,3.56,9989.0,0,32035.0,0,0,moderate
+SYN-0733,Bengaluru,Karnataka,2023-05-07,5,2023,summer,23.4,59.5,3.5,industrial,63,electrical fault,major,17.6,9.31,23747.0,1,299100.0,0,0,high
+SYN-0734,Mumbai,Maharashtra,2024-12-16,12,2024,winter,23.5,52.3,5.1,mixed use,0,waste/other,moderate,17.8,4.12,19916.0,0,273293.0,0,0,low
+SYN-0735,New Delhi,Delhi,2022-06-11,6,2022,monsoon,25.3,81.3,3.9,commercial,26,electrical fault,major,17.0,5.9,4426.0,1,705876.0,0,0,high
+SYN-0736,Chennai,Tamil Nadu,2024-08-05,8,2024,monsoon,25.0,48.0,5.0,mixed use,6,fireworks,minor,11.6,7.18,22075.0,0,26589.0,0,0,low
+SYN-0737,Hyderabad,Telangana,2022-08-31,8,2022,monsoon,24.3,70.0,23.6,residential,7,cooking,major,18.2,1.18,29841.0,1,70542.0,0,0,high
+SYN-0738,Kolkata,West Bengal,2022-02-25,2,2022,winter,25.6,74.6,10.7,commercial,29,cooking,minor,13.0,4.38,2883.0,0,54949.0,0,0,low
+SYN-0739,Bengaluru,Karnataka,2022-08-04,8,2022,monsoon,24.8,86.1,19.3,public,16,electrical fault,moderate,22.5,11.41,12361.0,0,110174.0,0,0,moderate
+SYN-0740,Mumbai,Maharashtra,2024-09-15,9,2024,monsoon,24.7,95.8,18.8,industrial,18,cooking,moderate,17.2,4.1,7146.0,0,60630.0,0,0,low
+SYN-0741,New Delhi,Delhi,2022-03-10,3,2022,summer,31.4,34.2,5.4,public,10,waste/other,critical,17.6,8.12,3615.0,0,29048.0,0,0,critical
+SYN-0742,Chennai,Tamil Nadu,2023-10-19,10,2023,post-monsoon,25.3,25,5.9,public,31,waste/other,minor,20.8,10.14,7658.0,0,14073.0,0,0,low
+SYN-0743,Hyderabad,Telangana,2023-03-13,3,2023,summer,36.8,63.7,3.0,industrial,20,LPG/gas leak,minor,17.7,4.02,13120.0,0,31338.0,0,0,moderate
+SYN-0744,Kolkata,West Bengal,2023-04-24,4,2023,summer,23.3,25.8,6.7,mixed use,34,cooking,minor,26.8,10.17,7262.0,0,55154.0,0,0,low
+SYN-0745,Bengaluru,Karnataka,2022-12-10,12,2022,winter,27.1,51.9,16.2,commercial,39,electrical fault,minor,22.7,8.64,24123.0,0,30280.0,0,0,moderate
+SYN-0746,Mumbai,Maharashtra,2022-07-27,7,2022,monsoon,24.3,88.3,3.6,public,2,electrical fault,moderate,16.9,1.76,10463.0,0,45768.0,0,0,moderate
+SYN-0747,New Delhi,Delhi,2024-11-07,11,2024,post-monsoon,37.8,34.8,7.2,industrial,26,cooking,minor,15.8,1.88,6985.0,0,13529.0,0,0,low
+SYN-0748,Chennai,Tamil Nadu,2024-02-09,2,2024,winter,28.9,75.3,16.5,industrial,14,LPG/gas leak,minor,17.4,6.03,3786.0,0,42398.0,0,0,moderate
+SYN-0749,Hyderabad,Telangana,2024-08-18,8,2024,monsoon,33.9,32.0,15.7,public,21,electrical fault,moderate,19.3,6.95,22881.0,0,107988.0,0,0,moderate
+SYN-0750,Kolkata,West Bengal,2024-11-12,11,2024,post-monsoon,21.8,45.8,3.0,public,9,cooking,moderate,22.1,9.3,16658.0,0,116974.0,0,0,low
+SYN-0751,Bengaluru,Karnataka,2024-07-17,7,2024,monsoon,26.1,98,8.9,commercial,28,electrical fault,moderate,27.6,10.73,20973.0,0,55103.0,0,0,moderate
+SYN-0752,Mumbai,Maharashtra,2022-05-07,5,2022,summer,29.9,37.5,8.5,industrial,12,electrical fault,moderate,18.9,5.57,16892.0,0,19933.0,0,0,moderate
+SYN-0753,New Delhi,Delhi,2023-04-12,4,2023,summer,27.0,66.9,6.9,industrial,46,electrical fault,moderate,11.0,0.89,24318.0,0,34488.0,0,0,moderate
+SYN-0754,Chennai,Tamil Nadu,2023-08-23,8,2023,monsoon,20.1,71.6,14.9,public,19,electrical fault,minor,27.0,11.6,14101.0,0,120637.0,0,0,moderate
+SYN-0755,Hyderabad,Telangana,2022-06-03,6,2022,monsoon,25.8,69.5,19.2,residential,14,electrical fault,moderate,24.8,10.36,18672.0,0,17240.0,0,0,moderate
+SYN-0756,Kolkata,West Bengal,2022-01-10,1,2022,winter,29.5,61.6,4.2,residential,11,cooking,minor,22.4,9.21,27223.0,0,37735.0,0,0,low
+SYN-0757,Bengaluru,Karnataka,2023-10-21,10,2023,post-monsoon,28.3,31.1,5.7,residential,5,cooking,minor,16.1,4.46,22297.0,0,45696.0,0,0,low
+SYN-0758,Mumbai,Maharashtra,2022-03-18,3,2022,summer,27.1,43.1,14.7,commercial,21,cooking,minor,17.8,1.64,2588.0,0,20436.0,0,0,low
+SYN-0759,New Delhi,Delhi,2023-03-26,3,2023,summer,36.3,52.6,20.9,public,32,electrical fault,minor,14.7,4.44,3795.0,0,326060.0,0,0,moderate
+SYN-0760,Chennai,Tamil Nadu,2024-11-15,11,2024,post-monsoon,25.7,65.9,2.0,public,15,fireworks,minor,6.7,3.35,21628.0,0,50945.0,0,0,low
+SYN-0761,Hyderabad,Telangana,2023-07-14,7,2023,monsoon,24.7,69.8,8.0,residential,35,cooking,major,12.3,4.15,18617.0,1,5253.0,0,0,high
+SYN-0762,Kolkata,West Bengal,2024-07-16,7,2024,monsoon,23.5,74.8,8.3,residential,23,electrical fault,major,16.7,5.36,15221.0,0,98568.0,0,0,high
+SYN-0763,Bengaluru,Karnataka,2024-01-28,1,2024,winter,19.3,37.6,18.2,mixed use,12,cooking,minor,22.4,5.18,19097.0,0,38407.0,0,0,low
+SYN-0764,Mumbai,Maharashtra,2022-11-03,11,2022,post-monsoon,35.3,56.8,7.2,mixed use,27,industrial,major,13.2,4.15,3706.0,1,135641.0,0,0,high
+SYN-0765,New Delhi,Delhi,2023-07-16,7,2023,monsoon,25.4,81.5,11.5,public,13,waste/other,minor,21.8,10.1,5413.0,0,71698.0,0,0,low
+SYN-0766,Chennai,Tamil Nadu,2023-04-03,4,2023,summer,31.7,67.0,8.7,mixed use,38,waste/other,minor,16.0,1.7,16822.0,0,139174.0,0,0,low
+SYN-0767,Hyderabad,Telangana,2022-02-25,2,2022,winter,20.6,71.4,16.0,residential,22,cooking,major,20.2,6.27,9248.0,0,33498.0,0,0,high
+SYN-0768,Kolkata,West Bengal,2024-04-13,4,2024,summer,26.7,36.5,1.0,commercial,12,waste/other,moderate,26.1,11.22,6143.0,0,66188.0,0,0,low
+SYN-0769,Bengaluru,Karnataka,2024-10-03,10,2024,post-monsoon,24.9,62.7,5.1,public,0,electrical fault,minor,16.6,1.53,15958.0,0,29703.0,0,0,moderate
+SYN-0770,Mumbai,Maharashtra,2022-08-30,8,2022,monsoon,23.0,80.7,14.8,commercial,23,electrical fault,critical,24.6,11.66,11452.0,1,139239.0,0,0,critical
+SYN-0771,New Delhi,Delhi,2023-02-20,2,2023,winter,25.0,61.9,21.8,public,21,LPG/gas leak,moderate,25.5,10.9,11937.0,0,76986.0,0,0,moderate
+SYN-0772,Chennai,Tamil Nadu,2022-06-21,6,2022,monsoon,11.2,77.5,17.1,residential,19,cooking,minor,19.9,7.29,4151.0,0,6108.0,0,0,low
+SYN-0773,Hyderabad,Telangana,2022-03-21,3,2022,summer,22.2,34.2,16.4,residential,6,waste/other,moderate,23.3,10.82,25188.0,0,74236.0,0,0,low
+SYN-0774,Kolkata,West Bengal,2023-10-13,10,2023,post-monsoon,14.5,62.4,23.7,commercial,41,waste/other,moderate,24.3,8.03,12947.0,0,200206.0,0,0,low
+SYN-0775,Bengaluru,Karnataka,2024-01-13,1,2024,winter,22.5,46.7,8.0,public,21,cooking,moderate,14.5,0.32,22139.0,0,9456.0,0,0,low
+SYN-0776,Mumbai,Maharashtra,2022-01-05,1,2022,winter,24.2,35.0,14.4,industrial,19,electrical fault,critical,16.2,6.01,18157.0,0,12339.0,0,0,critical
+SYN-0777,New Delhi,Delhi,2022-02-21,2,2022,winter,31.0,64.9,14.7,residential,21,electrical fault,minor,15.5,3.27,18154.0,0,11911.0,0,0,moderate
+SYN-0778,Chennai,Tamil Nadu,2023-01-23,1,2023,winter,25.6,42.7,11.4,residential,0,cooking,minor,10.5,1.16,3609.0,0,231102.0,0,0,low
+SYN-0779,Hyderabad,Telangana,2024-07-21,7,2024,monsoon,21.8,65.3,19.5,industrial,26,electrical fault,minor,12.1,0.34,25189.0,0,33970.0,0,0,moderate
+SYN-0780,Kolkata,West Bengal,2024-04-02,4,2024,summer,28.8,57.3,19.9,industrial,14,industrial,major,25.1,8.66,12182.0,0,67659.0,0,0,high
+SYN-0781,Bengaluru,Karnataka,2023-07-09,7,2023,monsoon,22.7,61.7,18.1,residential,24,cooking,minor,9.5,2.18,18828.0,0,27302.0,0,0,low
+SYN-0782,Mumbai,Maharashtra,2023-04-07,4,2023,summer,27.9,67.0,14.8,residential,30,LPG/gas leak,minor,18.8,5.57,11259.0,0,13578.0,0,0,moderate
+SYN-0783,New Delhi,Delhi,2022-01-30,1,2022,winter,26.3,70.3,7.3,mixed use,49,cooking,moderate,17.2,7.3,3433.0,0,26157.0,0,0,low
+SYN-0784,Chennai,Tamil Nadu,2022-11-12,11,2022,post-monsoon,27.0,43.3,17.7,industrial,5,electrical fault,minor,24.1,11.3,17300.0,0,4719.0,0,0,moderate
+SYN-0785,Hyderabad,Telangana,2022-06-13,6,2022,monsoon,24.2,61.7,9.0,residential,44,LPG/gas leak,major,30.1,11.32,13578.0,0,55830.0,0,0,high
+SYN-0786,Kolkata,West Bengal,2023-02-23,2,2023,winter,26.6,51.2,20.9,commercial,60,electrical fault,minor,21.8,3.52,23807.0,0,204324.0,0,0,moderate
+SYN-0787,Bengaluru,Karnataka,2023-12-04,12,2023,winter,34.6,45.8,24.2,residential,6,cooking,moderate,15.3,3.35,28016.0,0,141755.0,0,0,low
+SYN-0788,Mumbai,Maharashtra,2024-04-05,4,2024,summer,25.2,63.3,14.0,mixed use,36,industrial,minor,8.1,1.21,10106.0,0,161620.0,0,0,low
+SYN-0789,New Delhi,Delhi,2024-04-07,4,2024,summer,28.0,54.6,10.7,industrial,5,industrial,major,22.4,10.34,16419.0,0,54084.0,0,0,high
+SYN-0790,Chennai,Tamil Nadu,2024-01-30,1,2024,winter,25.7,57.9,2.4,commercial,50,electrical fault,minor,17.5,3.73,3183.0,0,27365.0,0,0,moderate
+SYN-0791,Hyderabad,Telangana,2022-10-14,10,2022,post-monsoon,18.7,61.8,9.9,public,10,electrical fault,minor,18.4,10.25,16295.0,0,199293.0,0,0,moderate
+SYN-0792,Kolkata,West Bengal,2023-05-22,5,2023,summer,24.3,34.9,2.3,industrial,23,electrical fault,minor,25.6,9.93,17987.0,0,8059.0,0,0,moderate
+SYN-0793,Bengaluru,Karnataka,2022-11-17,11,2022,post-monsoon,31.0,49.3,19.0,industrial,19,electrical fault,moderate,16.3,3.71,25480.0,0,12495.0,0,0,moderate
+SYN-0794,Mumbai,Maharashtra,2024-11-18,11,2024,post-monsoon,27.4,56.8,15.6,mixed use,6,waste/other,moderate,13.3,4.78,29205.0,0,32112.0,0,0,low
+SYN-0795,New Delhi,Delhi,2024-11-23,11,2024,post-monsoon,26.3,25.7,18.6,public,35,electrical fault,major,27.7,9.99,22705.0,1,118074.0,0,0,high
+SYN-0796,Chennai,Tamil Nadu,2024-04-06,4,2024,summer,31.0,46.3,4.5,public,21,electrical fault,major,16.2,3.49,17451.0,0,19376.0,0,0,high
+SYN-0797,Hyderabad,Telangana,2022-09-11,9,2022,monsoon,32.8,56.3,3.6,public,41,waste/other,minor,17.2,8.36,3285.0,0,562571.0,0,0,low
+SYN-0798,Kolkata,West Bengal,2023-11-22,11,2023,post-monsoon,18.7,44.7,8.9,commercial,22,fireworks,minor,18.1,1.81,13825.0,0,18688.0,0,0,low
+SYN-0799,Bengaluru,Karnataka,2024-11-19,11,2024,post-monsoon,18.4,80.5,4.2,industrial,31,LPG/gas leak,minor,11.6,2.47,16916.0,0,23423.0,0,0,moderate
+SYN-0800,Mumbai,Maharashtra,2023-06-15,6,2023,monsoon,29.0,55.4,22.3,industrial,15,industrial,moderate,21.2,7.67,20932.0,0,48029.0,0,0,low
+SYN-0801,New Delhi,Delhi,2024-07-23,7,2024,monsoon,24.9,51.1,3.9,residential,8,electrical fault,minor,12.3,2.93,5895.0,0,161636.0,0,0,moderate
+SYN-0802,Chennai,Tamil Nadu,2023-10-24,10,2023,post-monsoon,26.1,63.5,8.4,public,26,electrical fault,moderate,15.8,4.12,14242.0,0,63284.0,0,0,moderate
+SYN-0803,Hyderabad,Telangana,2022-07-27,7,2022,monsoon,18.9,73.6,25.0,mixed use,21,electrical fault,moderate,18.1,5.38,12045.0,0,93258.0,0,0,moderate
+SYN-0804,Kolkata,West Bengal,2024-07-23,7,2024,monsoon,28.0,72.8,10.6,commercial,17,cooking,major,14.7,2.24,20196.0,1,126861.0,0,0,high
+SYN-0805,Bengaluru,Karnataka,2023-09-25,9,2023,monsoon,31.5,78.0,10.4,public,44,cooking,minor,18.7,10.28,11476.0,0,162717.0,0,0,low
+SYN-0806,Mumbai,Maharashtra,2024-07-26,7,2024,monsoon,22.2,62.1,5.9,commercial,38,fireworks,minor,23.3,5.6,5297.0,0,6717.0,0,0,low
+SYN-0807,New Delhi,Delhi,2024-04-27,4,2024,summer,33.9,69.5,15.9,public,43,cooking,moderate,21.3,4.05,14006.0,0,11711.0,0,0,low
+SYN-0808,Chennai,Tamil Nadu,2023-04-03,4,2023,summer,33.3,59.0,13.3,residential,33,electrical fault,moderate,19.6,7.93,16709.0,0,65120.0,0,0,moderate
+SYN-0809,Hyderabad,Telangana,2024-04-22,4,2024,summer,30.5,56.8,16.1,industrial,34,electrical fault,moderate,18.4,3.56,3082.0,0,23928.0,0,0,moderate
+SYN-0810,Kolkata,West Bengal,2022-04-05,4,2022,summer,28.3,37.5,16.3,mixed use,41,electrical fault,critical,17.3,4.33,19196.0,0,287392.0,1,0,critical
+SYN-0811,Bengaluru,Karnataka,2024-06-30,6,2024,monsoon,23.6,77.4,2.1,commercial,0,cooking,moderate,22.3,4.74,12824.0,0,3358.0,0,0,low
+SYN-0812,Mumbai,Maharashtra,2022-02-22,2,2022,winter,19.0,36.7,25.0,mixed use,17,cooking,minor,19.5,8.65,28224.0,0,34980.0,0,0,low
+SYN-0813,New Delhi,Delhi,2023-01-23,1,2023,winter,29.9,25,19.7,commercial,18,cooking,minor,18.7,6.49,9091.0,0,159842.0,0,0,low
+SYN-0814,Chennai,Tamil Nadu,2022-10-09,10,2022,post-monsoon,23.0,48.1,7.9,residential,44,LPG/gas leak,minor,16.8,2.05,16257.0,0,12276.0,0,0,moderate
+SYN-0815,Hyderabad,Telangana,2022-06-28,6,2022,monsoon,24.4,79.1,24.0,public,33,waste/other,major,22.3,5.42,6365.0,1,223489.0,0,0,high
+SYN-0816,Kolkata,West Bengal,2022-08-19,8,2022,monsoon,26.0,92.7,22.5,commercial,10,industrial,moderate,18.4,8.39,28267.0,0,52349.0,0,0,low
+SYN-0817,Bengaluru,Karnataka,2024-08-06,8,2024,monsoon,25.5,79.4,18.2,public,28,cooking,minor,23.1,9.97,9676.0,0,13017.0,0,0,low
+SYN-0818,Mumbai,Maharashtra,2022-11-30,11,2022,post-monsoon,25.9,49.0,21.4,residential,32,electrical fault,moderate,22.4,8.94,6469.0,0,34418.0,0,0,moderate
+SYN-0819,New Delhi,Delhi,2022-03-23,3,2022,summer,29.0,51.3,6.4,mixed use,18,cooking,major,19.2,3.66,14616.0,1,14657.0,0,0,high
+SYN-0820,Chennai,Tamil Nadu,2024-12-17,12,2024,winter,24.9,28.3,10.6,commercial,40,electrical fault,moderate,22.6,8.16,27837.0,0,29962.0,0,0,moderate
+SYN-0821,Hyderabad,Telangana,2022-05-08,5,2022,summer,27.3,64.5,23.7,industrial,25,electrical fault,moderate,14.8,3.16,6199.0,0,27784.0,0,0,moderate
+SYN-0822,Kolkata,West Bengal,2023-01-08,1,2023,winter,28.7,40.2,5.0,public,30,cooking,moderate,22.9,11.54,18471.0,0,17950.0,0,0,low
+SYN-0823,Bengaluru,Karnataka,2024-08-24,8,2024,monsoon,25.7,64.0,4.0,industrial,27,waste/other,minor,19.5,9.75,9747.0,0,23338.0,0,0,low
+SYN-0824,Mumbai,Maharashtra,2022-12-31,12,2022,winter,29.6,59.6,13.0,industrial,38,electrical fault,minor,17.5,4.55,10202.0,0,33607.0,0,0,moderate
+SYN-0825,New Delhi,Delhi,2022-08-25,8,2022,monsoon,27.0,79.5,12.8,commercial,25,LPG/gas leak,minor,22.1,10.53,8377.0,0,41474.0,0,0,moderate
+SYN-0826,Chennai,Tamil Nadu,2024-07-17,7,2024,monsoon,25.5,76.2,15.6,commercial,22,LPG/gas leak,moderate,20.9,9.71,3542.0,0,12819.0,0,0,moderate
+SYN-0827,Hyderabad,Telangana,2024-09-30,9,2024,monsoon,20.5,61.7,20.1,public,14,cooking,minor,21.4,9.5,5129.0,0,9683.0,0,0,low
+SYN-0828,Kolkata,West Bengal,2022-01-01,1,2022,winter,21.2,26.3,21.5,industrial,18,fireworks,major,14.4,1.38,18601.0,0,39238.0,0,0,high
+SYN-0829,Bengaluru,Karnataka,2022-08-01,8,2022,monsoon,18.1,77.3,14.6,public,0,cooking,moderate,21.2,9.2,18042.0,0,80107.0,0,0,low
+SYN-0830,Mumbai,Maharashtra,2024-10-05,10,2024,post-monsoon,34.0,49.5,8.9,industrial,18,cooking,moderate,15.5,1.21,29463.0,0,209141.0,0,0,low
+SYN-0831,New Delhi,Delhi,2022-01-02,1,2022,winter,23.9,59.5,3.0,mixed use,14,cooking,minor,23.4,11.93,6837.0,0,104029.0,0,0,low
+SYN-0832,Chennai,Tamil Nadu,2024-10-10,10,2024,post-monsoon,23.8,41.7,11.5,public,29,waste/other,major,14.7,5.94,8966.0,0,47297.0,0,0,high
+SYN-0833,Hyderabad,Telangana,2022-09-03,9,2022,monsoon,27.4,66.7,14.9,mixed use,14,fireworks,minor,19.7,5.24,13292.0,0,113336.0,0,0,low
+SYN-0834,Kolkata,West Bengal,2023-12-24,12,2023,winter,22.1,55.3,16.0,industrial,47,LPG/gas leak,minor,18.1,5.09,16830.0,0,127527.0,0,0,moderate
+SYN-0835,Bengaluru,Karnataka,2022-11-21,11,2022,post-monsoon,29.5,49.3,21.2,mixed use,29,electrical fault,moderate,21.8,10.69,10500.0,0,16971.0,0,0,moderate
+SYN-0836,Mumbai,Maharashtra,2023-04-18,4,2023,summer,34.1,54.6,8.0,mixed use,43,waste/other,minor,24.5,9.41,15113.0,0,101232.0,0,0,low
+SYN-0837,New Delhi,Delhi,2023-01-06,1,2023,winter,28.8,51.6,9.1,mixed use,31,cooking,minor,17.7,5.59,9764.0,0,114819.0,0,0,low
+SYN-0838,Chennai,Tamil Nadu,2023-07-20,7,2023,monsoon,29.0,53.7,10.9,residential,47,electrical fault,minor,22.4,8.35,21295.0,0,68178.0,0,0,moderate
+SYN-0839,Hyderabad,Telangana,2022-03-22,3,2022,summer,37.4,47.6,2.6,mixed use,0,LPG/gas leak,moderate,17.4,9.37,20587.0,0,9947.0,0,0,moderate
+SYN-0840,Kolkata,West Bengal,2023-05-10,5,2023,summer,30.9,43.5,2.7,commercial,28,electrical fault,minor,14.0,3.2,23478.0,0,14747.0,0,0,moderate
+SYN-0841,Bengaluru,Karnataka,2023-08-21,8,2023,monsoon,25.0,83.2,13.9,industrial,29,LPG/gas leak,moderate,23.0,11.51,10965.0,0,124130.0,0,0,moderate
+SYN-0842,Mumbai,Maharashtra,2022-03-16,3,2022,summer,36.2,42.6,24.4,residential,43,industrial,moderate,21.3,10.74,6436.0,0,35790.0,0,0,low
+SYN-0843,New Delhi,Delhi,2023-12-25,12,2023,winter,25.5,55.1,10.9,industrial,29,LPG/gas leak,major,17.1,3.64,18614.0,1,216894.0,0,0,high
+SYN-0844,Chennai,Tamil Nadu,2023-02-15,2,2023,winter,26.0,54.8,3.0,commercial,45,electrical fault,minor,21.5,7.1,27534.0,0,49731.0,0,0,moderate
+SYN-0845,Hyderabad,Telangana,2023-12-23,12,2023,winter,25.7,31.3,10.2,commercial,0,electrical fault,minor,23.1,5.28,4808.0,0,64255.0,1,0,moderate
+SYN-0846,Kolkata,West Bengal,2024-01-16,1,2024,winter,22.8,67.9,7.2,mixed use,20,cooking,minor,8.2,2.14,15866.0,0,47408.0,0,0,low
+SYN-0847,Bengaluru,Karnataka,2022-06-28,6,2022,monsoon,25.5,63.4,8.8,commercial,44,cooking,major,18.7,4.08,27931.0,0,216268.0,0,0,high
+SYN-0848,Mumbai,Maharashtra,2023-01-28,1,2023,winter,25.1,63.7,12.6,mixed use,42,electrical fault,minor,20.5,10.41,23147.0,0,51685.0,0,0,moderate
+SYN-0849,New Delhi,Delhi,2024-11-12,11,2024,post-monsoon,30.5,25,22.5,industrial,32,waste/other,critical,19.6,8.92,13354.0,1,394631.0,0,0,critical
+SYN-0850,Chennai,Tamil Nadu,2023-06-27,6,2023,monsoon,25.5,59.7,9.2,residential,25,electrical fault,moderate,12.0,0.74,29919.0,0,186006.0,0,0,moderate
+SYN-0851,Hyderabad,Telangana,2023-07-19,7,2023,monsoon,27.9,46.4,24.4,residential,22,electrical fault,moderate,9.4,1.23,15552.0,0,26250.0,0,0,moderate
+SYN-0852,Kolkata,West Bengal,2022-02-06,2,2022,winter,22.3,68.8,9.8,residential,34,fireworks,moderate,26.0,9.79,7918.0,0,112135.0,0,0,low
+SYN-0853,Bengaluru,Karnataka,2024-01-11,1,2024,winter,23.5,49.1,16.5,commercial,8,industrial,minor,20.4,9.18,24119.0,0,171110.0,0,0,low
+SYN-0854,Mumbai,Maharashtra,2022-02-06,2,2022,winter,20.5,73.0,7.5,residential,18,electrical fault,major,16.2,1.47,25910.0,1,53630.0,0,0,high
+SYN-0855,New Delhi,Delhi,2023-07-21,7,2023,monsoon,18.8,98,8.5,industrial,47,industrial,moderate,12.5,3.46,5447.0,0,47610.0,0,0,low
+SYN-0856,Chennai,Tamil Nadu,2022-06-29,6,2022,monsoon,21.2,60.4,14.7,public,22,LPG/gas leak,minor,18.2,4.01,23737.0,0,8260.0,0,0,moderate
+SYN-0857,Hyderabad,Telangana,2022-10-21,10,2022,post-monsoon,23.6,53.4,4.2,public,44,fireworks,critical,19.9,9.49,4225.0,1,117640.0,0,0,critical
+SYN-0858,Kolkata,West Bengal,2024-08-31,8,2024,monsoon,22.7,66.3,14.9,mixed use,19,cooking,moderate,21.0,11.05,3076.0,0,15913.0,0,0,low
+SYN-0859,Bengaluru,Karnataka,2022-05-19,5,2022,summer,36.7,41.8,5.8,public,37,electrical fault,minor,23.0,7.0,20109.0,0,31593.0,0,0,moderate
+SYN-0860,Mumbai,Maharashtra,2024-09-17,9,2024,monsoon,23.5,98,19.7,public,25,cooking,minor,18.6,7.27,12572.0,0,8994.0,0,0,low
+SYN-0861,New Delhi,Delhi,2024-03-22,3,2024,summer,29.9,49.3,10.1,residential,42,LPG/gas leak,minor,11.5,4.99,26413.0,0,15480.0,0,0,moderate
+SYN-0862,Chennai,Tamil Nadu,2022-09-01,9,2022,monsoon,22.0,63.0,13.9,residential,69,industrial,moderate,27.9,9.94,11774.0,0,3615.0,0,0,low
+SYN-0863,Hyderabad,Telangana,2022-07-22,7,2022,monsoon,22.2,68.6,6.9,commercial,57,electrical fault,minor,19.4,10.84,7480.0,0,33457.0,0,0,moderate
+SYN-0864,Kolkata,West Bengal,2023-07-25,7,2023,monsoon,22.4,85.3,24.4,residential,35,waste/other,minor,18.2,5.45,17784.0,0,25608.0,0,0,low
+SYN-0865,Bengaluru,Karnataka,2023-07-08,7,2023,monsoon,23.8,65.2,18.7,mixed use,16,waste/other,critical,20.0,5.72,9193.0,1,146563.0,0,0,critical
+SYN-0866,Mumbai,Maharashtra,2023-04-19,4,2023,summer,24.6,41.9,2.8,mixed use,20,cooking,minor,17.5,9.74,12819.0,0,10358.0,0,0,low
+SYN-0867,New Delhi,Delhi,2022-06-30,6,2022,monsoon,28.1,64.8,15.4,public,41,LPG/gas leak,moderate,23.4,11.55,18812.0,0,241776.0,0,0,moderate
+SYN-0868,Chennai,Tamil Nadu,2024-07-07,7,2024,monsoon,23.8,79.8,13.2,industrial,21,waste/other,minor,21.2,8.69,20230.0,0,172902.0,0,0,low
+SYN-0869,Hyderabad,Telangana,2023-04-10,4,2023,summer,26.7,31.9,22.4,public,51,fireworks,minor,10.3,2.72,3786.0,0,173444.0,0,0,low
+SYN-0870,Kolkata,West Bengal,2023-01-13,1,2023,winter,28.5,72.1,5.8,residential,23,LPG/gas leak,minor,12.3,4.17,19197.0,0,48944.0,0,0,moderate
+SYN-0871,Bengaluru,Karnataka,2023-10-04,10,2023,post-monsoon,22.6,38.1,1.1,residential,12,LPG/gas leak,minor,12.3,4.64,26282.0,0,31490.0,0,0,moderate
+SYN-0872,Mumbai,Maharashtra,2022-03-17,3,2022,summer,23.4,61.5,3.6,commercial,27,electrical fault,minor,16.7,3.72,19831.0,0,80268.0,0,0,moderate
+SYN-0873,New Delhi,Delhi,2022-11-22,11,2022,post-monsoon,20.1,68.6,1.4,mixed use,60,waste/other,minor,19.9,8.95,15445.0,0,7036.0,0,0,low
+SYN-0874,Chennai,Tamil Nadu,2022-08-14,8,2022,monsoon,15.9,72.8,21.9,public,12,electrical fault,minor,16.0,5.81,10127.0,0,118152.0,0,0,moderate
+SYN-0875,Hyderabad,Telangana,2023-03-11,3,2023,summer,27.4,56.1,3.7,industrial,0,industrial,minor,19.1,10.34,4130.0,0,75427.0,0,0,low
+SYN-0876,Kolkata,West Bengal,2022-09-11,9,2022,monsoon,28.8,84.6,6.9,public,12,electrical fault,minor,7.6,1.45,7138.0,0,90373.0,0,0,moderate
+SYN-0877,Bengaluru,Karnataka,2023-03-03,3,2023,summer,36.6,52.3,4.1,residential,52,cooking,moderate,14.5,1.47,23001.0,0,30871.0,1,0,low
+SYN-0878,Mumbai,Maharashtra,2024-08-03,8,2024,monsoon,26.7,72.2,16.0,mixed use,22,electrical fault,minor,18.5,7.9,21325.0,0,11123.0,1,0,moderate
+SYN-0879,New Delhi,Delhi,2023-03-24,3,2023,summer,26.6,51.1,2.0,residential,6,industrial,minor,16.9,4.39,2584.0,0,195025.0,0,0,low
+SYN-0880,Chennai,Tamil Nadu,2023-07-01,7,2023,monsoon,26.7,69.6,3.8,mixed use,43,electrical fault,major,19.5,8.08,4587.0,0,8517.0,0,0,high
+SYN-0881,Hyderabad,Telangana,2022-07-29,7,2022,monsoon,25.5,52.8,18.8,commercial,22,waste/other,moderate,13.9,1.79,16245.0,0,62462.0,0,0,low
+SYN-0882,Kolkata,West Bengal,2022-05-16,5,2022,summer,32.2,52.6,2.0,mixed use,21,electrical fault,critical,22.9,10.17,29708.0,0,78500.0,0,0,critical
+SYN-0883,Bengaluru,Karnataka,2023-06-08,6,2023,monsoon,24.5,63.8,11.4,residential,16,industrial,minor,9.5,1.5,5881.0,0,87373.0,0,0,low
+SYN-0884,Mumbai,Maharashtra,2022-09-23,9,2022,monsoon,23.5,71.3,4.7,industrial,18,industrial,moderate,10.8,1.41,28812.0,0,2420203.0,0,0,low
+SYN-0885,New Delhi,Delhi,2024-04-02,4,2024,summer,29.1,42.7,12.7,residential,30,electrical fault,minor,13.3,1.3,25946.0,0,15489.0,0,0,moderate
+SYN-0886,Chennai,Tamil Nadu,2023-10-03,10,2023,post-monsoon,29.5,68.1,5.7,industrial,44,cooking,minor,15.3,4.5,27472.0,0,234236.0,0,0,low
+SYN-0887,Hyderabad,Telangana,2022-06-18,6,2022,monsoon,27.9,72.4,4.9,industrial,55,electrical fault,minor,11.1,5.77,12139.0,0,77805.0,0,0,moderate
+SYN-0888,Kolkata,West Bengal,2024-10-24,10,2024,post-monsoon,20.3,67.3,6.5,commercial,26,cooking,major,12.5,4.02,7155.0,1,119082.0,0,0,high
+SYN-0889,Bengaluru,Karnataka,2023-12-22,12,2023,winter,24.9,35.9,15.7,public,10,cooking,moderate,15.3,5.23,27339.0,0,1904.0,0,0,low
+SYN-0890,Mumbai,Maharashtra,2024-09-18,9,2024,monsoon,32.7,71.2,20.7,industrial,10,electrical fault,moderate,15.0,1.83,9020.0,0,26445.0,0,0,moderate
+SYN-0891,New Delhi,Delhi,2022-11-04,11,2022,post-monsoon,24.8,52.6,2.3,public,3,cooking,minor,12.1,2.67,17107.0,0,11809.0,0,0,low
+SYN-0892,Chennai,Tamil Nadu,2023-03-28,3,2023,summer,25.8,45.8,13.5,commercial,39,electrical fault,moderate,20.4,9.18,8309.0,0,23837.0,0,0,moderate
+SYN-0893,Hyderabad,Telangana,2024-02-19,2,2024,winter,27.4,54.2,23.2,industrial,54,electrical fault,minor,24.2,9.91,24682.0,0,201614.0,0,0,moderate
+SYN-0894,Kolkata,West Bengal,2024-07-25,7,2024,monsoon,26.1,86.7,2.1,residential,29,industrial,moderate,11.4,1.82,6637.0,0,29178.0,0,0,low
+SYN-0895,Bengaluru,Karnataka,2023-07-08,7,2023,monsoon,23.2,85.8,17.7,commercial,0,industrial,major,20.1,9.41,19290.0,0,71445.0,0,0,high
+SYN-0896,Mumbai,Maharashtra,2023-01-22,1,2023,winter,25.7,69.7,15.4,public,59,cooking,minor,21.8,10.55,19747.0,0,24266.0,0,0,low
+SYN-0897,New Delhi,Delhi,2022-04-09,4,2022,summer,26.8,62.0,1.6,public,41,waste/other,minor,12.3,3.12,18018.0,0,149614.0,0,0,low
+SYN-0898,Chennai,Tamil Nadu,2023-01-24,1,2023,winter,23.2,40.8,23.8,mixed use,1,fireworks,minor,17.0,8.74,16949.0,0,42812.0,0,0,low
+SYN-0899,Hyderabad,Telangana,2022-04-08,4,2022,summer,38.4,68.8,16.3,public,41,LPG/gas leak,major,26.5,11.45,29588.0,0,17610.0,0,0,high
+SYN-0900,Kolkata,West Bengal,2022-05-21,5,2022,summer,29.6,36.2,10.1,commercial,38,waste/other,minor,16.6,6.24,5328.0,0,508029.0,0,0,low
+SYN-0901,Bengaluru,Karnataka,2023-01-28,1,2023,winter,19.3,36.0,18.4,mixed use,3,electrical fault,minor,11.8,2.59,4307.0,0,280884.0,0,0,moderate
+SYN-0902,Mumbai,Maharashtra,2022-01-26,1,2022,winter,30.2,38.6,6.3,commercial,0,electrical fault,minor,16.2,5.36,5997.0,0,7945.0,0,0,moderate
+SYN-0903,New Delhi,Delhi,2022-06-12,6,2022,monsoon,20.7,98,13.0,public,14,electrical fault,minor,13.5,0.65,13972.0,0,72670.0,0,0,moderate
+SYN-0904,Chennai,Tamil Nadu,2022-11-15,11,2022,post-monsoon,24.1,45.6,16.8,industrial,47,industrial,minor,15.4,2.09,25102.0,0,15052.0,0,0,low
+SYN-0905,Hyderabad,Telangana,2022-04-22,4,2022,summer,33.6,69.9,14.1,public,33,waste/other,major,11.8,0.5,15872.0,1,117206.0,0,0,high
+SYN-0906,Kolkata,West Bengal,2022-08-15,8,2022,monsoon,27.7,72.9,12.0,commercial,0,electrical fault,minor,13.1,3.64,26997.0,0,23428.0,0,0,moderate
+SYN-0907,Bengaluru,Karnataka,2023-03-21,3,2023,summer,22.1,58.9,5.4,industrial,20,industrial,major,16.9,1.05,3582.0,0,15576.0,0,0,high
+SYN-0908,Mumbai,Maharashtra,2024-04-03,4,2024,summer,28.5,33.4,12.0,commercial,0,electrical fault,critical,16.1,2.74,13177.0,1,979709.0,0,0,critical
+SYN-0909,New Delhi,Delhi,2023-10-30,10,2023,post-monsoon,24.7,53.2,24.2,residential,55,electrical fault,moderate,14.5,4.5,26883.0,0,79120.0,0,0,moderate
+SYN-0910,Chennai,Tamil Nadu,2023-12-18,12,2023,winter,19.7,63.3,8.0,residential,22,electrical fault,minor,17.4,3.42,16946.0,0,54648.0,0,0,moderate
+SYN-0911,Hyderabad,Telangana,2024-08-08,8,2024,monsoon,21.9,59.5,8.8,commercial,28,waste/other,moderate,17.6,3.19,12182.0,0,352247.0,0,0,low
+SYN-0912,Kolkata,West Bengal,2024-09-14,9,2024,monsoon,18.3,73.3,2.1,public,51,waste/other,minor,18.0,6.36,12404.0,0,19955.0,0,0,low
+SYN-0913,Bengaluru,Karnataka,2022-12-28,12,2022,winter,26.6,38.8,16.9,commercial,24,cooking,minor,17.7,2.18,18124.0,0,55959.0,0,0,low
+SYN-0914,Mumbai,Maharashtra,2023-09-27,9,2023,monsoon,33.3,79.6,10.6,industrial,38,electrical fault,minor,11.9,1.14,15584.0,0,44317.0,0,0,moderate
+SYN-0915,New Delhi,Delhi,2024-10-18,10,2024,post-monsoon,32.4,53.7,21.4,residential,28,cooking,minor,18.7,7.68,20709.0,0,108552.0,0,0,low
+SYN-0916,Chennai,Tamil Nadu,2022-07-22,7,2022,monsoon,24.8,62.1,23.0,public,42,cooking,major,17.7,7.31,21275.0,1,492044.0,0,0,high
+SYN-0917,Hyderabad,Telangana,2022-03-28,3,2022,summer,24.0,60.1,9.8,industrial,27,waste/other,critical,23.8,10.94,9576.0,1,159380.0,0,0,critical
+SYN-0918,Kolkata,West Bengal,2022-12-16,12,2022,winter,25.2,54.3,4.6,mixed use,55,industrial,minor,17.9,6.32,19146.0,0,4820.0,0,0,low
+SYN-0919,Bengaluru,Karnataka,2023-03-01,3,2023,summer,33.8,55.9,22.6,residential,6,cooking,minor,18.9,9.75,25730.0,0,17901.0,0,0,low
+SYN-0920,Mumbai,Maharashtra,2024-09-21,9,2024,monsoon,27.9,70.2,8.8,residential,0,cooking,moderate,13.4,5.77,9655.0,0,158331.0,0,0,low
+SYN-0921,New Delhi,Delhi,2022-09-26,9,2022,monsoon,22.3,79.2,24.3,commercial,11,cooking,moderate,23.0,9.74,21612.0,0,23434.0,0,0,low
+SYN-0922,Chennai,Tamil Nadu,2024-12-07,12,2024,winter,22.5,56.3,25.0,residential,10,cooking,minor,17.5,11.47,25269.0,0,20106.0,0,0,low
+SYN-0923,Hyderabad,Telangana,2023-02-02,2,2023,winter,31.0,59.8,20.3,industrial,13,waste/other,moderate,14.1,1.68,15907.0,0,17902.0,0,0,low
+SYN-0924,Kolkata,West Bengal,2024-08-04,8,2024,monsoon,26.8,38.0,13.6,commercial,44,cooking,minor,20.7,10.63,4957.0,0,14386.0,0,0,low
+SYN-0925,Bengaluru,Karnataka,2024-01-09,1,2024,winter,28.1,73.0,13.8,commercial,28,industrial,major,13.6,3.54,2964.0,0,22027.0,0,0,high
+SYN-0926,Mumbai,Maharashtra,2023-04-05,4,2023,summer,30.4,35.6,9.7,industrial,43,electrical fault,minor,9.8,1.07,26997.0,0,45882.0,0,0,moderate
+SYN-0927,New Delhi,Delhi,2023-10-22,10,2023,post-monsoon,21.2,61.2,2.2,mixed use,0,waste/other,minor,16.5,4.99,9664.0,0,19554.0,0,0,low
+SYN-0928,Chennai,Tamil Nadu,2023-04-20,4,2023,summer,34.0,51.7,4.4,public,24,waste/other,moderate,19.1,1.32,16635.0,0,125455.0,0,0,low
+SYN-0929,Hyderabad,Telangana,2023-06-03,6,2023,monsoon,19.0,89.8,18.9,industrial,18,waste/other,major,15.3,2.39,17931.0,0,3099.0,0,0,high
+SYN-0930,Kolkata,West Bengal,2023-10-24,10,2023,post-monsoon,22.8,50.1,20.8,residential,10,electrical fault,moderate,16.0,8.41,8406.0,0,58509.0,0,0,moderate
+SYN-0931,Bengaluru,Karnataka,2023-01-13,1,2023,winter,22.5,77.6,16.2,commercial,36,waste/other,moderate,21.1,6.69,11640.0,0,321971.0,0,0,low
+SYN-0932,Mumbai,Maharashtra,2022-02-03,2,2022,winter,20.0,50.8,20.9,public,0,LPG/gas leak,minor,13.6,0.32,6317.0,0,66836.0,0,0,moderate
+SYN-0933,New Delhi,Delhi,2023-11-03,11,2023,post-monsoon,26.3,43.4,1.9,mixed use,49,waste/other,moderate,15.8,7.87,27964.0,0,17605.0,0,0,low
+SYN-0934,Chennai,Tamil Nadu,2022-06-18,6,2022,monsoon,27.3,83.5,22.4,residential,36,LPG/gas leak,minor,21.8,6.39,26492.0,0,176170.0,0,0,moderate
+SYN-0935,Hyderabad,Telangana,2022-01-25,1,2022,winter,29.8,58.1,13.9,public,37,waste/other,major,8.1,0.56,22271.0,1,213373.0,0,0,high
+SYN-0936,Kolkata,West Bengal,2023-01-28,1,2023,winter,26.9,49.2,15.1,public,0,fireworks,moderate,21.5,7.62,13816.0,0,148027.0,0,0,low
+SYN-0937,Bengaluru,Karnataka,2023-05-05,5,2023,summer,33.6,37.4,4.0,industrial,51,LPG/gas leak,minor,13.6,5.46,23308.0,0,99397.0,0,0,moderate
+SYN-0938,Mumbai,Maharashtra,2024-06-20,6,2024,monsoon,31.0,67.5,7.7,residential,15,electrical fault,minor,23.8,9.71,12423.0,0,54407.0,0,0,moderate
+SYN-0939,New Delhi,Delhi,2023-05-22,5,2023,summer,25.8,51.3,5.7,public,42,electrical fault,minor,17.2,7.94,25339.0,0,45321.0,0,0,moderate
+SYN-0940,Chennai,Tamil Nadu,2024-02-17,2,2024,winter,20.7,50.7,6.4,public,34,electrical fault,minor,15.5,7.1,2844.0,0,5974.0,0,0,moderate
+SYN-0941,Hyderabad,Telangana,2023-12-30,12,2023,winter,20.1,51.0,19.5,residential,40,cooking,minor,13.2,1.66,17542.0,0,12411.0,0,0,low
+SYN-0942,Kolkata,West Bengal,2024-02-14,2,2024,winter,28.8,39.9,22.7,mixed use,35,industrial,moderate,23.5,11.43,28794.0,0,213688.0,0,0,low
+SYN-0943,Bengaluru,Karnataka,2022-08-08,8,2022,monsoon,23.7,67.1,7.7,commercial,16,fireworks,minor,22.8,8.65,22675.0,0,20728.0,0,0,low
+SYN-0944,Mumbai,Maharashtra,2022-08-29,8,2022,monsoon,24.0,83.2,1.1,industrial,49,electrical fault,moderate,22.6,8.21,12485.0,0,469445.0,0,0,moderate
+SYN-0945,New Delhi,Delhi,2023-05-03,5,2023,summer,31.3,43.6,14.3,public,35,electrical fault,moderate,16.7,3.67,9966.0,0,173326.0,0,0,moderate
+SYN-0946,Chennai,Tamil Nadu,2023-08-07,8,2023,monsoon,26.0,78.0,14.8,industrial,11,cooking,moderate,16.9,5.81,22367.0,0,315406.0,0,0,low
+SYN-0947,Hyderabad,Telangana,2024-12-06,12,2024,winter,28.5,40.0,5.5,commercial,33,cooking,moderate,14.3,0.84,27671.0,0,4411.0,0,0,low
+SYN-0948,Kolkata,West Bengal,2022-07-30,7,2022,monsoon,22.2,64.2,9.3,mixed use,52,electrical fault,major,14.4,0.51,12522.0,1,71073.0,0,0,high
+SYN-0949,Bengaluru,Karnataka,2023-03-22,3,2023,summer,26.6,46.2,9.6,mixed use,39,waste/other,moderate,21.4,9.44,8841.0,0,35374.0,0,0,low
+SYN-0950,Mumbai,Maharashtra,2024-07-17,7,2024,monsoon,22.6,71.5,6.1,residential,10,cooking,minor,23.1,11.74,22490.0,0,28616.0,0,0,low
+SYN-0951,New Delhi,Delhi,2024-12-30,12,2024,winter,25.5,50.0,16.1,residential,22,cooking,minor,13.7,5.45,3550.0,0,7968.0,0,0,low
+SYN-0952,Chennai,Tamil Nadu,2024-05-12,5,2024,summer,28.5,41.8,2.8,industrial,21,industrial,minor,13.0,2.09,23611.0,0,34437.0,0,0,low
+SYN-0953,Hyderabad,Telangana,2023-03-21,3,2023,summer,28.4,52.1,18.7,mixed use,18,cooking,minor,21.9,10.08,18635.0,0,17763.0,0,0,low
+SYN-0954,Kolkata,West Bengal,2024-05-24,5,2024,summer,26.1,25,17.7,residential,18,cooking,major,17.9,6.99,29011.0,1,155260.0,0,0,high
+SYN-0955,Bengaluru,Karnataka,2024-04-17,4,2024,summer,30.4,44.9,4.2,residential,0,electrical fault,critical,13.0,1.52,25714.0,0,28958.0,0,0,critical
+SYN-0956,Mumbai,Maharashtra,2024-01-18,1,2024,winter,24.4,36.1,21.6,residential,14,electrical fault,minor,19.8,11.29,20745.0,0,3532.0,0,0,moderate
+SYN-0957,New Delhi,Delhi,2023-07-21,7,2023,monsoon,17.9,90.4,15.9,commercial,20,LPG/gas leak,moderate,17.3,10.27,8727.0,0,42011.0,0,0,moderate
+SYN-0958,Chennai,Tamil Nadu,2024-01-05,1,2024,winter,29.9,39.2,3.7,mixed use,60,cooking,major,23.0,11.19,12104.0,0,88683.0,0,0,high
+SYN-0959,Hyderabad,Telangana,2024-08-31,8,2024,monsoon,25.2,78.1,11.0,commercial,10,electrical fault,major,23.6,8.56,28038.0,1,20081.0,0,0,high
+SYN-0960,Kolkata,West Bengal,2022-12-04,12,2022,winter,25.4,39.0,4.6,public,28,waste/other,moderate,17.8,5.77,8935.0,0,16853.0,1,0,low
+SYN-0961,Bengaluru,Karnataka,2024-10-11,10,2024,post-monsoon,28.5,45.1,8.4,public,18,cooking,minor,24.8,10.72,3429.0,0,451547.0,0,0,low
+SYN-0962,Mumbai,Maharashtra,2023-05-29,5,2023,summer,24.9,62.4,4.1,mixed use,34,waste/other,moderate,24.2,9.41,26909.0,0,11456.0,0,0,low
+SYN-0963,New Delhi,Delhi,2024-07-08,7,2024,monsoon,23.9,74.0,4.1,industrial,43,cooking,moderate,11.1,2.15,23079.0,0,51445.0,0,0,low
+SYN-0964,Chennai,Tamil Nadu,2023-01-24,1,2023,winter,23.9,44.2,24.7,residential,21,cooking,moderate,27.3,8.97,25652.0,0,622662.0,0,0,low
+SYN-0965,Hyderabad,Telangana,2024-01-21,1,2024,winter,32.1,65.6,22.9,industrial,35,LPG/gas leak,major,18.8,4.9,19057.0,0,31765.0,0,0,high
+SYN-0966,Kolkata,West Bengal,2023-07-13,7,2023,monsoon,21.0,79.9,14.0,public,27,electrical fault,minor,13.8,1.77,22012.0,0,48315.0,0,0,moderate
+SYN-0967,Bengaluru,Karnataka,2024-07-30,7,2024,monsoon,27.1,54.5,20.9,commercial,0,cooking,minor,12.6,5.02,11969.0,0,8924.0,0,0,low
+SYN-0968,Mumbai,Maharashtra,2023-11-02,11,2023,post-monsoon,18.7,40.7,5.0,residential,24,industrial,minor,18.4,2.87,19262.0,0,43439.0,0,0,low
+SYN-0969,New Delhi,Delhi,2023-08-02,8,2023,monsoon,28.8,63.1,2.7,industrial,28,electrical fault,moderate,20.6,6.01,4893.0,0,11300.0,0,0,moderate
+SYN-0970,Chennai,Tamil Nadu,2024-03-28,3,2024,summer,29.5,42.7,11.2,commercial,26,electrical fault,major,15.3,3.86,19362.0,1,172626.0,0,0,high
+SYN-0971,Hyderabad,Telangana,2022-03-07,3,2022,summer,35.7,54.8,7.3,residential,13,waste/other,minor,14.9,0.58,15245.0,0,20601.0,0,0,low
+SYN-0972,Kolkata,West Bengal,2022-05-27,5,2022,summer,31.6,73.6,10.0,residential,22,LPG/gas leak,minor,12.6,2.06,13689.0,0,56431.0,0,0,moderate
+SYN-0973,Bengaluru,Karnataka,2024-08-14,8,2024,monsoon,26.2,83.7,14.2,industrial,19,industrial,minor,12.5,4.67,27567.0,0,11535.0,1,0,low
+SYN-0974,Mumbai,Maharashtra,2024-06-19,6,2024,monsoon,27.3,76.8,1.0,commercial,33,cooking,critical,9.9,1.22,25974.0,1,15930.0,0,0,critical
+SYN-0975,New Delhi,Delhi,2023-05-30,5,2023,summer,22.5,25,6.6,commercial,33,cooking,moderate,8.6,1.71,9782.0,0,81830.0,0,0,low
+SYN-0976,Chennai,Tamil Nadu,2022-09-01,9,2022,monsoon,21.2,54.6,6.2,commercial,10,electrical fault,moderate,17.2,4.33,11376.0,0,14139.0,0,0,moderate
+SYN-0977,Hyderabad,Telangana,2024-03-28,3,2024,summer,32.3,38.3,24.9,public,2,waste/other,minor,21.8,10.76,15029.0,0,26374.0,0,0,low
+SYN-0978,Kolkata,West Bengal,2024-09-18,9,2024,monsoon,35.0,61.0,19.8,commercial,10,electrical fault,minor,10.8,1.35,12007.0,0,36687.0,0,0,moderate
+SYN-0979,Bengaluru,Karnataka,2022-09-05,9,2022,monsoon,27.4,50.6,14.1,mixed use,30,electrical fault,major,27.1,11.16,3215.0,0,235458.0,0,0,high
+SYN-0980,Mumbai,Maharashtra,2022-05-09,5,2022,summer,31.3,40.7,24.4,public,28,electrical fault,minor,20.9,4.6,10785.0,0,16697.0,0,0,moderate
+SYN-0981,New Delhi,Delhi,2024-04-14,4,2024,summer,32.9,55.6,10.8,mixed use,22,industrial,moderate,19.0,6.7,13999.0,0,59309.0,0,0,low
+SYN-0982,Chennai,Tamil Nadu,2024-07-24,7,2024,monsoon,20.8,59.9,21.9,mixed use,15,industrial,minor,14.5,3.57,6281.0,0,32447.0,0,0,low
+SYN-0983,Hyderabad,Telangana,2023-01-11,1,2023,winter,25.0,62.8,7.2,public,21,electrical fault,moderate,21.7,8.96,7228.0,0,33746.0,0,0,moderate
+SYN-0984,Kolkata,West Bengal,2024-10-31,10,2024,post-monsoon,23.7,25,13.3,mixed use,13,electrical fault,moderate,22.0,11.55,3630.0,0,25323.0,1,0,moderate
+SYN-0985,Bengaluru,Karnataka,2022-12-15,12,2022,winter,19.8,56.3,2.3,public,27,fireworks,major,18.9,5.66,10428.0,0,51243.0,0,0,high
+SYN-0986,Mumbai,Maharashtra,2022-05-14,5,2022,summer,28.2,60.8,24.7,residential,10,waste/other,moderate,14.7,1.72,6205.0,0,9332.0,0,0,low
+SYN-0987,New Delhi,Delhi,2023-08-18,8,2023,monsoon,22.0,96.9,15.0,residential,34,fireworks,minor,8.3,0.47,19248.0,0,116440.0,0,0,low
+SYN-0988,Chennai,Tamil Nadu,2023-01-29,1,2023,winter,21.6,38.7,22.2,industrial,59,LPG/gas leak,minor,16.8,1.83,27839.0,0,1105666.0,0,0,moderate
+SYN-0989,Hyderabad,Telangana,2022-05-18,5,2022,summer,26.9,35.8,16.5,mixed use,46,cooking,minor,19.7,10.81,22351.0,0,101377.0,0,0,low
+SYN-0990,Kolkata,West Bengal,2024-08-09,8,2024,monsoon,20.0,68.7,20.3,mixed use,73,industrial,minor,13.8,3.85,10326.0,0,43350.0,0,0,low
+SYN-0991,Bengaluru,Karnataka,2024-03-11,3,2024,summer,23.7,32.3,16.2,mixed use,7,electrical fault,major,15.4,8.4,7794.0,0,149611.0,0,0,high
+SYN-0992,Mumbai,Maharashtra,2024-11-02,11,2024,post-monsoon,29.1,40.7,21.4,industrial,29,LPG/gas leak,minor,13.0,5.35,25041.0,0,82694.0,0,0,moderate
+SYN-0993,New Delhi,Delhi,2023-09-03,9,2023,monsoon,21.0,84.2,18.7,public,28,electrical fault,minor,18.0,0.33,29922.0,0,19197.0,0,0,moderate
+SYN-0994,Chennai,Tamil Nadu,2024-04-29,4,2024,summer,31.5,61.6,15.9,public,31,cooking,minor,15.8,7.13,28445.0,0,76626.0,0,0,low
+SYN-0995,Hyderabad,Telangana,2022-01-18,1,2022,winter,29.0,47.4,4.8,commercial,0,cooking,minor,18.1,8.79,9821.0,0,47141.0,0,0,low
+SYN-0996,Kolkata,West Bengal,2024-01-28,1,2024,winter,24.1,42.4,12.0,public,26,LPG/gas leak,major,15.5,6.36,19761.0,1,167902.0,0,0,high
+SYN-0997,Bengaluru,Karnataka,2022-06-15,6,2022,monsoon,25.7,68.6,3.7,residential,13,cooking,minor,16.2,11.23,22876.0,0,67299.0,0,0,low
+SYN-0998,Mumbai,Maharashtra,2023-06-06,6,2023,monsoon,21.4,71.1,22.2,commercial,19,cooking,moderate,21.1,10.02,15255.0,0,177450.0,0,0,low
+SYN-0999,New Delhi,Delhi,2024-04-01,4,2024,summer,29.8,71.0,23.0,commercial,27,cooking,moderate,24.1,11.83,3049.0,0,87903.0,0,0,low
+SYN-1000,Chennai,Tamil Nadu,2024-11-19,11,2024,post-monsoon,26.0,25,17.6,public,35,cooking,critical,17.3,5.56,10038.0,1,138527.0,0,0,critical
